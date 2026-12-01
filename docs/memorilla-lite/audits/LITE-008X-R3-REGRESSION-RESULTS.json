@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008X-R3-regression-v1",
+  "targeted_r2_tests": "PASS (21 tests)",
+  "r3_diagnostic_script": "PASS",
+  "json_validation": "PASS",
+  "python_compilation": "PASS",
+  "git_diff_check": "PASS",
+  "full_regression": "BLOCKED_DATASET_DEPENDENT",
+  "decoder_forward": "BLOCKED_MISSING_TRANSFORMERS",
+  "optimizer_updates": 0,
+  "persistent_processes": false
+}

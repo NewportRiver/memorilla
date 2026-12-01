@@ -1,0 +1,18 @@
+{
+  "schema": "MEMORILLA-LITE-FROZEN-RIDGE-PROSPECTIVE-001",
+  "status": "VERIFIED_FOR_MATRIX_VECTOR",
+  "projection": {
+    "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+    "sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+    "W_tensor_sha256": "02389569128e15fc51f56988564b08387e896418dc3cccc6806a5a2950ec553b",
+    "eos_tensor_sha256": "3dfb36f580eb9ea479731eca1694c111304181536310eb2a0dc704b479bdc01c"
+  },
+  "feature_file_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "current_model_inventory_sha256": "7e55c8b2d4859287552dd50ba01fb7a8c463c2e5721b40b19934a570aa7d2399",
+  "encoder_verification": "LITE-008X-R3-ENCODER-REPRODUCIBILITY.json",
+  "adapter": "experiments/lite008x_r2_pt.py",
+  "supervisor": "experiments/lite008x_r2_supervisor.py",
+  "historical_provenance": "BLOCKED",
+  "new_training": false,
+  "optimizer_updates": 0
+}

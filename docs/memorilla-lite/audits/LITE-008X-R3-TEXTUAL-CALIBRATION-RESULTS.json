@@ -1,0 +1,8 @@
+{
+  "schema": "LITE-008X-R3-textual-calibration-v1",
+  "status": "NOT_EXECUTED",
+  "reason": "decoder runtime unavailable and no fresh R3 calibration fixture was introduced",
+  "maximum_pairs": 4,
+  "historical_rows_reused": false,
+  "optimizer_updates": 0
+}

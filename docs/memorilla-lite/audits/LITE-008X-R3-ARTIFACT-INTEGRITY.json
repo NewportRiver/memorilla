@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008X-R3-integrity-v1",
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "projection_unchanged": true,
+  "feature_source_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "regenerated_features_published_separately": true,
+  "raw_diagnostics_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X-R3/readonly-diagnostics.json",
+  "raw_diagnostics_sha256": "84c12732b63aac360b49cd773ba5a7b687bd589f2e32c4cbaac153ef89715a49",
+  "atomic_publication": true,
+  "incomplete_artifacts_preserved": true,
+  "optimizer_updates": 0
+}

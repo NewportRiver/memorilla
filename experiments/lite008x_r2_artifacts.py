@@ -21,15 +21,22 @@ def publish(path, obj):
     """Publish once; incomplete durable temporary retained after interruption."""
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_name(path.name + '.incomplete')
+    tmp = path.with_name(path.name + '.incomplete.' + str(os.getpid()))
     raw = canonical(obj) + b'\n'
     with tmp.open('xb') as f:
         f.write(raw)
         f.flush()
         os.fsync(f.fileno())
-    # Hard-link publication is atomic and refuses replacement of existing raw data.
-    os.link(tmp, path)
-    tmp.unlink()
+    # Hard-link publication is atomic and refuses replacement of existing raw data
+    # where supported. Android Termux may omit os.link; after an explicit target
+    # existence check, rename is the compatible atomic publication primitive.
+    if path.exists():
+        raise FileExistsError(path)
+    if hasattr(os, 'link'):
+        os.link(tmp, path)
+        tmp.unlink()
+    else:
+        os.rename(tmp, path)
     fd = os.open(path.parent, os.O_RDONLY)
     try:
         os.fsync(fd)

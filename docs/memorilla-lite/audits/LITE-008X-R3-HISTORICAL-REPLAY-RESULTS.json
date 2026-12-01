@@ -1,0 +1,8 @@
+{
+  "schema": "LITE-008X-R3-replay-v1",
+  "status": "NOT_EXECUTED",
+  "cases": 8,
+  "reason": "decoder forward prerequisite blocked; replay would be prospective characterization, not historical recovery",
+  "independent_acceptance_evidence": false,
+  "optimizer_updates": 0
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "LITE-008X-R3-resource-v1",
+  "supervisor_test_status": "PASS",
+  "decoder_attempt": {
+    "state": "FAILED",
+    "returncode": 1,
+    "wall_seconds": 9.859678359003738,
+    "peak_sampled_rss_bytes": 218529792,
+    "wait4_maxrss_bytes": 218562560,
+    "minimum_available_bytes": 1283584000,
+    "reason": "ModuleNotFoundError: transformers"
+  },
+  "limits": {
+    "production_rss_bytes": 268435456,
+    "scientific_rss_bytes": 1073741824,
+    "minimum_available_bytes": 536870912,
+    "threads": 1,
+    "subprocesses": 1,
+    "batch_size": 1,
+    "sequence_length": 32,
+    "soft_seconds": 240,
+    "hard_seconds": 300,
+    "cumulative_scientific_seconds": 9.86
+  },
+  "continuous_peak_monitoring_claim": false,
+  "optimizer_updates": 0,
+  "persistent_processes": false
+}

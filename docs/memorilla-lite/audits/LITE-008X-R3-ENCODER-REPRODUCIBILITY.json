@@ -1,0 +1,16 @@
+{
+  "schema": "LITE-008X-R3-encoder-reproducibility-v1",
+  "status": "PASS_PROSPECTIVE",
+  "records": 10,
+  "raw_artifact": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X-R2/feature-verification-raw.json",
+  "raw_artifact_sha256": "38e9bc3026bb0b66b1bb69f840f05953806d21c6880ef7053450ded5e81b38b0",
+  "all_bitwise": true,
+  "all_repeatable": true,
+  "tolerances": {
+    "max_abs": 1e-06,
+    "l2": 1e-05,
+    "cosine": 0.999999
+  },
+  "historical_membership_claim": false,
+  "rejected_entity_directions": "NOT_EXECUTED"
+}

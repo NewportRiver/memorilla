@@ -1,0 +1,241 @@
+{
+  "schema": "LITE-008X-R3-teacher-verification-v1",
+  "status": "PASS",
+  "records": [
+    {
+      "case_id": "wtrain_00",
+      "target": "B",
+      "metadata_sha256": "dbcaa6054b58849c682016e5f8dc8bb5016b53d28bc07571ecf6400e3e983e6c",
+      "checkpoint_sha256": "906f4793860ead9fffa4e7967568d96b75efc74e9a77efd0d02179782018f3a6",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "marble",
+        "cedar"
+      ],
+      "factual_direction": "B",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "B",
+      "metadata_sha256": "c30a1e1caa2bbc08184f8dbb201ff7507ef08cda94098cfeb5611191cffe5b48",
+      "checkpoint_sha256": "f78abafd06393dd89049f0c0e4f673e1961507999f0dd5cda8a8b1c5929bb906",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "marble",
+        "linen"
+      ],
+      "factual_direction": "B",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "B",
+      "metadata_sha256": "4af058b8132e2fa22acc43217906c6cb4502b376bb206aeba31ef98d79f03134",
+      "checkpoint_sha256": "19e02333f9e73dc3bb42ca1fcff776665d837bbf9f9a2bdc1d0d378ba5585368",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "cedar",
+        "linen"
+      ],
+      "factual_direction": "B",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "B",
+      "metadata_sha256": "3584080dbbaa5daaa22a2ff7753455c9952fe6b9c21bbbfd9873f6ef5d18be6d",
+      "checkpoint_sha256": "bf35457edb6dd75b9d718cd9dd997fa737afbb8c0a72783fa434ca6777421a20",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "linen",
+        "amber"
+      ],
+      "factual_direction": "B",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "A",
+      "metadata_sha256": "9eb9467a14141517a19375bb94be317124ab4cdec72c2267f53e714d468ef928",
+      "checkpoint_sha256": "6e6b836ca468ff3297419d75e7986e12834a8b73aa12eecea6b8983422e80036",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "marble",
+        "linen"
+      ],
+      "factual_direction": "A",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "B",
+      "metadata_sha256": "f9f253bd2f2b17712e125d0d82f7ad3dfb37f0a8c528a292c97fbdeb18150927",
+      "checkpoint_sha256": "4469c3a65acc6327f346f1ed44e6a5df97041ce26737bc94901846bcf4bf7d34",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "cedar",
+        "amber"
+      ],
+      "factual_direction": "B",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "A",
+      "metadata_sha256": "ef722d193b6b286c173798b803d704bad6632485b0364c0d15f1bd57d4241411",
+      "checkpoint_sha256": "10674750621916bef0f8abad5be232c2d97f3e39b80e62237d3bf3ec96d05338",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "linen",
+        "amber"
+      ],
+      "factual_direction": "A",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "A",
+      "metadata_sha256": "1187be83bd06b8cf1e5d39b3b8d390f5a44d48b1d221e1786a9be74073c53d1a",
+      "checkpoint_sha256": "ee7a419472798b8f9322f4fa8bdb1259ac5400d1235ec1714bb38e03fd6010fe",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "cedar",
+        "amber"
+      ],
+      "factual_direction": "A",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "A",
+      "metadata_sha256": "0f8025ebd1f0243a17a29d38c8054dc9826bb130bba62ea211d184c6c3f5971c",
+      "checkpoint_sha256": "c394049cb4ac6e9d109f03a8eb8e0ce04a1523d21dc2463a76c5a40d21b2e569",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "cedar",
+        "linen"
+      ],
+      "factual_direction": "A",
+      "optimizer_updates": 16
+    },
+    {
+      "case_id": "wtrain_00",
+      "target": "A",
+      "metadata_sha256": "dbfb595e2123c399651beddcac6cf61ab46aca16fcf7385a867f79839d0968e7",
+      "checkpoint_sha256": "8b4e77743509ac0971f1d9f63d005d46af9abb11698097a4f58894c3de17270b",
+      "internal_identity_equal": true,
+      "embedding_shape": [
+        1,
+        576
+      ],
+      "embedding_dtype": "torch.float32",
+      "embedding_finite": true,
+      "payload_equal": true,
+      "config_equal": true,
+      "decoder_equal": true,
+      "completed_updates": 16,
+      "candidate_answers": [
+        "marble",
+        "cedar"
+      ],
+      "factual_direction": "A",
+      "optimizer_updates": 16
+    }
+  ],
+  "all_weights_only": true,
+  "all_payloads_match_metadata": true,
+  "all_finite": true,
+  "optimizer_updates": 0,
+  "unrestricted_pickle_fallback": false
+}

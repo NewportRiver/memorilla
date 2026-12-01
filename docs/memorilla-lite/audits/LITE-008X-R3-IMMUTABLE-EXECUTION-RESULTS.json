@@ -1,0 +1,107 @@
+{
+  "schema": "LITE-008X-R3-immutable-execution-v1",
+  "status": "PASS_MATRIX_VECTOR_DECODER_BLOCKED",
+  "matrix_vector_records": [
+    {
+      "case_id": "wtrain_00",
+      "target": "B",
+      "input_tensor_sha256": "f9dcdb595abae2208c3a6902ef7307b270bdf116565a8fc227ac3044084bccd5",
+      "output_tensor_sha256": "c64f9a66efeef576fede10f4427a0ad01a899059b6219fd99958485778810725",
+      "repeat_output_tensor_sha256": "c64f9a66efeef576fede10f4427a0ad01a899059b6219fd99958485778810725",
+      "repeat_equal": true,
+      "output_norm": 6.671184062957764
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "B",
+      "input_tensor_sha256": "f42b8815de91c5b3937d2e3e85f8fb4a3b7ac4d18968568d3705a8f3d207215f",
+      "output_tensor_sha256": "2c8f57993dd9340228dd272d43a5a4841df7c18e78d123c943c24d77f66d7300",
+      "repeat_output_tensor_sha256": "2c8f57993dd9340228dd272d43a5a4841df7c18e78d123c943c24d77f66d7300",
+      "repeat_equal": true,
+      "output_norm": 6.870671272277832
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "B",
+      "input_tensor_sha256": "f79b466d75d0811e0cca0843c4dd8bfaa2e085c5ec5e8a9b90fb5c9e6e941f80",
+      "output_tensor_sha256": "36f0412c0adf3b6e0d64b884f1823b4cb0999c50c1ce05c8fd029866f68aa79c",
+      "repeat_output_tensor_sha256": "36f0412c0adf3b6e0d64b884f1823b4cb0999c50c1ce05c8fd029866f68aa79c",
+      "repeat_equal": true,
+      "output_norm": 7.167547702789307
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "B",
+      "input_tensor_sha256": "fefb8da0c7a4c9cdfbc75044df381540845e04d4235781382872cd7bd8fe4986",
+      "output_tensor_sha256": "5c9f93e6cdfea087bb5eb8d7b4641c0f5a6209e85c1ca03f3334da5f4cb55c72",
+      "repeat_output_tensor_sha256": "5c9f93e6cdfea087bb5eb8d7b4641c0f5a6209e85c1ca03f3334da5f4cb55c72",
+      "repeat_equal": true,
+      "output_norm": 6.752023696899414
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "A",
+      "input_tensor_sha256": "80f8c65bfef4eda706c29ad9eedf4b26d6783aea794f875cd66b71532f8253e9",
+      "output_tensor_sha256": "6f9a227c169a2490f8c55e3a4b67c9ef60290b4ee9f9c6347a11c2cf853e6a9d",
+      "repeat_output_tensor_sha256": "6f9a227c169a2490f8c55e3a4b67c9ef60290b4ee9f9c6347a11c2cf853e6a9d",
+      "repeat_equal": true,
+      "output_norm": 6.691983699798584
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "B",
+      "input_tensor_sha256": "974b5e8b5b4f65b7c665b93287a26fde3a18a8a7314e4af06a26156aaf368327",
+      "output_tensor_sha256": "72d81d80be1a51e98123586b360052a0c0ed70562937867b76a2fc20bb7025e0",
+      "repeat_output_tensor_sha256": "72d81d80be1a51e98123586b360052a0c0ed70562937867b76a2fc20bb7025e0",
+      "repeat_equal": true,
+      "output_norm": 6.762718200683594
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "A",
+      "input_tensor_sha256": "e776f0b50ce30d76fa79752a328157a0af4e03d694f415a2592c48a4caa39719",
+      "output_tensor_sha256": "7f4f2ef208c5123922b6c248b0e3381dd1e29847778c3fc4cff532272edfb9f7",
+      "repeat_output_tensor_sha256": "7f4f2ef208c5123922b6c248b0e3381dd1e29847778c3fc4cff532272edfb9f7",
+      "repeat_equal": true,
+      "output_norm": 7.276332378387451
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "A",
+      "input_tensor_sha256": "6204122a5d9ebd9d50eacef6f6cb26040021c0fabbf7faaf83c5c9ed7e65797f",
+      "output_tensor_sha256": "9152c09138406c99de66d0a1280ca8ea72a9f3d1bed80a4d361ec1367e5772c2",
+      "repeat_output_tensor_sha256": "9152c09138406c99de66d0a1280ca8ea72a9f3d1bed80a4d361ec1367e5772c2",
+      "repeat_equal": true,
+      "output_norm": 6.491793155670166
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "A",
+      "input_tensor_sha256": "5560b787652ceb1e7c37665f55226a1f1e4a69a6c262507993f7ee3a96ea0e14",
+      "output_tensor_sha256": "ae3afc2f26052b54276a7f1ed42acb6df2885581a35419877184d2aa8fe755ac",
+      "repeat_output_tensor_sha256": "ae3afc2f26052b54276a7f1ed42acb6df2885581a35419877184d2aa8fe755ac",
+      "repeat_equal": true,
+      "output_norm": 6.391427516937256
+    },
+    {
+      "case_id": "wtrain_00",
+      "target": "A",
+      "input_tensor_sha256": "80785b4661a8fb21767c66da2c4562c14f6824a2f9e97165c6ddedf4bc298dd2",
+      "output_tensor_sha256": "9194be03fd3043e40ea50cb6338773f59c2ff9ff75730576327e4ec7db225cae",
+      "repeat_output_tensor_sha256": "9194be03fd3043e40ea50cb6338773f59c2ff9ff75730576327e4ec7db225cae",
+      "repeat_equal": true,
+      "output_norm": 6.881145477294922
+    }
+  ],
+  "artifact_pre_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "artifact_post_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "all_repeated_outputs_equal": true,
+  "decoder_forward": {
+    "status": "BLOCKED",
+    "reason": "installed transformers module unavailable; dependency installation prohibited",
+    "supervised_raw": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X-R3/decoder-supervised/result.json",
+    "returncode": 1
+  },
+  "optimizer_updates": 0,
+  "parameter_mutation": false
+}

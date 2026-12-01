@@ -1,0 +1,13 @@
+{
+  "schema": "LITE-008X-R3-historical-status-v1",
+  "status": "BLOCKED",
+  "prior_investigation_combinations": 192,
+  "prior_investigation_preserved": true,
+  "new_concrete_lead": false,
+  "historical_manifest_sha256_candidates": [
+    "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+    "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f"
+  ],
+  "resolution": "unresolved",
+  "historical_observations_reused_as_prospective": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "LITE-008X-R3-math-consistency-v1",
+  "status": "PASS_PROSPECTIVE_DIAGNOSTIC",
+  "diagnostics": {
+    "lambda": 0.001,
+    "absolute_residual_norm": 5.845182454710963e-07,
+    "relative_residual_norm": 1.2334395812950975e-05,
+    "max_absolute_residual": 1.5086597023028763e-08,
+    "prediction_residual_mse": 2.9610930055229286e-05,
+    "projection_norm": 47.38928880954008,
+    "feature_rank": 10,
+    "singular_values": [
+      2.8547849939701195,
+      0.913709048358406,
+      0.7520386246151441,
+      0.5887776704010127,
+      0.1867719185579423,
+      0.1449733357779692,
+      0.12909971502500805,
+      0.11349604821840617,
+      0.09783542896688019,
+      0.08997908242610363
+    ],
+    "training_subspace_support": 0.9999999999999675
+  },
+  "formula": "X^T(XA-Y)+lambda*A with A=W^T and Y=teacher_embedding-EOS",
+  "fit_operations": 0,
+  "pseudoinverse_or_reconstruction": false,
+  "historical_chronology_claim": false
+}

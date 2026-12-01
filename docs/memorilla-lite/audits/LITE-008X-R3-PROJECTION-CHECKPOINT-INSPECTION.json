@@ -1,0 +1,74 @@
+{
+  "schema": [
+    "W",
+    "eos",
+    "feature_sha256",
+    "lambda",
+    "manifest_sha256",
+    "teacher_keys"
+  ],
+  "status": "PASS",
+  "artifact_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+  "artifact_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "artifact_bytes": 889477,
+  "expected_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "W_shape": [
+    576,
+    384
+  ],
+  "W_dtype": "torch.float32",
+  "W_tensor_sha256": "02389569128e15fc51f56988564b08387e896418dc3cccc6806a5a2950ec553b",
+  "eos_shape": [
+    576
+  ],
+  "eos_dtype": "torch.float32",
+  "eos_tensor_sha256": "3dfb36f580eb9ea479731eca1694c111304181536310eb2a0dc704b479bdc01c",
+  "lambda": 0.001,
+  "embedded_manifest_sha256": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+  "embedded_feature_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "retained_features_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "teacher_keys": [
+    [
+      "wtrain_00",
+      "B"
+    ],
+    [
+      "wtrain_04",
+      "B"
+    ],
+    [
+      "wtrain_01",
+      "B"
+    ],
+    [
+      "wtrain_02",
+      "B"
+    ],
+    [
+      "wtrain_04",
+      "A"
+    ],
+    [
+      "wtrain_05",
+      "B"
+    ],
+    [
+      "wtrain_02",
+      "A"
+    ],
+    [
+      "wtrain_05",
+      "A"
+    ],
+    [
+      "wtrain_01",
+      "A"
+    ],
+    [
+      "wtrain_00",
+      "A"
+    ]
+  ],
+  "restricted_weights_only": true,
+  "modified": false
+}
