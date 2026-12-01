@@ -1,0 +1,317 @@
+{
+  "schema": "LITE-008X-R2-current-model-inventory-v1",
+  "status": "CURRENT_CONTENT_VERIFIED",
+  "historical_custody": "Current hashes alone do not establish historical bytes. Encoder weight pin is historical source; decoder historical config/tokenizer identity is narrower than this inventory.",
+  "models": {
+    "decoder": {
+      "root": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+      "files": [
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/config.json",
+          "relative_path": "config.json",
+          "bytes": 704,
+          "sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/generation_config.json",
+          "relative_path": "generation_config.json",
+          "bytes": 111,
+          "sha256": "2056c988e990b0d13670f63f2f3b87b3b6d07edaf7a3416998ba27dab2d8a059",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/merges.txt",
+          "relative_path": "merges.txt",
+          "bytes": 466391,
+          "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/model.safetensors",
+          "relative_path": "model.safetensors",
+          "bytes": 269060552,
+          "sha256": "80521b40281d6ce74e35c9282c22539e75aa0ac8578892b2a59955ef78d55da1",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/special_tokens_map.json",
+          "relative_path": "special_tokens_map.json",
+          "bytes": 831,
+          "sha256": "e786b595b9a23148bf1630df78d9037a048ea671e48bfd3549a1e3c233742bb3",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/tokenizer.json",
+          "relative_path": "tokenizer.json",
+          "bytes": 2104556,
+          "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/tokenizer_config.json",
+          "relative_path": "tokenizer_config.json",
+          "bytes": 3658,
+          "sha256": "4bb9af56a342753d39374f4016a16574cab299fe088e896f425ce3c433f61424",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model/vocab.json",
+          "relative_path": "vocab.json",
+          "bytes": 800662,
+          "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "symlink": false
+        }
+      ],
+      "inventory_payload_sha256": "0aa1f14857f48ee79b9a2d90dd4d5e80f13d316d91b9e7f071e8a9867a0fe97f"
+    },
+    "encoder": {
+      "root": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243",
+      "files": [
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/config.json",
+          "relative_path": "config.json",
+          "bytes": 612,
+          "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/modules.json",
+          "relative_path": "modules.json",
+          "bytes": 349,
+          "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/onnx/model_qint8_arm64.onnx",
+          "relative_path": "onnx/model_qint8_arm64.onnx",
+          "bytes": 23026053,
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/sentence_bert_config.json",
+          "relative_path": "sentence_bert_config.json",
+          "bytes": 53,
+          "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/special_tokens_map.json",
+          "relative_path": "special_tokens_map.json",
+          "bytes": 112,
+          "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/tokenizer_config.json",
+          "relative_path": "tokenizer_config.json",
+          "bytes": 350,
+          "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+          "symlink": false
+        },
+        {
+          "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/vocab.txt",
+          "relative_path": "vocab.txt",
+          "bytes": 231508,
+          "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+          "symlink": false
+        }
+      ],
+      "inventory_payload_sha256": "625c41f0d4c425e5dd5063736fa3d841fad27cfed53b13280d0cde26a7f0d264"
+    }
+  },
+  "runtime_sources": [
+    {
+      "path": "lite/encoder/manifest.py",
+      "bytes": 821,
+      "sha256": "094e585da3c4026714f45d3d2290f11e92b2888303fd83687c291d4002efe78e"
+    },
+    {
+      "path": "lite/encoder/tokenizer.py",
+      "bytes": 2542,
+      "sha256": "7e2c9724bce60e54bfea9f1b3c76ccf287bed5f8c68c0175b10cdf8cc7470921"
+    },
+    {
+      "path": "lite/encoder/onnx_encoder.py",
+      "bytes": 2874,
+      "sha256": "375c362963a895384b5164e9542b8d48ed23a687f2aea4e5e951f2e9b3b59de5"
+    },
+    {
+      "path": "experiments/lite008p/p_experiment.py",
+      "bytes": 8183,
+      "sha256": "b509ca17b57ec0bb464c1851a521248aff431ec56487a4b2169eeb29e98dae49"
+    },
+    {
+      "path": "experiments/lite008n/layerwise_reference.py",
+      "bytes": 5606,
+      "sha256": "85ee0f876043061f49e00b0387cde5543008cc6dcb94c2e7a872ad7f6b20e98d"
+    },
+    {
+      "path": "experiments/lite008w/preflight.py",
+      "bytes": 2968,
+      "sha256": "df9dbaa1f7bcca0c93df599739650e8f2b58c389a96f74f13515e27a20e0c1ce"
+    }
+  ],
+  "native_dependencies": [
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R4/venv/lib/python3.13/site-packages/tokenizers/tokenizers.abi3.so",
+      "bytes": 9681384,
+      "sha256": "4f4c2c01edf98e790810c55a9442bc2eb85134de28510c69c8fdd51fb11d9707"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R4/venv/lib/python3.13/site-packages/safetensors/_safetensors_rust.abi3.so",
+      "bytes": 1363496,
+      "sha256": "f4341372d56d12db619d16c1da3bfcbd1ccbf7e7002bacf0ac3b48c9fed88cc1"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/_C.cpython-313-aarch64-linux-android.so",
+      "bytes": 4120,
+      "sha256": "3fae14e31956b214eff5186299346d19c6fcd448664886862b7a628e820f6974"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libc10.so",
+      "bytes": 1005280,
+      "sha256": "5f52424df0a30a4b9ce9af5490ed82cc6110c94284db9185be1017b4ea0e06ac"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libshm.so",
+      "bytes": 38152,
+      "sha256": "cbd1d66d9c7f165837e12aa9fbadc87bc76da1bf802bbbce03917fbc2227a5d1"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libtorch.so",
+      "bytes": 7456,
+      "sha256": "faac3f4c79db2ea1e288ea7afd2b97eb83fca749482146d0b1b6a03ddb5d5c64"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libtorch_cpu.so",
+      "bytes": 121306112,
+      "sha256": "1e7627d20631b7811f26196ba17adb2dd502dc36a8d364de316ce963c88b3ab3"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libtorch_global_deps.so",
+      "bytes": 3856,
+      "sha256": "e2c90c18c0b56e6b0ba222f242741edfa0f7fb6c4530b0aea88fc6d11ac3ab99"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/torch/lib/libtorch_python.so",
+      "bytes": 20230800,
+      "sha256": "ef2d7b6e7fc7b261f2c364e1eb35255feb8bd7386d4709e661ec33c243495415"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/onnxruntime/capi/libonnxruntime.so",
+      "bytes": 19809824,
+      "sha256": "8a4e052825a45aac0642d2df46d4cfc696735c3193a5a0ee0f0c3e95918578f7"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/onnxruntime/capi/libonnxruntime_providers_shared.so",
+      "bytes": 4400,
+      "sha256": "338f0cb7e912b400c72b2113800ca32127595d6626eb2037bb8a9f372214259a"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/onnxruntime/capi/onnxruntime_pybind11_state.so",
+      "bytes": 21569008,
+      "sha256": "b7251de41ff3195e9bb1957c6e6d95f47dffb01174894e9bf39f7816f7e53372"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_multiarray_tests.cpython-313-aarch64-linux-android.so",
+      "bytes": 107848,
+      "sha256": "5b563927325272dd0cd3a2aaba0a01a6e27e526c9a56d12534599fea3d8adec2"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_multiarray_umath.cpython-313-aarch64-linux-android.so",
+      "bytes": 3044616,
+      "sha256": "12b52d7a2b07f88c742c7fabfda13be9dcbdff3e9ab59f9426ffba6150169aa2"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_operand_flag_tests.cpython-313-aarch64-linux-android.so",
+      "bytes": 8128,
+      "sha256": "8db8a5d754dcec432ccc753ae0f57423d520c65daba3147fbf5d979f0212dcce"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_rational_tests.cpython-313-aarch64-linux-android.so",
+      "bytes": 30448,
+      "sha256": "e53f11f37209563624cb51ce9a925478fc694caf1d65b0c3b9352e3ccb7bc7b7"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_simd.cpython-313-aarch64-linux-android.so",
+      "bytes": 223344,
+      "sha256": "8cdf7c61a88fe2644c905d830fa084a7d51945a2797ccf32a3104badad1ea297"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_struct_ufunc_tests.cpython-313-aarch64-linux-android.so",
+      "bytes": 9200,
+      "sha256": "ddf2d84ea992388d34fe123109c4817b9324cab8406beb125b631ab4b42e8cbb"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/_core/_umath_tests.cpython-313-aarch64-linux-android.so",
+      "bytes": 27936,
+      "sha256": "cad8d66646f76cbc02a40a3a3e28e95a7745bf486344191600b4a3bf65772f5d"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/fft/_pocketfft_umath.cpython-313-aarch64-linux-android.so",
+      "bytes": 396256,
+      "sha256": "e69dc849aa346de190047e1808c78eceaee850177adcbe203575ab6fc1cb25f3"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/linalg/_umath_linalg.cpython-313-aarch64-linux-android.so",
+      "bytes": 104096,
+      "sha256": "f856c3e33de908574f9c2e8afe9dd20c72e85e947b216d4acd27d5d2c9255b47"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/linalg/lapack_lite.cpython-313-aarch64-linux-android.so",
+      "bytes": 14000,
+      "sha256": "25caded3762252cf5f0ac7d2747f1ad92f7cac17cd7088ea8b9069137cfb1fa0"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_bounded_integers.cpython-313-aarch64-linux-android.so",
+      "bytes": 177320,
+      "sha256": "0276e1e0ba9c54075a4a5ad11a46b322305009d04e89ba5300fe5e2aa7399135"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_common.cpython-313-aarch64-linux-android.so",
+      "bytes": 142432,
+      "sha256": "439035eff50ec772d56ae55fb4ea817dfa3aa4f5491e3ea657e3c2d2eb6412b7"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_generator.cpython-313-aarch64-linux-android.so",
+      "bytes": 506552,
+      "sha256": "d733fbb3231ae770a9dc8328353d095f541015cd9fddac365c5a862de40ade02"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_mt19937.cpython-313-aarch64-linux-android.so",
+      "bytes": 77176,
+      "sha256": "e417a2c31d7454b18ead234349f1dcf0dc95b298b88a2f9ffacf71b0af8e5a2f"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_pcg64.cpython-313-aarch64-linux-android.so",
+      "bytes": 84528,
+      "sha256": "391a0edbbb58ce0cb30ec63a06aebdf5b55f81f1644a9aa12277cd2fb8a682ae"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_philox.cpython-313-aarch64-linux-android.so",
+      "bytes": 69952,
+      "sha256": "a8cddd1c4da8646fc5d19d1850eeca3fe8544d6f050b6278e12d821e289fd02f"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/_sfc64.cpython-313-aarch64-linux-android.so",
+      "bytes": 54096,
+      "sha256": "f727b7d78663bee55339aac36fb395cbe7a5e6a59aad4357620976e747b43c0b"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/bit_generator.cpython-313-aarch64-linux-android.so",
+      "bytes": 134184,
+      "sha256": "2ec8f46d7d301e44e08a9ec7e09a4f53e4abd139030b2fd3095b60fab9f24061"
+    },
+    {
+      "path": "/data/data/com.termux/files/usr/lib/python3.13/site-packages/numpy/random/mtrand.cpython-313-aarch64-linux-android.so",
+      "bytes": 417296,
+      "sha256": "0b3fc8dc579e1d8bf8056512b2975eaf56e245c6ee630bae54bb9d5f49301307"
+    }
+  ],
+  "precision": "BF16-stored decoder, existing layerwise FP32 reference; MiniLM ARM64 qint8 ONNX -> FP32 normalized feature",
+  "injection": "one slot prepended at position zero; EOS residual z=eos+W@x",
+  "optimizer_updates": 0,
+  "encoder_weight_pin_matches": true
+}

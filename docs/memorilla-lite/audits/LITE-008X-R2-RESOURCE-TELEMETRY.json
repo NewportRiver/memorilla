@@ -1,0 +1,19 @@
+{
+  "schema": "LITE-008X-R2-resource-telemetry-v1",
+  "status": "ENGINEERING_EVIDENCE",
+  "production_rss_ceiling_bytes": 268435456,
+  "scientific_reference_rss_ceiling_bytes": 1073741824,
+  "minimum_available_bytes": 536870912,
+  "cpu_only": true,
+  "numerical_threads": 1,
+  "computational_subprocesses": 1,
+  "batch_size": 1,
+  "decoder_sequence_length": 32,
+  "latent_slots": 1,
+  "soft_deadline_seconds": 240,
+  "hard_deadline_seconds": 300,
+  "cumulative_scientific_seconds": 0,
+  "optimizer_updates": 0,
+  "persistent_experimental_processes": false,
+  "note": "Engineering fixture telemetry is retained outside Git; no scientific model execution was authorized before Gate 2 completion."
+}

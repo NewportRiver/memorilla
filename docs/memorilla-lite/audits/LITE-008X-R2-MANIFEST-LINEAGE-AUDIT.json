@@ -1,0 +1,1052 @@
+{
+  "schema": "LITE-008X-R2-manifest-lineage-v1",
+  "baseline": "2a0508854f9bf1d6ed9e867b64fbc38124d0074a",
+  "old_manifest_sha256": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+  "final_manifest_sha256": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+  "final_manifest_actual": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+  "feature_file_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "git_fsck_unreachable": "",
+  "scoped_git_blobs": [
+    {
+      "git_blob": "9306b62c2ffb4e2d3da0f3d54d108d7a69f5d531",
+      "path": "docs/memorilla-lite/audits/LITE-008W-ARTIFACT-INTEGRITY.json",
+      "sha256": "4c0aea65e6fdee3b94ac148271bfe9acb9600ff6b17e2ebdf503c4bcbdf61cd9",
+      "bytes": 585
+    },
+    {
+      "git_blob": "5d16803f7e2d484f427a1c33face7316a63eae7e",
+      "path": "docs/memorilla-lite/audits/LITE-008W-CONTROL-COMPARISON.json",
+      "sha256": "ab4ee539be4890aec1a5df63b996435f6da21299a97836882a924eeb8fdce115",
+      "bytes": 320
+    },
+    {
+      "git_blob": "4ebfdde258f1407d8dfadd6c03cb1fadd99d5e2c",
+      "path": "docs/memorilla-lite/audits/LITE-008W-DATASET-MANIFEST.json",
+      "sha256": "08e4431f48410314fd341d76bc6c21074f314ca8333bafc3310dac5b8bd86327",
+      "bytes": 393
+    },
+    {
+      "git_blob": "91d7a2cba0c80c07d1ce8fa35ad1b88e0061ef80",
+      "path": "docs/memorilla-lite/audits/LITE-008W-EXPERIMENT-PROTOCOL.md",
+      "sha256": "f898536cf25e1b2cab47ace34e33b5b2de1e966754d916127501137be0c2da70",
+      "bytes": 629
+    },
+    {
+      "git_blob": "b856eb14d9f31f6856471c5e06fabdfe9f674a43",
+      "path": "docs/memorilla-lite/audits/LITE-008W-GO-NOGO-DECISION.md",
+      "sha256": "9b630477081ba86976cadb0e7019e9bd5baacd4a4486e36dca8d592de6589f8b",
+      "bytes": 411
+    },
+    {
+      "git_blob": "9c30ecf0819ebe20d29d23428f9ad126c6dd4725",
+      "path": "docs/memorilla-lite/audits/LITE-008W-HISTORICAL-CROSS-VALIDATION.json",
+      "sha256": "18b7fe9d2bfecda8a9279d0743f0cec5aa6a56ee84b341b8f0b243f53d167daa",
+      "bytes": 15531
+    },
+    {
+      "git_blob": "74c048cf02c9ad00030b1adda4ef1b9aaff579bf",
+      "path": "docs/memorilla-lite/audits/LITE-008W-INCREMENTAL-LEARNING-FEASIBILITY.md",
+      "sha256": "eefb85237be680e3fad9f8b29f110aa6800ae7b7b9150cd309839ba7b72544d4",
+      "bytes": 877
+    },
+    {
+      "git_blob": "06c5798d6b396500bc19de4a056f6807e490ea9a",
+      "path": "docs/memorilla-lite/audits/LITE-008W-INDEPENDENT-DEVELOPMENT-RESULTS.json",
+      "sha256": "22c206558a4312b2b5c7a1538adcec24442d98c622823eaf75fde9e7d69c1bd7",
+      "bytes": 317
+    },
+    {
+      "git_blob": "a8e16d02aec1beb119d3b36adc60692c37602765",
+      "path": "docs/memorilla-lite/audits/LITE-008W-MATHEMATICAL-LEARNING-RESULTS.json",
+      "sha256": "036c5d1a75eb4e4cb06d9a5f20e1773ed98898c7ddca9e368e061590e62d956c",
+      "bytes": 294
+    },
+    {
+      "git_blob": "246d4b8eeb8d54e24cc4a80759cebbc19ef89cbf",
+      "path": "docs/memorilla-lite/audits/LITE-008W-NEXT-ARCHITECTURE-DECISION.md",
+      "sha256": "adb28429804a6601da18f3b9a37e0a424588a792f0e6f134fae2f0b68aeb1d57",
+      "bytes": 553
+    },
+    {
+      "git_blob": "44df251d3eb80b5fa10e430ac935cd5a55e909f1",
+      "path": "docs/memorilla-lite/audits/LITE-008W-PRIOR-EVIDENCE-AUDIT.md",
+      "sha256": "192ad168ff5e5d136db8bad0bd5f221d17a044eacfa1665b72e039c2a7d8e089",
+      "bytes": 655
+    },
+    {
+      "git_blob": "7b2b74ac3131cfd258cbb1106e3035c84edefaa7",
+      "path": "docs/memorilla-lite/audits/LITE-008W-QUERY-CONDITIONING-RESULTS.json",
+      "sha256": "f59fd51eed210b440e7c6696a1caeb72715b782130060a26b2be56e8a71de573",
+      "bytes": 133
+    },
+    {
+      "git_blob": "c6f380aa8d40360020793d9d5201ccb175e5b795",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-ALGEBRAIC-IDENTITY-AUDIT.md",
+      "sha256": "85ad07b87d174574702ed0ee8bbbddfbe4dce4ec9fb8ae0d65eb0579176c1d49",
+      "bytes": 718
+    },
+    {
+      "git_blob": "efce2286842ee079fb492bdc8e51c60f45de3159",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-DEPENDENCY-RECOVERY.json",
+      "sha256": "0637505f72e6bb97545241a36630b329dfed78525429d840c52bd4df6b456f1d",
+      "bytes": 742
+    },
+    {
+      "git_blob": "137b8247645174f22c1b20185c52bed67127855a",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-ENVIRONMENT-INVENTORY.json",
+      "sha256": "6f95188bca016fd9a1db322384a40a3650763d1bd905b4fe6ba607aee6c86616",
+      "bytes": 1034
+    },
+    {
+      "git_blob": "60a2111968f343d4d59a6ef9bcf32f6e8542f737",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-ENVIRONMENT-ROOT-CAUSE.md",
+      "sha256": "b52c3beafa5c953d32a81865dbd438cc373ce63cebfee1e0da36377f8294919c",
+      "bytes": 1018
+    },
+    {
+      "git_blob": "471d2f4651469c556d92e7e6ec0ed5d9fc5aac64",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-GO-NOGO-DECISION.md",
+      "sha256": "ec0e751db4af73d9b4f4afd4496b56c1336f9979b5c57ccd485d6fa0370cd8f6",
+      "bytes": 626
+    },
+    {
+      "git_blob": "eb34c654f482bed5ede32ab3d50d13027f93564a",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-PREFLIGHT-RESULTS.json",
+      "sha256": "ea132121d86238e131a9d791b7149a9f11257e5ee6da33d2e69b34028596673d",
+      "bytes": 2898
+    },
+    {
+      "git_blob": "75595a90639bfc89c441433a2c844a4b567d6f4d",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-QUALIFIED-ENVIRONMENT-MANIFEST.json",
+      "sha256": "8d08d8de3e94cba38ffe52cf6423d43ea271619fbbb9c2f3143228c4a4b1cf86",
+      "bytes": 2007
+    },
+    {
+      "git_blob": "0ee2c46fc09bb0ac5b7f7facd6847791b69f956b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-REGRESSION-RESULTS.json",
+      "sha256": "800f8eaa47abaf2e7fbf06291f0968a0ab4be30eb0182417fa2ea94b629f964b",
+      "bytes": 479
+    },
+    {
+      "git_blob": "3975b14ae44354d3e485cea04889706193b1e833",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-RESOURCE-TELEMETRY.json",
+      "sha256": "b39f1ac9b3d9d7cd79c493f6024acd917d3fb3926498b32308f8135f23527c58",
+      "bytes": 673
+    },
+    {
+      "git_blob": "44766b20060cb8f9ba67eee4ca3be46af254a4ef",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-RUNTIME-REQUALIFICATION.json",
+      "sha256": "488efb2ae9f39a0e1af975450e0803b4ae624769ad59ddc75e677e34832b9334",
+      "bytes": 4157
+    },
+    {
+      "git_blob": "db47c29253742b7ad46856fbe9f4dfdbab3ad984",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R1-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "476a5e14110d6df9bbbf21685e56e8a0c779402ba065fd73fac86264d4773948",
+      "bytes": 526
+    },
+    {
+      "git_blob": "0cb98950bcfb992ea136a7434fdd4957320fc5ad",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-ARTIFACT-INTEGRITY.json",
+      "sha256": "8f0e1920fe91088e4f4b46e3ea662acf433d30fc26c27665c43d33e598d8f7c5",
+      "bytes": 742
+    },
+    {
+      "git_blob": "839434f85c0195df375e17e196d33a1975d7155d",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-CONTROL-COMPARISON.json",
+      "sha256": "00d98214cd3d4f728afa6591da2803d94aaac7ce7c427e59d07edcfe8fb65561",
+      "bytes": 429
+    },
+    {
+      "git_blob": "bb50d78a7c0bd002cf11c99ea8642d468649c19e",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-DATASET-MANIFEST.json",
+      "sha256": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+      "bytes": 8819
+    },
+    {
+      "git_blob": "277e1c6cb0bf7c78a727d2cdd03aac304dc714ee",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-EXPERIMENT-PROTOCOL.md",
+      "sha256": "47e2173083a0768cb6e0b5dabf3c96a87d7d64a68c2018c665b06968cd9b1efa",
+      "bytes": 760
+    },
+    {
+      "git_blob": "0ec94ff579146ee3775af18f1256f6eda1aed8a1",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-GO-NOGO-DECISION.md",
+      "sha256": "649f5ba0a92ee140992afd61fbc9746156eba2e5c6e3e64eb8392f6ae1232a71",
+      "bytes": 606
+    },
+    {
+      "git_blob": "7c29e0b47dc64199424a87e23a9dfbdebaf3943a",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-HISTORICAL-FUNCTIONAL-CROSS-VALIDATION.json",
+      "sha256": "9e038843ff9e9ffeeecbc1cf725bc160d63ce7b1cfdeb04e8baafa3f182f15a1",
+      "bytes": 34812
+    },
+    {
+      "git_blob": "9302e94cf37eca4a2d5b95bc13588e7f7a128920",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-IDENTITY-VERIFICATION.json",
+      "sha256": "f52514a6ec0a78b109cc1da0fe26c5d22d77e282744fda291ab1abee54e966de",
+      "bytes": 677
+    },
+    {
+      "git_blob": "b922dc9cbd070b8ba69efd30d7491994c5d0118f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-INCREMENTAL-LEARNING-FEASIBILITY.md",
+      "sha256": "c800248990d4b563d4c83c6756bd1b9e99a5b4813390caa93a2551aac8c23fba",
+      "bytes": 668
+    },
+    {
+      "git_blob": "959ccf2d042e9106ff3baed7e321cf0584fad0c6",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-INDEPENDENT-DEVELOPMENT-RESULTS.json",
+      "sha256": "65eb0334b3c78b07d36e491c10b62d7bd0ed5d4dcc08adba0bb5149408b6374d",
+      "bytes": 319
+    },
+    {
+      "git_blob": "5697b6c60522b3aaff5a27f77c08574c983b6ce5",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-MATHEMATICAL-LEARNING-RESULTS.json",
+      "sha256": "42905d8f3893d0dffc8e4b856c80442935dbb6e8601b73e5e5cecef081112bc0",
+      "bytes": 347
+    },
+    {
+      "git_blob": "b419bde7270b84936113d63fc759fea1137e388f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-NEXT-ARCHITECTURE-DECISION.md",
+      "sha256": "c2be1b592e1e6077809f4ce2e0b5fda6bdc7558bbffc3591c4dce876eaa00fc6",
+      "bytes": 593
+    },
+    {
+      "git_blob": "b397def34d145fc1857551c73e34c130c2711b4c",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-PREFLIGHT-RESULTS.json",
+      "sha256": "67e6007499d9e9c4f4fd638fba46603df2d09fbd7acac286ab61944fa34c652b",
+      "bytes": 2898
+    },
+    {
+      "git_blob": "6e28606ef4aeb8079e2d2cc13411c36a841b0494",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-QUERY-CONDITIONING-RESULTS.json",
+      "sha256": "86cbddac8128bfa2258a6b54c2d62fd5ff62dd0360c32ae65c12e0b5d228f30d",
+      "bytes": 188
+    },
+    {
+      "git_blob": "0f02e64e7eaf4045fa2c723d031be866ce39dfb5",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-REGRESSION-RESULTS.json",
+      "sha256": "ee196572bbb4b40f2ff18ccb8cbe6655e888d6fa2907bb8b7ab595c65561a54a",
+      "bytes": 477
+    },
+    {
+      "git_blob": "a495a28016f9134c7f1f0bcea1794ac2211702a2",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-REGULARIZATION-ANALYSIS.json",
+      "sha256": "f3b96c81063ebda4f6bc8c873d8f7c4271e4a6a07b501f80d226a42a36858f3b",
+      "bytes": 34819
+    },
+    {
+      "git_blob": "7e816f0322c4960f079af05cae7388be05088525",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-RESOURCE-TELEMETRY.json",
+      "sha256": "4b05a8c7b4454e7e8a326f45e8fdd531e77296bfdb2c9c5e1da4daa2d6c3d33e",
+      "bytes": 834
+    },
+    {
+      "git_blob": "7ff19bd12897a3a4169afdb32a2e6cd870c4b959",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "cee52f6ee8a3b5a70006a73a7cd37a79fa4e63fb746c1f7c5126864802dcf1f8",
+      "bytes": 623
+    },
+    {
+      "git_blob": "4dd3f2018cbf898e373d1b062c757778d5b6a0fb",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-TEACHER-ARTIFACT-MANIFEST.json",
+      "sha256": "efe604303480bca420f07d777f2be4150a35e6bd54b069a1a17f11942691ef37",
+      "bytes": 473
+    },
+    {
+      "git_blob": "4df438d99f48d4a4f2f8f384f31fb133c3584c96",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-TEACHER-GENERATION-RESULTS.json",
+      "sha256": "348b300c1fef5c97adde00d53b3eeeb891f68ab251ac3381d5f6f4cad22821f4",
+      "bytes": 759
+    },
+    {
+      "git_blob": "73c1f3f7a2ea541214529be19c730853e488a5c4",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-TEXTUAL-COMPETENCE-RESULTS.json",
+      "sha256": "a1f46ae6b6d39d1876b0b7a65ec055ea254f493e96f32374ca39b3cca850126c",
+      "bytes": 5479
+    },
+    {
+      "git_blob": "363decd89abf6fc11ec440ba5c4349affb568c03",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-ARTIFACT-INTEGRITY.json",
+      "sha256": "23f728ea29ff0a959785ab84e50453820bb5fb30ad8c436224a43b8cabc72422",
+      "bytes": 624
+    },
+    {
+      "git_blob": "e028e36521dc5ec8358d9b764b106a00c5e37078",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-CHECKPOINT-RECOVERY-RESULTS.json",
+      "sha256": "842201f049730afc8484997707f0d30df7f38f36704e2d20b1d1ac174acf5861",
+      "bytes": 446
+    },
+    {
+      "git_blob": "3c9d113858cb4e5190c11a34c0c37b8d5d44c682",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-CONTROL-COMPARISON.json",
+      "sha256": "e74cd9a9090451344fdee1475413d4f314b28aa32a816915505d1205230275dc",
+      "bytes": 44990
+    },
+    {
+      "git_blob": "a5d497a79a220c6d3646f139b7232af47f69f198",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-CUMULATIVE-BUDGET-AUDIT.json",
+      "sha256": "279572c24c7fdeb6b4dddcd8dddcb304801c32816054f3f192dddc92567982fa",
+      "bytes": 480
+    },
+    {
+      "git_blob": "a2f0f240e6196c83e74ea98a76054dc0a199f670",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-DATASET-INTEGRITY.json",
+      "sha256": "339ab0c16bf719878cda58507bb7ed719873eac38e743e3f98956badf391489b",
+      "bytes": 497
+    },
+    {
+      "git_blob": "f1541adb610f673fc072d4f09cc9edba71e55939",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-GO-NOGO-DECISION.md",
+      "sha256": "ac86ab22a71adf59081d6a8cefbbe190152059e73f7312838ace31e91ced565a",
+      "bytes": 624
+    },
+    {
+      "git_blob": "8bc174289cd93fef8cfe7bcbcdb0d842f02c9460",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-HISTORICAL-FUNCTIONAL-ANALYSIS.md",
+      "sha256": "812612f422d242d8bdab6fecb90d0fddd0a486c3ca065016c3cbf6995655aa36",
+      "bytes": 853
+    },
+    {
+      "git_blob": "bc9cc13db8421c92c719de5fe2e992431fe27cc9",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-INDEPENDENT-DEVELOPMENT-RESULTS.json",
+      "sha256": "5eca724285cc9a75d815431ff7d182a631963ff667a825c3ab7d9038d121e857",
+      "bytes": 45162
+    },
+    {
+      "git_blob": "3eee5a614e8f522f1d71f77efcce39e2347a164f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-INTERRUPTION-ROOT-CAUSE.md",
+      "sha256": "df8b0c15106ce38c5afc5966150be9a0eceeb971952a0919e3f1471b52e9dc99",
+      "bytes": 712
+    },
+    {
+      "git_blob": "54cebe2c30669595c67d200e010427ea76f785c7",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-MATHEMATICAL-LEARNING-RESULTS.json",
+      "sha256": "e20ca6f6412627b8358a5daa49bb6155a78192f27e3de50bddddfbd5ed4630ee",
+      "bytes": 4542
+    },
+    {
+      "git_blob": "7db798000138a4f2016793161b458bf2a5db80a3",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-NEXT-ARCHITECTURE-DECISION.md",
+      "sha256": "789050e3c0c7c480203dc1a8db1906a5fb38ba8d3758ed2f3027a94dc15839bd",
+      "bytes": 639
+    },
+    {
+      "git_blob": "301acca470c685f2e94bab70010c35336ffaa37b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-QUERY-CONDITIONING-RESULTS.json",
+      "sha256": "a5ffc7c40cd8391377f251635e4def23af969f50feddf278dbb94bbde1689b8f",
+      "bytes": 199
+    },
+    {
+      "git_blob": "d1a3ed7ae14995548bd07c58cfce6365ff537f65",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-REGRESSION-RESULTS.json",
+      "sha256": "6007aa735696b3ea7a6f35f5e18858d9acd1e014c91930b0866cd4aadcc204fc",
+      "bytes": 411
+    },
+    {
+      "git_blob": "9b3463c4cc0dc84b6730004463a12846517915a7",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-RESOURCE-TELEMETRY.json",
+      "sha256": "e9f7f5ca09e5d0befc775796a2d0a49b085cd93001e70c17bbec853bfc7ddf40",
+      "bytes": 710
+    },
+    {
+      "git_blob": "83fb0287c181274a6c3ec97e27798ecb6cfd1239",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-SCHEDULER-QUALIFICATION.json",
+      "sha256": "cc235364aae8f6587a607b3ca397c195db61f86079fd4a5b723f05c328089248",
+      "bytes": 369
+    },
+    {
+      "git_blob": "7aa123a629f1fcebcdc6b413d149e0f801dcce8e",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "124ec6d59dbba1e9f8090c3a13b9a4291526a01af9b9a973e34f30fccac391b6",
+      "bytes": 707
+    },
+    {
+      "git_blob": "528e72c890a99540f35a8366308078b6c380458b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-TEACHER-ARTIFACT-MANIFEST.json",
+      "sha256": "6c50dce8cd92fb1fe3d7bc96add2a1c20b4b4d0bbc903814093dace480496883",
+      "bytes": 5789
+    },
+    {
+      "git_blob": "d0159dd20e2734c7fe074eebe92edc1ceebfd355",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-TEACHER-GENERATION-RESULTS.json",
+      "sha256": "591fd5307648c0b2ec1f6754f8f38b646346d706bd5a4bc6146dc7cd1652ed7d",
+      "bytes": 619
+    },
+    {
+      "git_blob": "119648244e269f64d318e23183f0af425647be6f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-TEXTUAL-COMPETENCE-RESULTS.json",
+      "sha256": "e947bba9dd5bc93e331224043b0ee95f99fa0604a38ef4618f2d5495c49d4e44",
+      "bytes": 14290
+    },
+    {
+      "git_blob": "e33e6def4c8141cfcbafade9ae054ed639ed7bb9",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R3-WORK-UNIT-CONTRACT.md",
+      "sha256": "c116af1d38e0eb902e67f81b2a6e84b171c60de114508df5dba76fd5a70e5810",
+      "bytes": 772
+    },
+    {
+      "git_blob": "e3639c9da46d2b26853633950fa5e3ad14da7611",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-ARTIFACT-INTEGRITY.json",
+      "sha256": "8fa2b1724d95800eb3ba778c1e6aaeea9b4257a9782f72568ed8ea6a67eb5272",
+      "bytes": 3432
+    },
+    {
+      "git_blob": "7b00d11162776a91e717e83c8639c9efcd9c3e1b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-CONTROL-IMPLEMENTATION-AUDIT.md",
+      "sha256": "240c19d2704c3d4231181fe8d784932e02e97818282818106c0295907e6591f7",
+      "bytes": 899
+    },
+    {
+      "git_blob": "528303bc3353c89cc0769004ef752a7b902ea78c",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-CORRECTED-CONTROL-COMPARISON.json",
+      "sha256": "106812cd589071351e1d8412d4c93d0a3a19a824517345782d982b9a04043cc8",
+      "bytes": 996
+    },
+    {
+      "git_blob": "ffaa310a9c1c6812ba123e2eb73d731fe64cc9a2",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-CUMULATIVE-BUDGET-AUDIT.json",
+      "sha256": "7a3788fe04d9d15d4fc9d9cf691a4f1d2dcdd8ad0152869a22504518ae77052b",
+      "bytes": 281
+    },
+    {
+      "git_blob": "88d50a48b74f69d5f686a202d29754c93a36fb59",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-DATASET-SHORTCUT-AUDIT.md",
+      "sha256": "123473fca03736e75d8ce80d0cb130d74e420c89561b2171700d5c408ff8fd1d",
+      "bytes": 1172
+    },
+    {
+      "git_blob": "e1866694971ae01733302e2edfe335296a3db8e2",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-EXPERIMENT-PROTOCOL.md",
+      "sha256": "4f6d9f65c7bcc7753f6ef0ae57fedbb003d388f2d6581d6b68e483f5907f3500",
+      "bytes": 817
+    },
+    {
+      "git_blob": "6dcb73b50c05d77bac311f0c1e3af6e796efa80f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-GO-NOGO-DECISION.md",
+      "sha256": "36edad5d008e9dfdb0de3176c159f664d832b8efec4b041336067d36f4e8d964",
+      "bytes": 761
+    },
+    {
+      "git_blob": "27e8b06387f432b4edf5af6d71092d07b735fe9b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-INDEPENDENT-REPRODUCTION.json",
+      "sha256": "a4e2acb8678c6cedea6079e25460cc13e6f64ea20b48188bf17dec0d99d228b3",
+      "bytes": 109981
+    },
+    {
+      "git_blob": "578f6ace49eea4db82b8df87b15207b5cffdc1ee",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-NEXT-SCIENTIFIC-DIRECTION.md",
+      "sha256": "26e2baed82571b56621da732460c2dc432d27e4dd39854ea695a499299688633",
+      "bytes": 651
+    },
+    {
+      "git_blob": "95bb571241d4312a3885e16a6e3e75f70e35b57c",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-PROJECTION-COMPARISON.json",
+      "sha256": "8f62e7ff60cc6c63b1a4699b802e5e99a33721671319bbe2a54d3f823dedc270",
+      "bytes": 53251
+    },
+    {
+      "git_blob": "f45a007e06faf8a02622cbf5bb22af86b7c35f55",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-REGRESSION-RESULTS.json",
+      "sha256": "f25561adda6dcdacbbe1d758067b1597b726f12a8f37939027152da5fd8504ca",
+      "bytes": 329
+    },
+    {
+      "git_blob": "bbc3b01193b3a5d1f52f9914c219cc72bab1864b",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-RESOURCE-TELEMETRY.json",
+      "sha256": "fd2354ceac0a60bff6d52b0a3e03ede5a0dfd9791bef2985835b976e9b8e9532",
+      "bytes": 523
+    },
+    {
+      "git_blob": "db4237f1c6bfa34e39f31daa67c2433223480136",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "265aa17e968596246c8b21fbef10b6a1e243bf63a3dfe1d7f1441644d594f23a",
+      "bytes": 723
+    },
+    {
+      "git_blob": "71002dfba35729e2cf0b0dca3235bce49c4123c8",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-SEMANTIC-MECHANISM-DIAGNOSTICS.json",
+      "sha256": "076befbb6ad58592c0f4d1c2d1243151e06d8958e9ebcb0c837a1e92b2db8942",
+      "bytes": 46103
+    },
+    {
+      "git_blob": "3447f6fad2c7e930121c7f26d5932eb56147f868",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-SOFT-PROMPT-CONTROL-RESULTS.json",
+      "sha256": "aa3f2532ea89a85464a4034290af6934ad922613426f516bf3da88911d65a8ef",
+      "bytes": 52944
+    },
+    {
+      "git_blob": "d37524a1fd3e1e634d3795017246393b9bb7da7c",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-SOFT-PROMPT-TRAINING-RESULTS.json",
+      "sha256": "21faebf3dc04bbf3864905bf50c68b76e4fb727e04ea1b450eeb1fc7f725e297",
+      "bytes": 793
+    },
+    {
+      "git_blob": "51520ea8ef2b31cd0aab5e1cc1764f8769c86450",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R4-TEXTUAL-COMPETENCE-AUDIT.md",
+      "sha256": "f2d6b4ef0c275e0d25a1df8eed1fb13323a31678ce53f7effcb983edd567aa3b",
+      "bytes": 1800
+    },
+    {
+      "git_blob": "f0be0c655790b43fb1754a5a94d0d4fa2201e000",
+      "path": "docs/memorilla-lite/audits/LITE-008W-REGULARIZATION-ANALYSIS.json",
+      "sha256": "5d59b45a5924ee9dae4879bc23b3763199de780d0e7bb05261082e4ccd756590",
+      "bytes": 15476
+    },
+    {
+      "git_blob": "a323cf2d98b87575fc034ddacb63f0b7e1e15ccd",
+      "path": "docs/memorilla-lite/audits/LITE-008W-RESOURCE-TELEMETRY.json",
+      "sha256": "4e93386769bd5386d93fd47ce21c5cb2bc4c0ea4a47aaf7a55719f388237f969",
+      "bytes": 552
+    },
+    {
+      "git_blob": "f81f86b681c205517d48705739ffc2232f0526e8",
+      "path": "docs/memorilla-lite/audits/LITE-008W-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "8b2e0dd997cbe8f3351f68f03aaf6b1193b4f63571c83de3a56aa474bb970ced",
+      "bytes": 453
+    },
+    {
+      "git_blob": "aa22f3bea46db1c2c5bde6d5329fb57d5118d23f",
+      "path": "docs/memorilla-lite/audits/LITE-008W-TEACHER-ARTIFACT-MANIFEST.json",
+      "sha256": "eda568017a10644cebdd3a5adfc5e5d633be4f1dac04eac063d60521f434a700",
+      "bytes": 224
+    },
+    {
+      "git_blob": "7cffb7a55f827d8c11700af6657721c762bdf91e",
+      "path": "docs/memorilla-lite/audits/LITE-008W-TEACHER-GENERATION-RESULTS.json",
+      "sha256": "5fa7bae9a3ce56a3ca43c5e12ba2a4e3ef3a3db0b88097c11e4720e4023297ce",
+      "bytes": 271
+    },
+    {
+      "git_blob": "aff57e42cca1b44dff9da804d683423d8ffb4b73",
+      "path": "docs/memorilla-lite/audits/LITE-008W-TEXTUAL-COMPETENCE-RESULTS.json",
+      "sha256": "779c1a51abd3489c52de1ad5db7e9319024e10d96bcb81aa73c0568b08ba5701",
+      "bytes": 315
+    },
+    {
+      "git_blob": "8ca6ed6e6ef14ad264853dbaaebbdebda957c3f5",
+      "path": "docs/memorilla-lite/audits/LITE-008X-ARTIFACT-INTEGRITY.json",
+      "sha256": "4fa99a7f8c73f2d95fd7c7bd7406e52592d10a007cd93f4268b4068327e945bf",
+      "bytes": 1398
+    },
+    {
+      "git_blob": "c15416c913de60cba35418130ee2fd1b67891049",
+      "path": "docs/memorilla-lite/audits/LITE-008X-CONTROL-COMPARISON.json",
+      "sha256": "cf4e3585dd6f1ad70b827b11bbf4dc89b457e29a793c99618e2bd0d8b8999edc",
+      "bytes": 5046
+    },
+    {
+      "git_blob": "ff5bb7f43f87259353b91198691e04100c6d2473",
+      "path": "docs/memorilla-lite/audits/LITE-008X-DATASET-MANIFEST.json",
+      "sha256": "86f7c3d83c25ddfe8e8d53e9f140ddc54adaaebabaf99eba219d55d6cb96e99a",
+      "bytes": 39998
+    },
+    {
+      "git_blob": "04781db3cc4473cc8cd1ffa517539aaf3abce94c",
+      "path": "docs/memorilla-lite/audits/LITE-008X-EXPERIMENT-PROTOCOL.md",
+      "sha256": "dac89e24b8baaa443e02e200d9aef540326dc1a1eb0c5f68fac879f37031f72f",
+      "bytes": 743
+    },
+    {
+      "git_blob": "0f08953d29ab853ea3a6f669dc890bc0182f339c",
+      "path": "docs/memorilla-lite/audits/LITE-008X-FAMILIAR-VOCABULARY-RESULTS.json",
+      "sha256": "118d64e438c2f312c39b310b61e3527e67f8713ae4e03cb59ddf1c7ad021a498",
+      "bytes": 1425
+    },
+    {
+      "git_blob": "a5be6b36e805cb5608c9a749836e773e162af142",
+      "path": "docs/memorilla-lite/audits/LITE-008X-GO-NOGO-DECISION.md",
+      "sha256": "c3418bc2b3c96872573eae8bf64d858e7529cd0789e6c46a1d11acfd25a9c3bc",
+      "bytes": 535
+    },
+    {
+      "git_blob": "c15c63d92b731242c91c6a4afab01edd1c04c0c9",
+      "path": "docs/memorilla-lite/audits/LITE-008X-NEXT-ARCHITECTURE-DECISION.md",
+      "sha256": "778a55ca0f0cc3766a2c481ffdedb4f424d9924703350adbffba77adc520c2e6",
+      "bytes": 501
+    },
+    {
+      "git_blob": "c5525a364a4b47481c55080d2a73f779126b9d46",
+      "path": "docs/memorilla-lite/audits/LITE-008X-PRIOR-EVIDENCE-AUDIT.md",
+      "sha256": "6cf2375d27c6c172145b08c3ca39ee55bebef547cd9f7a285611a8292fffdb5b",
+      "bytes": 603
+    },
+    {
+      "git_blob": "77aada3e62c602991096e466c7cb1b559e0c6abc",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-ARCHITECTURE-ALTERNATIVES.md",
+      "sha256": "6593bbda7a6810e9e5b33b3314e068aa4cf58a92b671d2bddafd0c9c0b77bcb7",
+      "bytes": 8015
+    },
+    {
+      "git_blob": "b5377814998ae58b92a393d149c3b8b1ffb758e9",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-BALANCED-RELEVANCE-PROTOCOL.md",
+      "sha256": "2a53b16ade2effaa837916764fb2836d0f75d602bb5c10ec1bd293bc380e89a1",
+      "bytes": 5312
+    },
+    {
+      "git_blob": "cca057575cb50db35344842b62da6bbd56b9c459",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-CORRECTIVE-SOLUTIONS.md",
+      "sha256": "7eb3a3639fcb8f5933609b58b57d8be2d67010a436d79af2d6fd35772fb523ba",
+      "bytes": 4934
+    },
+    {
+      "git_blob": "3b43c65a339b1cd73be944bf3dd6e3d7ccb2beb9",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-FAILED-TEST-OUTPUT.txt",
+      "sha256": "6b3c560c596e2090916a6254e5f5b1b7b46ad1de915f70a78f6bd2c46d91ab6e",
+      "bytes": 347
+    },
+    {
+      "git_blob": "341267772716b58f97ac4b487bb7ccf6ce6acfd5",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-FINAL-VERIFICATION.json",
+      "sha256": "10ab108abbf8471861e24c14d78aed7ab95919747e5cdeac3e788a0848afeb14",
+      "bytes": 2759
+    },
+    {
+      "git_blob": "2c89aab4d6aa9b4d9ea373b8169dcb3cbd8f082b",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-GO-NOGO-DECISION.md",
+      "sha256": "1a751b16dcf887896334eb8511bcaac55a438058b89676916948f93fd9149bb9",
+      "bytes": 3876
+    },
+    {
+      "git_blob": "59541eb1f98d4a01334512c3414ec83d9a7871ff",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-IMMUTABLE-EVALUATOR-AUDIT.json",
+      "sha256": "84e9c10bf1d3dc8212053de2b331d7b7313e4ad6aa47343759331c7f348b48a2",
+      "bytes": 16820
+    },
+    {
+      "git_blob": "936ecd2e2a4b03aaf1d22203bcab06183a6c4825",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-INCREMENTAL-LEARNING-FEASIBILITY.md",
+      "sha256": "a7e6c071cac4d3ad78f2f47e2e67403922f0597a1a81120c1ed537939dbfdaf0",
+      "bytes": 3368
+    },
+    {
+      "git_blob": "e5097d7d75f6ba809ff6a55974c082c0eed30e5b",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-SOURCE-INTEGRITY-REVIEW.md",
+      "sha256": "b5dc62d659a691e3cb43930fccdd7647718924f9938d40732eca39f2acb7c45a",
+      "bytes": 5938
+    },
+    {
+      "git_blob": "e2815daab655eba0be21488d0152488a5b43fa5f",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-TEST-OUTPUT.txt",
+      "sha256": "818adbd622a1192c75e2204bf461a0e2a5a3cc0c5aeee3500aaedf917b451633",
+      "bytes": 99
+    },
+    {
+      "git_blob": "9b0939d0ee30d47850d8c9d6018bda5e99828ee7",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-VERIFICATION-FAILED-ATTEMPT-2.json",
+      "sha256": "2f41d72b8cc93024eb0f24b47416ffe0f8b96b1403fdf01d1863aa5cf79b5dbc",
+      "bytes": 882
+    },
+    {
+      "git_blob": "b00eec5b487f7e63ca510b41bae2d7d165e664e7",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-VERIFICATION-FAILED-ATTEMPT.json",
+      "sha256": "ca74558a0e65b973dae9c6eadaf63e92bf44c9717dd538db16a0330448b0253f",
+      "bytes": 878
+    },
+    {
+      "git_blob": "cb3f7285ae7a71533c41e083bb64bd58c32a85ee",
+      "path": "docs/memorilla-lite/audits/LITE-008X-R1-VERIFICATION.json",
+      "sha256": "5adbc89e1f98f44756eb7727e15ffe49900433af944496e9061087491c05656c",
+      "bytes": 913
+    },
+    {
+      "git_blob": "1e2c32ce6ec7bf0426ed88ce739b731b6b09fecd",
+      "path": "docs/memorilla-lite/audits/LITE-008X-REGRESSION-RESULTS.json",
+      "sha256": "1e190776f5f4da61438765f5aa3e21e0ef5b94b4bdc73c3db21aabee245733c9",
+      "bytes": 327
+    },
+    {
+      "git_blob": "38f88ff2357a592c3149719853749f90e8a4de1e",
+      "path": "docs/memorilla-lite/audits/LITE-008X-RELATIONAL-BINDING-RESULTS.json",
+      "sha256": "2057298b9361aea55ef465c3de9452222f87c235c59196eab90589d32e41fe5e",
+      "bytes": 1426
+    },
+    {
+      "git_blob": "59ba585ee6070a185fbcc5454c263143c97b0710",
+      "path": "docs/memorilla-lite/audits/LITE-008X-RESOURCE-TELEMETRY.json",
+      "sha256": "77ba81a50381fec606d4fa933ae310e1128f882b4e33c98479b1cc6dfed96972",
+      "bytes": 524
+    },
+    {
+      "git_blob": "2c3d83c564e64ba5214bcdbde5e0656b6e3fa8eb",
+      "path": "docs/memorilla-lite/audits/LITE-008X-SCIENTIFIC-LIMITATIONS.md",
+      "sha256": "3e4c3d7d44e058a18757936036001ef9acbc3a8bf10a66ac1b0b3461d54457d9",
+      "bytes": 672
+    },
+    {
+      "git_blob": "dad6fd715f50ebd835cc9feaebb9ade9492e4d72",
+      "path": "docs/memorilla-lite/audits/LITE-008X-SEMANTIC-SHORTCUT-ANALYSIS.md",
+      "sha256": "b57e55668f1c6000ecbfa2785f85c1415e7ce66b69a548c804bc5ac7f69306fe",
+      "bytes": 706
+    },
+    {
+      "git_blob": "5233b1ffde6e74ab213bbc03af3d939744559bfe",
+      "path": "docs/memorilla-lite/audits/LITE-008X-TEMPLATE-GENERALIZATION-RESULTS.json",
+      "sha256": "da48a29b654f03ed79758321ae7de8f86ffcf8dc85146e09a935712dfce727fd",
+      "bytes": 1425
+    },
+    {
+      "git_blob": "609e42c1125a3ff634f883d12c2ca96fd157c497",
+      "path": "docs/memorilla-lite/audits/LITE-008X-TEXTUAL-COMPETENCE-RESULTS.json",
+      "sha256": "062e79db9c05411fdea284be08b9768958008f78f16d87480a864ef970ac5eab",
+      "bytes": 987
+    },
+    {
+      "git_blob": "fd68b6b4d89fafa0741294bca6ab1bf7c354e8b9",
+      "path": "docs/memorilla-lite/audits/LITE-008X-UNFAMILIAR-VOCABULARY-RESULTS.json",
+      "sha256": "a8bd1c90b024a874c1172632e55dce3698ea15defb89ecc861a190fc427cd97e",
+      "bytes": 1425
+    },
+    {
+      "git_blob": "8aef85b82bc211e6759264958d152d30e6a381b4",
+      "path": "docs/memorilla-lite/audits/LITE-008X-VOCABULARY-ISOLATION.json",
+      "sha256": "5f6882f68954a16d0be52a4a9aa3a452599f31ad340e18a68d639496eee5af99",
+      "bytes": 6462
+    },
+    {
+      "git_blob": "b86e62504354d1914b89d58a17c77f3e3ebb11af",
+      "path": "experiments/lite008w/analyze.py",
+      "sha256": "22d755ae9fdaf2c4e5adf93c3174f227d7065b5be1abd7afd2f07806fadf0f82",
+      "bytes": 5228
+    },
+    {
+      "git_blob": "874fefb0da69c88966aacd0d76d0efb7bd4d17b5",
+      "path": "experiments/lite008w/control_utils.py",
+      "sha256": "e17a7a0265d1043b965b582705364b679b6e4c78a2479746ada100787e17f43d",
+      "bytes": 699
+    },
+    {
+      "git_blob": "a69550a87e6f53803513ceff5d9731b40687f6d0",
+      "path": "experiments/lite008w/evaluate_r4.py",
+      "sha256": "8c6cdaf8a5cca586d88b8574b2c48ca31314295364e1531bc2b2a32923a13fa3",
+      "bytes": 5393
+    },
+    {
+      "git_blob": "2046ae09b5ab214391c1c929567bdebd0ad98112",
+      "path": "experiments/lite008w/fit_projection.py",
+      "sha256": "0d3118be7188c1822ed5fc9b594f6d1fc0a6a7f0b0c058c2b5852c4d963b512b",
+      "bytes": 3754
+    },
+    {
+      "git_blob": "f6483ee256c6a052d60cd2cd024634a0692688c4",
+      "path": "experiments/lite008w/generate_teachers.py",
+      "sha256": "ed5a07af0e15be6841320580d4aa635f0d9fe7ce1d9a53ca25852b5210310375",
+      "bytes": 3078
+    },
+    {
+      "git_blob": "1ae69b4d54322124c4f2761c6e7451d1ba548bd2",
+      "path": "experiments/lite008w/historical_functional.py",
+      "sha256": "a7052b1a1dcb26636e2c99e97469f855d96374a9eaf277f4c40d70568b7a2eec",
+      "bytes": 4307
+    },
+    {
+      "git_blob": "e61b297826d9fc380ec605aedefaa0c7dfe2b707",
+      "path": "experiments/lite008w/identity.py",
+      "sha256": "ac90242c6e932d0db58dfe306b20ef0ee2dbfc74a4397af04e82093928a93c46",
+      "bytes": 1094
+    },
+    {
+      "git_blob": "bbf0d138d5befb80db57b2498344f81d50dfc05c",
+      "path": "experiments/lite008w/independent_eval.py",
+      "sha256": "afcb5b2e5d06eafe08fe4ba4bd72a3840ef8dbf76239fcc9db9956595ec2b709",
+      "bytes": 3971
+    },
+    {
+      "git_blob": "b30d41b67b58a063feed02b7c0757e3247a13c57",
+      "path": "experiments/lite008w/preflight.py",
+      "sha256": "df9dbaa1f7bcca0c93df599739650e8f2b58c389a96f74f13515e27a20e0c1ce",
+      "bytes": 2968
+    },
+    {
+      "git_blob": "d9587b7f53e90d0a0f5242451960f428f4877e5a",
+      "path": "experiments/lite008w/qualify_r2.py",
+      "sha256": "ce256ea611a650cfdbdf0cd67a112a7de1c452a2f77d01b9ca6698f14b5073ef",
+      "bytes": 3097
+    },
+    {
+      "git_blob": "c9be7b71c12f74b75b3a4645ebf1f2e083dda00f",
+      "path": "experiments/lite008w/run_qualified.sh",
+      "sha256": "fe53156aca587a3cef3843167a0a71497b52a9f417f70a67aa4e939b13f0dbd2",
+      "bytes": 320
+    },
+    {
+      "git_blob": "f7a67002ced3fcb829e1cce7b028726a12526053",
+      "path": "experiments/lite008w/run_work_unit.py",
+      "sha256": "169591a26ca6fab664264d57a169e96e670174d9d294719fcd429781e57ad70a",
+      "bytes": 937
+    },
+    {
+      "git_blob": "53050244c45dd7f4f849788b18ec3903097f7b41",
+      "path": "experiments/lite008w/shortcut_r4.py",
+      "sha256": "71ad7528113a3aa767013b6c858c620fbae7c89dbc25f9e316cd0a04278e75d7",
+      "bytes": 2916
+    },
+    {
+      "git_blob": "7bf2dbae51df99a255701be97106be9c35dc0ae3",
+      "path": "experiments/lite008w/soft_prompt_r4.py",
+      "sha256": "f079bf18e6428b574aa257c76fa087930aa004093a18ad37d3cbc6ed3edaa371",
+      "bytes": 3751
+    },
+    {
+      "git_blob": "d5202f081b93978c6189fae653bf9ca4532c55d3",
+      "path": "experiments/lite008w/textual_w.py",
+      "sha256": "ed308e90bb2f06b75045fd218d8f0296f46b8e7d7e123b55460e2a0c0791fc35",
+      "bytes": 2433
+    },
+    {
+      "git_blob": "20a73766b1db0aebd5aebd68e3c686f2b85ab4b1",
+      "path": "experiments/lite008w/work_units.py",
+      "sha256": "ba5a86c5ea5c456eabc60b41072ed3d4f44d9769a7d0ea2ff970857f52907c4d",
+      "bytes": 4907
+    },
+    {
+      "git_blob": "36dc3ef5985c58e607ad9d7bc8fb35824a585111",
+      "path": "experiments/lite008x_construct.py",
+      "sha256": "ff07ce38e2f48a7d81ca2790d74bda578fe3387801a0589ee348a7620382dbc2",
+      "bytes": 4940
+    },
+    {
+      "git_blob": "1b096762359bff5101f70d7e9366d2c8e4f3a238",
+      "path": "experiments/lite008x_latent.py",
+      "sha256": "583da9a8e3232f12121d93e1f120a003e1f4307a5c39f2dd9dde5338a716582b",
+      "bytes": 4816
+    },
+    {
+      "git_blob": "f374d8e91b5ddecb1d1566ff815a5d2306cc8957",
+      "path": "experiments/lite008x_r1_audit.py",
+      "sha256": "29adf26daf219e46dbdeebbde10f01d104c6b93b2eb1b554e4608ad1efcb1750",
+      "bytes": 5511
+    },
+    {
+      "git_blob": "075ee1ff9bee20543729debe7951b0b56c6f41f8",
+      "path": "experiments/lite008x_r1_immutable.py",
+      "sha256": "37b2e43b59b8e212a0a3f4f80117fc05f24670227c0dc6b1b41f4a731c60bc98",
+      "bytes": 5424
+    },
+    {
+      "git_blob": "01b6f55339cdbae495cf76194d1e04125bde97d1",
+      "path": "experiments/lite008x_r1_verify.py",
+      "sha256": "d907b7bfa09d3a0f055de2e75d5d6a05984b56a62fc825de99745b3ac7533bd6",
+      "bytes": 4453
+    },
+    {
+      "git_blob": "677e753c5916333f50dd28daeb38bda5fd496bd6",
+      "path": "experiments/lite008x_textual.py",
+      "sha256": "30f2989180c6ee2565f2e3a6bf89d61592494bcb667cac9ede77c2a003da9373",
+      "bytes": 2559
+    },
+    {
+      "git_blob": "f9f57be08f606282028ba1a86a8e517c6c2f76e9",
+      "path": "experiments/lite008w/textual_w.py",
+      "sha256": "47c980c32d2962ef073033bb01a6de22543c2b34c58fa7fa27fb4a495c51971f",
+      "bytes": 2433
+    },
+    {
+      "git_blob": "9e6ecfc1efe82a4e29a06a347fc1061e020072f8",
+      "path": "experiments/lite008w/analyze.py",
+      "sha256": "c96a2f1bbb9ba2c9c990d0c4d8bf2b1f8035aec3c92098c5eab653bc833ba2ba",
+      "bytes": 4538
+    }
+  ],
+  "recovered_exact_bytes": [
+    {
+      "git_blob": "bb50d78a7c0bd002cf11c99ea8642d468649c19e",
+      "path": "docs/memorilla-lite/audits/LITE-008W-R2-DATASET-MANIFEST.json",
+      "sha256": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+      "bytes": 8819,
+      "evidence_copy": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X-R2/provenance-evidence/5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f.json",
+      "status": "EXACT_GIT_BLOB"
+    }
+  ],
+  "serialization_search": {
+    "attempts": 192,
+    "method": "Only existing final JSON values; all vs training-only rows; original vs row-only partitions; omission of two post-data metadata fields; indent None/2/4, key sort on/off, final newline on/off. No arbitrary invented historical values.",
+    "hash_matching_reconstruction": null
+  },
+  "membership_analysis": {
+    "final_rows": 16,
+    "cached_feature_rows": 12,
+    "cached_unique_cases": [
+      "wtrain_00",
+      "wtrain_01",
+      "wtrain_02",
+      "wtrain_03",
+      "wtrain_04",
+      "wtrain_05"
+    ],
+    "all_cached_feature_evidence_matches_final_manifest": true,
+    "interpretation": "Training-content reuse across different manifest memberships is permissible. Content matches do not prove the missing original manifest membership or chronology."
+  },
+  "raw_textual_git_candidates": [
+    {
+      "git_blob": "609e42c1125a3ff634f883d12c2ca96fd157c497",
+      "path": "docs/memorilla-lite/audits/LITE-008X-TEXTUAL-COMPETENCE-RESULTS.json",
+      "sha256": "062e79db9c05411fdea284be08b9768958008f78f16d87480a864ef970ac5eab",
+      "bytes": 987,
+      "has_rows": false,
+      "keys": [
+        "status",
+        "by_group",
+        "all_pairs",
+        "eligible_total",
+        "criterion",
+        "optimizer_updates",
+        "raw_source"
+      ]
+    }
+  ],
+  "scoped_cache_log_temp_search": [
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X/A-LATENT-EVALUATION.json",
+      "sha256": "d196af9f30da5fc53e1184178571a96225eca1a6d4d85c9048fddd2b371018c5",
+      "bytes": 80515,
+      "keys": [
+        "status",
+        "group",
+        "rows",
+        "summary",
+        "optimizer_updates",
+        "candidate_independent_representation",
+        "wall_seconds",
+        "protected_final_holdout_accessed"
+      ],
+      "rows": 8,
+      "group": "A"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X/B-LATENT-EVALUATION.json",
+      "sha256": "ad6d06b95bcf0d9919f4adbfe14d1922251b40e3032e8675e3fa7fdbc9dbe8a6",
+      "bytes": 80618,
+      "keys": [
+        "status",
+        "group",
+        "rows",
+        "summary",
+        "optimizer_updates",
+        "candidate_independent_representation",
+        "wall_seconds",
+        "protected_final_holdout_accessed"
+      ],
+      "rows": 8,
+      "group": "B"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X/C-LATENT-EVALUATION.json",
+      "sha256": "2f392f9d09d0da625965f5649073c45602941f36d3c158f1ac56ea2c4392ed83",
+      "bytes": 80553,
+      "keys": [
+        "status",
+        "group",
+        "rows",
+        "summary",
+        "optimizer_updates",
+        "candidate_independent_representation",
+        "wall_seconds",
+        "protected_final_holdout_accessed"
+      ],
+      "rows": 8,
+      "group": "C"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X/D-LATENT-EVALUATION.json",
+      "sha256": "af7dec426cf4ee53bf30aab6d79017763cc5f92e4efec3e5e869192a09803bc9",
+      "bytes": 80618,
+      "keys": [
+        "status",
+        "group",
+        "rows",
+        "summary",
+        "optimizer_updates",
+        "candidate_independent_representation",
+        "wall_seconds",
+        "protected_final_holdout_accessed"
+      ],
+      "rows": 8,
+      "group": "D"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R2/features.json",
+      "sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+      "bytes": 150457
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R2/update-ledger.jsonl",
+      "sha256": "d7408ca1384f91f68ad44cb082e90bb1d66e008c3473409500844560f15cd826",
+      "bytes": 91088
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/fa4758a2fb8229f59c9bf9db5b023e5cbb19d60c3cd15640fccab53e9b8e5114.json",
+      "sha256": "dbfb595e2123c399651beddcac6cf61ab46aca16fcf7385a867f79839d0968e7",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/0766a396e37f2d7587941888db634f8db9d1c08d00e6e1e955ef8ad4569da2dc.json",
+      "sha256": "dbcaa6054b58849c682016e5f8dc8bb5016b53d28bc07571ecf6400e3e983e6c",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/d94bf98a308077251c3fe9b12192bb0ffa46d340b01e6c174dc0b228efa43120.json",
+      "sha256": "0f8025ebd1f0243a17a29d38c8054dc9826bb130bba62ea211d184c6c3f5971c",
+      "bytes": 2737
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/352a43b6385a25b6d5331a38aeae89f6fa9746770158d9bd3b3d34431b957d2e.json",
+      "sha256": "4af058b8132e2fa22acc43217906c6cb4502b376bb206aeba31ef98d79f03134",
+      "bytes": 2737
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/a02e8ebf8f8d9411856013dcd32b409b2abbb9a1cd5729658c423c139473478c.json",
+      "sha256": "ef722d193b6b286c173798b803d704bad6632485b0364c0d15f1bd57d4241411",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/6f1fa9ac3b4b0ae935475c69a37a2dbe105f2f753e52a2809757f3adf0356faf.json",
+      "sha256": "3584080dbbaa5daaa22a2ff7753455c9952fe6b9c21bbbfd9873f6ef5d18be6d",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/76f33c22b05dfaa2f2c76fea4e82d40d86c9ff376d48c62bea2a1bbf6c7f1ce2.json",
+      "sha256": "9eb9467a14141517a19375bb94be317124ab4cdec72c2267f53e714d468ef928",
+      "bytes": 2740
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/161e1baf30b502eee307336e511827f05dba77ba78d48e612caf77abaa442195.json",
+      "sha256": "c30a1e1caa2bbc08184f8dbb201ff7507ef08cda94098cfeb5611191cffe5b48",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/af73c9ded908092eebd4df2d370cbde87199395b7e5c7df1b216cb0dcac911fa.json",
+      "sha256": "1187be83bd06b8cf1e5d39b3b8d390f5a44d48b1d221e1786a9be74073c53d1a",
+      "bytes": 2738
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/81e1e4ccbafd572b3c2c6130c9896325910106cc4048de454ec97f88d07daafa.json",
+      "sha256": "f9f253bd2f2b17712e125d0d82f7ad3dfb37f0a8c528a292c97fbdeb18150927",
+      "bytes": 2737
+    },
+    {
+      "root": "/data/data/com.termux/files/home/memorilla-lite-workspace/logs",
+      "exists": false
+    },
+    {
+      "root": "/data/data/com.termux/files/home/memorilla-lite-workspace/tmp",
+      "exists": false
+    },
+    {
+      "root": "/data/data/com.termux/files/home/memorilla-lite-workspace/temp",
+      "exists": false
+    }
+  ],
+  "raw_textual_recovered": [],
+  "status": "OLD_MANIFEST_BYTES_NOT_RECOVERED",
+  "constraints": {
+    "protected_holdout_accessed": false,
+    "sqlite_accessed": false,
+    "tensor_loads": 0,
+    "model_execution": 0,
+    "encoder_reruns": 0,
+    "fitting": 0,
+    "numerical_packages_imported": false
+  },
+  "historical_artifacts_unchanged": true
+}

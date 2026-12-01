@@ -1,0 +1,9 @@
+{
+  "schema": "LITE-008X-R2-textual-calibration-pilot-v1",
+  "status": "NOT_EXECUTED",
+  "reason": "Mandatory Gate 2 and historical adapter execution prerequisites were not complete; R2 prohibits proceeding to the pilot.",
+  "pairs": 0,
+  "historical_rows_reused": false,
+  "optimizer_updates": 0,
+  "semantic_acceptance_benchmark": false
+}

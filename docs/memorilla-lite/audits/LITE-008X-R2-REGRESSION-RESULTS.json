@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008X-R2-regression-results-v1",
+  "status": "TARGETED_PASS_FULL_BLOCKED",
+  "targeted": {"command": "python -m unittest tests/lite/test_lite008x_r2_supervisor.py tests/lite/test_lite008x_r2_artifacts.py tests/lite/test_lite008x_r2_pt.py -v", "tests": 21, "result": "PASS"},
+  "python_compile": "PASS",
+  "json_validation": "PASS for R2 JSON deliverables",
+  "git_diff_check": "PASS",
+  "full_regression": "BLOCKED_DATASET_DEPENDENT",
+  "optimizer_updates": 0,
+  "persistent_experimental_processes": false,
+  "note": "The first supervisor run exposed and corrected a test-fixture timing defect; the final targeted run passed."
+}

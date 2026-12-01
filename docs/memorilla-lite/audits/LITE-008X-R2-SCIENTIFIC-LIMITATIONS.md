@@ -1,0 +1,7 @@
+# LITE-008X-R2 scientific limitations
+
+This milestone is infrastructure recovery, not scientific acceptance. Gate 1 passed in synthetic engineering scope. Gate 2 is blocked: conflicting manifest lineage and the ten feature-to-teacher associations were not fully reconciled with independently verified historical bytes and exact runtime identity. Gate 3 is qualified only for synthetic adapter behavior; the verified historical projection file was not executed through the historical matvec path because Gates 1 and 2 were not both complete at the time of that execution decision.
+
+The retained model inventory records current content hashes and file lengths, but current hashes do not prove historical custody. The retained R2 crosswalk records ten associations and unresolved identity fields; it must not be interpreted as equivalence proof. Feature verification, historical matvec, and ordinary-text calibration were not completed. No teacher generation, projection refitting, optimizer update, decoder execution, holdout access, production memory/SQLite modification, dependency installation, or resource-limit increase occurred.
+
+The repository's full dataset-dependent regression remains unavailable in this bounded environment. Gates D, E, and F are explicitly not passed. No scientific semantic NO-GO is issued; the scientific qualification remains BLOCKED pending provenance and runtime prerequisites.

@@ -1,0 +1,28 @@
+{
+  "schema": "LITE-008X-R2-supervisor-qualification-v1",
+  "status": "PASS",
+  "scope": "synthetic engineering qualification only",
+  "lifecycle_states": ["PRECHECK", "RUNNING", "EXIT_DETECTED", "FINALIZING", "REAPED", "COMPLETED", "FAILED", "TERMINATED_RESOURCE_LIMIT"],
+  "tests": {
+    "normal_short": "PASS",
+    "normal_long": "PASS",
+    "nonzero_exit": "PASS",
+    "hard_timeout": "PASS",
+    "simulated_memory_violation": "PASS",
+    "active_telemetry_loss": "PASS",
+    "normal_process_disappearance_after_exit": "PASS",
+    "descendant_cleanup": "PASS",
+    "interrupted_artifact_publication": "PASS",
+    "missing_or_invalid_preflight": "PASS"
+  },
+  "evidence": {
+    "raw_directory": "~/.cache/memorilla-lite/LITE-008X-R2-supervisor/",
+    "test_command": "python -m unittest tests/lite/test_lite008x_r2_supervisor.py -v",
+    "latest_observed_result": "13 tests, OK",
+    "resource_accounting": ["periodic RSS", "optional PSS", "minimum MemAvailable", "wait4 ru_maxrss", "elapsed time", "exit status"],
+    "continuous_peak_monitoring_claim": false
+  },
+  "optimizer_updates": 0,
+  "scientific_execution": false,
+  "limitations": ["PSS is optional when smaps_rollup is unavailable", "synthetic fixtures do not qualify model execution"]
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "LITE-008X-R2-immutable-pt-adapter-v1",
+  "status": "QUALIFIED_SYNTHETIC_ONLY",
+  "historical_artifact": "~/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+  "expected_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "observed_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "bytes": 889477,
+  "restricted_weights_only": true,
+  "unrestricted_pickle_fallback": false,
+  "synthetic_tests": "PASS",
+  "historical_matvec": "UNEXECUTED_PENDING_GATES_1_AND_2",
+  "optimizer_updates": 0,
+  "parameter_mutation": false,
+  "missing_projection_recreated": false
+}

@@ -1,0 +1,892 @@
+{
+  "schema": "LITE-008X-R2-provenance-crosswalk-v1",
+  "feature_file": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R2/features.json",
+  "feature_file_sha256": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8",
+  "projection": {
+    "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+    "actual_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+    "expected_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+    "matches": true,
+    "training_report_sha256": "e20ca6f6412627b8358a5daa49bb6155a78192f27e3de50bddddfbd5ed4630ee"
+  },
+  "associations": [
+    {
+      "case_id": "wtrain_00",
+      "target": "B",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/0766a396e37f2d7587941888db634f8db9d1c08d00e6e1e955ef8ad4569da2dc.json",
+      "teacher_metadata_sha256": "dbcaa6054b58849c682016e5f8dc8bb5016b53d28bc07571ecf6400e3e983e6c",
+      "teacher_identity": "0766a396e37f2d7587941888db634f8db9d1c08d00e6e1e955ef8ad4569da2dc",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "7c522e2b3a8395212be06ad6d83915f3829b40b21e0c889e82db1b57efd9a814",
+        "text": "Record quartz_8000 stores value cedar."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "fc98f6b921ea64b31b95efebd35c89fa8606df3e801933132ab65c42a9a5744d",
+        "stdlib_json_to_little_endian_float32_sha256": "fc98f6b921ea64b31b95efebd35c89fa8606df3e801933132ab65c42a9a5744d",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/0766a396e37f2d7587941888db634f8db9d1c08d00e6e1e955ef8ad4569da2dc.teacher.pt",
+        "recorded_sha256": "906f4793860ead9fffa4e7967568d96b75efc74e9a77efd0d02179782018f3a6",
+        "actual_sha256": "906f4793860ead9fffa4e7967568d96b75efc74e9a77efd0d02179782018f3a6",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "marble",
+          "cedar"
+        ],
+        "candidate_token_ids": [
+          18540,
+          33952
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_00",
+          "B"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "B",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/161e1baf30b502eee307336e511827f05dba77ba78d48e612caf77abaa442195.json",
+      "teacher_metadata_sha256": "c30a1e1caa2bbc08184f8dbb201ff7507ef08cda94098cfeb5611191cffe5b48",
+      "teacher_identity": "161e1baf30b502eee307336e511827f05dba77ba78d48e612caf77abaa442195",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "46dccb92e57d5eff596a8c57a8c5a8cedf06adab2aa68eef802c63571915fe75",
+        "text": "Record quartz_8004 stores value linen."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "6bda64e8408d351027203bd07077c6709f75a41cca7ed5755b5970df470dc552",
+        "stdlib_json_to_little_endian_float32_sha256": "6bda64e8408d351027203bd07077c6709f75a41cca7ed5755b5970df470dc552",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/161e1baf30b502eee307336e511827f05dba77ba78d48e612caf77abaa442195.teacher.pt",
+        "recorded_sha256": "f78abafd06393dd89049f0c0e4f673e1961507999f0dd5cda8a8b1c5929bb906",
+        "actual_sha256": "f78abafd06393dd89049f0c0e4f673e1961507999f0dd5cda8a8b1c5929bb906",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "marble",
+          "linen"
+        ],
+        "candidate_token_ids": [
+          18540,
+          28522
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_04",
+          "B"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "B",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/352a43b6385a25b6d5331a38aeae89f6fa9746770158d9bd3b3d34431b957d2e.json",
+      "teacher_metadata_sha256": "4af058b8132e2fa22acc43217906c6cb4502b376bb206aeba31ef98d79f03134",
+      "teacher_identity": "352a43b6385a25b6d5331a38aeae89f6fa9746770158d9bd3b3d34431b957d2e",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "fa07f71956fad49208edb95d2af78d6453a032fe10e3a568869c539669c42b5e",
+        "text": "Record quartz_8001 stores value linen."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "8eb6f021767492f1cdc1dbdb97888c293ec8c91d47ee9c940c3bed46e6a884c1",
+        "stdlib_json_to_little_endian_float32_sha256": "8eb6f021767492f1cdc1dbdb97888c293ec8c91d47ee9c940c3bed46e6a884c1",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/352a43b6385a25b6d5331a38aeae89f6fa9746770158d9bd3b3d34431b957d2e.teacher.pt",
+        "recorded_sha256": "19e02333f9e73dc3bb42ca1fcff776665d837bbf9f9a2bdc1d0d378ba5585368",
+        "actual_sha256": "19e02333f9e73dc3bb42ca1fcff776665d837bbf9f9a2bdc1d0d378ba5585368",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "cedar",
+          "linen"
+        ],
+        "candidate_token_ids": [
+          33952,
+          28522
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_01",
+          "B"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "B",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/6f1fa9ac3b4b0ae935475c69a37a2dbe105f2f753e52a2809757f3adf0356faf.json",
+      "teacher_metadata_sha256": "3584080dbbaa5daaa22a2ff7753455c9952fe6b9c21bbbfd9873f6ef5d18be6d",
+      "teacher_identity": "6f1fa9ac3b4b0ae935475c69a37a2dbe105f2f753e52a2809757f3adf0356faf",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "55b185af0439e54a85d4602bc6403dc8e9bd2b057318387dd31cf7288eb37ffc",
+        "text": "Record quartz_8002 stores value amber."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "7ad5aecd8fb60173007d0d42152eac1000f4612d44802515d3de03384a9604a7",
+        "stdlib_json_to_little_endian_float32_sha256": "7ad5aecd8fb60173007d0d42152eac1000f4612d44802515d3de03384a9604a7",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/6f1fa9ac3b4b0ae935475c69a37a2dbe105f2f753e52a2809757f3adf0356faf.teacher.pt",
+        "recorded_sha256": "bf35457edb6dd75b9d718cd9dd997fa737afbb8c0a72783fa434ca6777421a20",
+        "actual_sha256": "bf35457edb6dd75b9d718cd9dd997fa737afbb8c0a72783fa434ca6777421a20",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "linen",
+          "amber"
+        ],
+        "candidate_token_ids": [
+          28522,
+          35115
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_02",
+          "B"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_04",
+      "target": "A",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/76f33c22b05dfaa2f2c76fea4e82d40d86c9ff376d48c62bea2a1bbf6c7f1ce2.json",
+      "teacher_metadata_sha256": "9eb9467a14141517a19375bb94be317124ab4cdec72c2267f53e714d468ef928",
+      "teacher_identity": "76f33c22b05dfaa2f2c76fea4e82d40d86c9ff376d48c62bea2a1bbf6c7f1ce2",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "07ffa945ba769a5ed38728d1d059c70e1e32304b9a9363007c06dfa4c9c4f31c",
+        "text": "Record quartz_8004 stores value marble."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "7b639092b47afbc77ae0cd32c4cc86e8c13f143563be6492a99f6beafd8cbbdb",
+        "stdlib_json_to_little_endian_float32_sha256": "7b639092b47afbc77ae0cd32c4cc86e8c13f143563be6492a99f6beafd8cbbdb",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/76f33c22b05dfaa2f2c76fea4e82d40d86c9ff376d48c62bea2a1bbf6c7f1ce2.teacher.pt",
+        "recorded_sha256": "6e6b836ca468ff3297419d75e7986e12834a8b73aa12eecea6b8983422e80036",
+        "actual_sha256": "6e6b836ca468ff3297419d75e7986e12834a8b73aa12eecea6b8983422e80036",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "marble",
+          "linen"
+        ],
+        "candidate_token_ids": [
+          18540,
+          28522
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_04",
+          "A"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "B",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/81e1e4ccbafd572b3c2c6130c9896325910106cc4048de454ec97f88d07daafa.json",
+      "teacher_metadata_sha256": "f9f253bd2f2b17712e125d0d82f7ad3dfb37f0a8c528a292c97fbdeb18150927",
+      "teacher_identity": "81e1e4ccbafd572b3c2c6130c9896325910106cc4048de454ec97f88d07daafa",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "6c4cc243f1a451dcc7820b18a632934469cab47fef0414fdc7f2fd678b6e13cb",
+        "text": "Record quartz_8005 stores value amber."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "95980d35a384d41418e82fe4d67d8c27f096bce627b709da25cd730f6e2b1291",
+        "stdlib_json_to_little_endian_float32_sha256": "95980d35a384d41418e82fe4d67d8c27f096bce627b709da25cd730f6e2b1291",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/81e1e4ccbafd572b3c2c6130c9896325910106cc4048de454ec97f88d07daafa.teacher.pt",
+        "recorded_sha256": "4469c3a65acc6327f346f1ed44e6a5df97041ce26737bc94901846bcf4bf7d34",
+        "actual_sha256": "4469c3a65acc6327f346f1ed44e6a5df97041ce26737bc94901846bcf4bf7d34",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "cedar",
+          "amber"
+        ],
+        "candidate_token_ids": [
+          33952,
+          35115
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_05",
+          "B"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_02",
+      "target": "A",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/a02e8ebf8f8d9411856013dcd32b409b2abbb9a1cd5729658c423c139473478c.json",
+      "teacher_metadata_sha256": "ef722d193b6b286c173798b803d704bad6632485b0364c0d15f1bd57d4241411",
+      "teacher_identity": "a02e8ebf8f8d9411856013dcd32b409b2abbb9a1cd5729658c423c139473478c",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "ddd604628cb236df5ab8e50a7ed06937f81b7ae5434106a4307e4f378a9e01da",
+        "text": "Record quartz_8002 stores value linen."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "c5ffe6d9d541b42c0c5464c06f338b667c2505657a9ad741bfab6c444e5b7480",
+        "stdlib_json_to_little_endian_float32_sha256": "c5ffe6d9d541b42c0c5464c06f338b667c2505657a9ad741bfab6c444e5b7480",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/a02e8ebf8f8d9411856013dcd32b409b2abbb9a1cd5729658c423c139473478c.teacher.pt",
+        "recorded_sha256": "10674750621916bef0f8abad5be232c2d97f3e39b80e62237d3bf3ec96d05338",
+        "actual_sha256": "10674750621916bef0f8abad5be232c2d97f3e39b80e62237d3bf3ec96d05338",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "linen",
+          "amber"
+        ],
+        "candidate_token_ids": [
+          28522,
+          35115
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_02",
+          "A"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_05",
+      "target": "A",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/af73c9ded908092eebd4df2d370cbde87199395b7e5c7df1b216cb0dcac911fa.json",
+      "teacher_metadata_sha256": "1187be83bd06b8cf1e5d39b3b8d390f5a44d48b1d221e1786a9be74073c53d1a",
+      "teacher_identity": "af73c9ded908092eebd4df2d370cbde87199395b7e5c7df1b216cb0dcac911fa",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "6368f2be4bd6df3d4297da0a03d261ea6aab024bf896a6a834b22c891c953f99",
+        "text": "Record quartz_8005 stores value cedar."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "01a864974bc01681392c5da45d999d9669455cbe59c174550fd1c52c1f76a86c",
+        "stdlib_json_to_little_endian_float32_sha256": "01a864974bc01681392c5da45d999d9669455cbe59c174550fd1c52c1f76a86c",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/af73c9ded908092eebd4df2d370cbde87199395b7e5c7df1b216cb0dcac911fa.teacher.pt",
+        "recorded_sha256": "ee7a419472798b8f9322f4fa8bdb1259ac5400d1235ec1714bb38e03fd6010fe",
+        "actual_sha256": "ee7a419472798b8f9322f4fa8bdb1259ac5400d1235ec1714bb38e03fd6010fe",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "cedar",
+          "amber"
+        ],
+        "candidate_token_ids": [
+          33952,
+          35115
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_05",
+          "A"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_01",
+      "target": "A",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/d94bf98a308077251c3fe9b12192bb0ffa46d340b01e6c174dc0b228efa43120.json",
+      "teacher_metadata_sha256": "0f8025ebd1f0243a17a29d38c8054dc9826bb130bba62ea211d184c6c3f5971c",
+      "teacher_identity": "d94bf98a308077251c3fe9b12192bb0ffa46d340b01e6c174dc0b228efa43120",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "2cccf4275181c1a6a15f5ecdc58c7961a32fdbb16ce1addde8b8614b135c133f",
+        "text": "Record quartz_8001 stores value cedar."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "a52b46e8a982e2bd5afe2760d7a74c496feca9d6874cbd74c8192c88cc69a43b",
+        "stdlib_json_to_little_endian_float32_sha256": "a52b46e8a982e2bd5afe2760d7a74c496feca9d6874cbd74c8192c88cc69a43b",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/d94bf98a308077251c3fe9b12192bb0ffa46d340b01e6c174dc0b228efa43120.teacher.pt",
+        "recorded_sha256": "c394049cb4ac6e9d109f03a8eb8e0ce04a1523d21dc2463a76c5a40d21b2e569",
+        "actual_sha256": "c394049cb4ac6e9d109f03a8eb8e0ce04a1523d21dc2463a76c5a40d21b2e569",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "cedar",
+          "linen"
+        ],
+        "candidate_token_ids": [
+          33952,
+          28522
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_01",
+          "A"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    },
+    {
+      "case_id": "wtrain_00",
+      "target": "A",
+      "teacher_metadata_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/fa4758a2fb8229f59c9bf9db5b023e5cbb19d60c3cd15640fccab53e9b8e5114.json",
+      "teacher_metadata_sha256": "dbfb595e2123c399651beddcac6cf61ab46aca16fcf7385a867f79839d0968e7",
+      "teacher_identity": "fa4758a2fb8229f59c9bf9db5b023e5cbb19d60c3cd15640fccab53e9b8e5114",
+      "evidence_identity": {
+        "exact_utf8_equal": true,
+        "sha256": "be6600848b18219114256e667e52ddcf6c4d578ea060a6a96318e4149127c822",
+        "text": "Record quartz_8000 stores value marble."
+      },
+      "encoder_execution_identity": {
+        "metadata_equal": true,
+        "recorded_identity": {
+          "repo": "sentence-transformers/all-MiniLM-L6-v2",
+          "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+          "artifact": "onnx/model_qint8_arm64.onnx",
+          "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+          "license": "Apache-2.0",
+          "dimension": 384,
+          "max_input_tokens": 128,
+          "runtime": "1.27.0",
+          "providers": [
+            "CPUExecutionProvider"
+          ],
+          "threads": 1,
+          "pooling": "attention-mask mean then L2 normalization"
+        },
+        "execution_status": "RECORDED_CONTRACT_ONLY: no contemporaneous per-feature encoder input/output execution receipt; no rerun performed"
+      },
+      "feature_tensor_identity": {
+        "dimension": 384,
+        "recorded_sha256": "c0fec2a10750c575f3e9bc7a5a62710a94d60d3fe69f776514e56b22451c1114",
+        "stdlib_json_to_little_endian_float32_sha256": "c0fec2a10750c575f3e9bc7a5a62710a94d60d3fe69f776514e56b22451c1114",
+        "matches": true,
+        "status": "RECOVERABLE_JSON_CONTENT_VERIFIED; not encoder execution proof"
+      },
+      "teacher_tensor_identity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/teachers/fa4758a2fb8229f59c9bf9db5b023e5cbb19d60c3cd15640fccab53e9b8e5114.teacher.pt",
+        "recorded_sha256": "8b4e77743509ac0971f1d9f63d005d46af9abb11698097a4f58894c3de17270b",
+        "actual_sha256": "8b4e77743509ac0971f1d9f63d005d46af9abb11698097a4f58894c3de17270b",
+        "matches": true,
+        "deserialized": false,
+        "status": "SERIALIZED_FILE_IDENTITY_ONLY; internal payload not inspected"
+      },
+      "supervision_identity": {
+        "query_equal": true,
+        "entity_equal": true,
+        "target_equal": true,
+        "candidate_answers": [
+          "marble",
+          "cedar"
+        ],
+        "candidate_token_ids": [
+          18540,
+          33952
+        ],
+        "answers_match_final_manifest": true,
+        "direction_matches": true,
+        "teacher_decoder_identity": {
+          "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R3/model",
+          "model_config_sha256": "1d556eab73b69c7f11f64c557a2f9c6f440bd4c6b89bb2584a6b498c92603843",
+          "tokenizer_sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c"
+        },
+        "feature_does_not_record_candidate_tokens": true
+      },
+      "membership_identity": {
+        "feature_manifest": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+        "teacher_manifest": "5f19e7a607d5107784672beb98cf863bfbe8a3f41afa3f611ea57a6fe654ef0f",
+        "hash_equal": false,
+        "partition_equal": true,
+        "final_manifest_exact_row_binding": true,
+        "historical_manifest_recovered": false,
+        "status": "FINAL_ROW_BINDING_VERIFIED; original membership unavailable unless hash-matching reconstruction recovered"
+      },
+      "projection_association": {
+        "script": "experiments/lite008w/fit_projection.py:9-18",
+        "join_key": [
+          "wtrain_00",
+          "A"
+        ],
+        "eligible": true,
+        "status": "SOURCE_JOIN_AND_REPORTED_TRAINING_KEY; no tensor deserialization; not direct embedded checkpoint association proof",
+        "reported_training_key_present": true
+      },
+      "nonmembership_metadata_equal": true
+    }
+  ],
+  "summary": {
+    "count": 10,
+    "all_nonmembership_metadata_equal": true,
+    "all_feature_tensor_hashes_match": true,
+    "all_teacher_file_hashes_match": true,
+    "all_training_keys_reported": true,
+    "certification": "CONTENT CROSSWALK VERIFIED; historical source-manifest membership and encoder execution remain separately unproven; no identical-membership requirement imposed"
+  }
+}

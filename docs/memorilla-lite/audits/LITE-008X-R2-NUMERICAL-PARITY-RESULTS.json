@@ -1,0 +1,10 @@
+{
+  "schema": "LITE-008X-R2-numerical-parity-v1",
+  "status": "PASS_SYNTHETIC_ONLY",
+  "synthetic_matrix_tests": ["FP32 matmul", "orientation", "EOS residual", "repeatability", "artifact mutation rejection", "input mutation detection", "output hashing", "incompatible identity rejection"],
+  "test_command": "python -m unittest tests/lite/test_lite008x_r2_pt.py -v",
+  "result": "8 tests, OK",
+  "historical_comparison": "UNEXECUTED_PENDING_GATES_1_AND_2",
+  "historical_reconstruction_claim": false,
+  "optimizer_updates": 0
+}

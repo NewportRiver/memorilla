@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008X-R2-feature-verification-v1",
+  "status": "BLOCKED",
+  "gate1_prerequisite": "PASS",
+  "gate2_prerequisite": "BLOCKED_PENDING_PROVENANCE_RECONCILIATION",
+  "records": 0,
+  "optimizer_updates": 0,
+  "projection_fits": 0,
+  "historical_features_replaced": false,
+  "reason": "The retained ten-record feature-to-teacher lineage and exact qualified encoder execution receipt were not independently completed in this milestone. No regenerated features are represented as historical evidence.",
+  "authorized_but_unexecuted": true
+}
