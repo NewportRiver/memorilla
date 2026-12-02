@@ -22,7 +22,7 @@ class Limits:
     hard_seconds: float = 300
     soft_seconds: float = 240
     interval: float = .01
-    telemetry_grace: float = .05
+    telemetry_grace: float = 1.0
     max_processes: int = 1
     max_threads: int = 1
 
@@ -164,7 +164,10 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
                 try:
                     telemetry = sampler(proc.pid)
                 except (OSError, KeyError, ValueError, StopIteration) as exc:
-                    # Bounded exit-only grace; never resume unmonitored work.
+                    # A process may disappear between the exit probe and /proc read.
+                    # Do not call Popen.poll here: on Android it may reap the child
+                    # before the supervisor's wait4 accounting path.  Use bounded
+                    # waitid-based exit confirmation, then let wait4 own the reap.
                     deadline = min(start+limits.hard_seconds, time.monotonic()+limits.telemetry_grace)
                     while not exited(proc.pid) and time.monotonic() < deadline:
                         time.sleep(min(.002, limits.interval))

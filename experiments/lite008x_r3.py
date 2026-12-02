@@ -22,15 +22,20 @@ def canon(x): return json.dumps(x,sort_keys=True,separators=(',',':'),allow_nan=
 def finite(t): return bool(torch.isfinite(t).all())
 def main():
  raw=PROJ.read_bytes(); artifact_sha=hashlib.sha256(raw).hexdigest()
+ if artifact_sha != EXPECTED: raise RuntimeError(f'projection identity mismatch: {artifact_sha} != {EXPECTED}')
  obj=torch.load(__import__('io').BytesIO(raw),weights_only=True,map_location='cpu')
  keys=sorted(obj); W,eos=obj['W'],obj['eos']
- feature_doc=json.loads(FEATURES.read_text()); rows=feature_doc['features']; by={(r['id'],r['target']):r for r in rows}
+ feature_doc=json.loads(FEATURES.read_text())
+ if sha(FEATURES) != obj['feature_sha256']: raise RuntimeError('retained feature identity mismatch')
+ rows=feature_doc['features']; by={(r['id'],r['target']):r for r in rows}
  teachers=[]; X=[]; Y=[]; matvec=[]
  for key in obj['teacher_keys']:
-  case,target=key; meta=next(TEACHERS.glob('*.json'))
+  case,target=key; matches=[]
   for q in TEACHERS.glob('*.json'):
    d=json.loads(q.read_text())
-   if d['payload'].get('case_id')==case and d['payload'].get('target')==target: meta=q; break
+   if d['payload'].get('case_id')==case and d['payload'].get('target')==target: matches.append(q)
+  if len(matches) != 1: raise RuntimeError(f'teacher association {key!r} matched {len(matches)} artifacts')
+  meta=matches[0]
   d=json.loads(meta.read_text()); pt=meta.with_suffix('.teacher.pt'); t=torch.load(pt,weights_only=True,map_location='cpu')
   row=by[(case,target)]; emb=t['embedding']; feature=torch.tensor(row['feature'],dtype=torch.float32)
   teachers.append({'case_id':case,'target':target,'metadata_sha256':sha(meta),'checkpoint_sha256':sha(pt),'internal_identity_equal':t.get('identity')==d.get('identity'),'embedding_shape':list(emb.shape),'embedding_dtype':str(emb.dtype),'embedding_finite':finite(emb),'payload_equal':t.get('payload')==d.get('payload'),'config_equal':t.get('config')==d.get('config'),'decoder_equal':t.get('decoder')==d.get('decoder'),'completed_updates':t.get('completed_updates'),'candidate_answers':d['payload'].get('candidate_answers'),'factual_direction':d['payload'].get('factual_direction'),'optimizer_updates':d.get('optimizer_updates',0)})

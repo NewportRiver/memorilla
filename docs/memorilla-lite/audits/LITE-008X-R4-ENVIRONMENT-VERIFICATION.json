@@ -1,0 +1,17 @@
+{
+  "interpreter": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python",
+  "packages": {
+    "numpy": "2.4.4",
+    "onnxruntime": "1.27.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.22.2",
+    "torch": "2.11.0",
+    "transformers": "4.57.6"
+  },
+  "preflight_raw": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008X-R4-preflight.json",
+  "python": "3.13.13",
+  "pythonpath_contract": "PYTHONPATH=repository; absolute child interpreter; no shell activation",
+  "r3_root_cause": "R3 used system python; qualified venv was present and transformers was installed there.",
+  "schema": "LITE-008X-R4-environment-v1",
+  "status": "PASS"
+}

@@ -1,0 +1,10 @@
+{
+  "basis_method": "reduced QR of ten bitwise-verified training features",
+  "causality_claim": false,
+  "decoder_observation_alignment": "Available in raw replay rows; no causal interpretation",
+  "notes": "Prospective linear-algebra diagnostic only; no fitting.",
+  "rank": 10,
+  "schema": "LITE-008X-R4-subspace-coverage-v1",
+  "status": "PASS",
+  "training_feature_identity": "a5bfd330dd8948852dfb58a344f87c042a7909af624080e67c14da64bb01ebf8"
+}

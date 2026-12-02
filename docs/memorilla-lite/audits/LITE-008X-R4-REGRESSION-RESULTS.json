@@ -1,0 +1,15 @@
+{
+  "full_dataset_regression": "BLOCKED_DATASET_DEPENDENT",
+  "git_diff_check": "PASS",
+  "json_validation": "PASS",
+  "optimizer_updates": 0,
+  "python_compile": "PASS",
+  "schema": "LITE-008X-R4-regression-v1",
+  "status": "PASS",
+  "targeted_tests": [
+    "test_lite008x_r2_supervisor",
+    "test_lite008x_r2_artifacts",
+    "test_lite008x_r2_pt",
+    "r3_fail_closed_identity_and_exact_teacher_lookup"
+  ]
+}

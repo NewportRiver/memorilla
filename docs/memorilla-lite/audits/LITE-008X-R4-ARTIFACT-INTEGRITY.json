@@ -1,0 +1,25 @@
+{
+  "optimizer_updates": 0,
+  "pre_post_hash_equal": true,
+  "projection_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "projection_size": 889477,
+  "restricted_weights_only": true,
+  "schema": "LITE-008X-R4-artifact-integrity-v1",
+  "status": "PASS",
+  "tensor_inventory": {
+    "W_dtype": "torch.float32",
+    "W_sha256": "94586e2b53279e03bdb8afdce9d51c53d432cc55a1eb4c443e1a861d778286fb",
+    "W_shape": [
+      576,
+      384
+    ],
+    "eos_dtype": "torch.float32",
+    "eos_sha256": "ff9d038786de6f336822a5c4dd672356d0a63de46957e6d326413dfb4c736543",
+    "eos_shape": [
+      576
+    ],
+    "finite": true,
+    "lambda": 0.001
+  }
+}

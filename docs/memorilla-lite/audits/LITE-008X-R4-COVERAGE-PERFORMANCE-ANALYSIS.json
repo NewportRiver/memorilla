@@ -1,0 +1,12 @@
+{
+  "alignment_vs_margin": "Available in raw replay rows; no causal interpretation",
+  "decoder_rows": 8,
+  "feature_rank": 10,
+  "limitations": [
+    "no broad benchmark",
+    "no semantic acceptance claim",
+    "historical X outcomes excluded"
+  ],
+  "schema": "LITE-008X-R4-coverage-performance-v1",
+  "status": "PARTIAL"
+}
