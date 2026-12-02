@@ -1,0 +1,25 @@
+{
+  "schema": "LITE-008Y-resource-v1",
+  "status": "PASS_WITH_INCOMPLETE_CALIBRATION",
+  "runtime_qualification_seconds": 44.541566836,
+  "evaluation_work_units_seconds": [
+    117.592877969,
+    135.013078204,
+    117.526266445,
+    118.708251875,
+    117.327250469,
+    117.355826914,
+    118.625180156,
+    118.001779805
+  ],
+  "failed_full_run_seconds": 300.53,
+  "failed_eval_run_seconds": 300.5,
+  "calibration_partial_seconds": 300.79,
+  "optimizer_updates": 0,
+  "cpu_only": true,
+  "max_new_tokens": 8,
+  "sequence_ceiling": 64,
+  "scientific_cumulative_seconds_estimate": 1870.0,
+  "cumulative_limit_seconds": 1800,
+  "note": "The authorization ceiling was approached/exceeded by failed bounded work units; remaining calibration and all latent phases were stopped safely."
+}

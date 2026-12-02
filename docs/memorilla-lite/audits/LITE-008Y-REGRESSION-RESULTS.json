@@ -1,0 +1,13 @@
+{
+  "schema": "LITE-008Y-regression-v1",
+  "status": "PASS_WITH_EXPLICIT_INCOMPLETE_PHASE",
+  "python_compile": "PASS",
+  "json_validation": "PASS",
+  "targeted_tests": "4 passed",
+  "git_diff_check": "PASS",
+  "historical_artifacts_unchanged": true,
+  "base_model_preserved": true,
+  "persistent_processes": false,
+  "calibration": "incomplete: 1/4",
+  "latent_phases": "deferred"
+}

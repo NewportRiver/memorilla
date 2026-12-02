@@ -1,0 +1,10 @@
+{
+  "schema": "LITE-008Y-calibration-v1",
+  "status": "INCOMPLETE_RESOURCE_BOUND",
+  "completed_pairs": 1,
+  "required_pairs": 4,
+  "completed_artifact": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y-textual-cal/0/stdout-stderr.txt",
+  "reason": "cumulative scientific execution approached the 30-minute authorization and the ordinary-text generation gate had already failed; no prompt optimization or latent execution continued",
+  "prompt_selection": "not claimed",
+  "optimizer_updates": 0
+}

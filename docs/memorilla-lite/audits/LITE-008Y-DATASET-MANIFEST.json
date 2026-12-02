@@ -1,0 +1,21 @@
+{
+  "schema":"LITE-008Y-text-manifest-v1",
+  "calibration":[
+    {"id":"ycal00","entity":"willow","a":"cobalt","b":"linen"},
+    {"id":"ycal01","entity":"quasar","a":"saffron","b":"granite"},
+    {"id":"ycal02","entity":"meadow","a":"indigo","b":"copper"},
+    {"id":"ycal03","entity":"orbit","a":"teal","b":"silver"}
+  ],
+  "evaluation":[
+    {"id":"yeval00","entity":"harbor","a":"cobalt","b":"linen"},
+    {"id":"yeval01","entity":"quasarx","a":"saffron","b":"granite"},
+    {"id":"yeval02","entity":"meadowx","a":"indigo","b":"copper"},
+    {"id":"yeval03","entity":"orbitx","a":"teal","b":"silver"},
+    {"id":"yeval04","entity":"willowx","a":"granite","b":"cobalt"},
+    {"id":"yeval05","entity":"harborx","a":"linen","b":"saffron"},
+    {"id":"yeval06","entity":"quasarz","a":"copper","b":"indigo"},
+    {"id":"yeval07","entity":"meadowz","a":"silver","b":"teal"}
+  ],
+  "values_are_new_prospective":true,
+  "protected_holdout_accessed":false
+}

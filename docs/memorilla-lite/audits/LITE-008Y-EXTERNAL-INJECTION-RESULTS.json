@@ -1,0 +1,6 @@
+{
+  "schema": "LITE-008Y-injection-v1",
+  "status": "DEFERRED",
+  "reason": "ordinary-text unrestricted generation gate failed at 0/8; no latent compatibility execution authorized",
+  "optimizer_updates": 0
+}

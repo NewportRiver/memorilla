@@ -1,0 +1,8 @@
+{
+  "schema": "LITE-008Y-projection-v1",
+  "status": "DEFERRED",
+  "reason": "textual generation prerequisite failed; existing Base projection and EOS artifacts unchanged",
+  "condition_A": "not executed",
+  "condition_B": "not executed",
+  "optimizer_updates": 0
+}
