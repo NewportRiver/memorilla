@@ -1,0 +1,11 @@
+{
+  "existing_r2_tests": "21 passed",
+  "full_regression": "dependency/data limited",
+  "git_diff_check": "PASS",
+  "json_validation": "PASS",
+  "persistent_processes": false,
+  "python_compile": "PASS",
+  "schema": "LITE-008X-R7-regression-v1",
+  "status": "PASS",
+  "targeted_contract_tests": "5 passed"
+}

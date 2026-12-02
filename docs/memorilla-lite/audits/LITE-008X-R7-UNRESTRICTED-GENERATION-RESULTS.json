@@ -1,0 +1,748 @@
+{
+  "constrained_decoding": false,
+  "formatting_only_not_correct": true,
+  "generated_factual_continuations": 1,
+  "input_evidence_excluded_from_scoring": true,
+  "pair_both_direction_count": 0,
+  "rows": [
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          1685
+        ],
+        "generated_text": " the value of the value of the value",
+        "input_prompt": "Record atlas stores value cedar.\nThe value stored by atlas is",
+        "stopped_eos": false
+      },
+      "id": "r7e_00",
+      "target": "cedar"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          34762
+        ],
+        "generated_text": " the sum of the value of the marbles",
+        "input_prompt": "Record atlas stores value marble.\nThe value stored by atlas is",
+        "stopped_eos": false
+      },
+      "id": "r7e_00",
+      "target": "cedar"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          34762
+        ],
+        "generated_text": " the sum of the value of the marbles",
+        "input_prompt": "Record atlas stores value marble.\nThe value stored by atlas is",
+        "stopped_eos": false
+      },
+      "id": "r7e_00",
+      "target": "marble"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          1685
+        ],
+        "generated_text": " the value of the value of the value",
+        "input_prompt": "Record atlas stores value cedar.\nThe value stored by atlas is",
+        "stopped_eos": false
+      },
+      "id": "r7e_00",
+      "target": "marble"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          2251
+        ],
+        "generated_text": " the difference between the value of the wind",
+        "input_prompt": "Record breeze stores value amber.\nThe value stored by breeze is",
+        "stopped_eos": false
+      },
+      "id": "r7e_01",
+      "target": "amber"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          2251
+        ],
+        "generated_text": " the difference between the value of the wind",
+        "input_prompt": "Record breeze stores value copper.\nThe value stored by breeze is",
+        "stopped_eos": false
+      },
+      "id": "r7e_01",
+      "target": "amber"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          2251
+        ],
+        "generated_text": " the difference between the value of the wind",
+        "input_prompt": "Record breeze stores value copper.\nThe value stored by breeze is",
+        "stopped_eos": false
+      },
+      "id": "r7e_01",
+      "target": "copper"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          2251
+        ],
+        "generated_text": " the difference between the value of the wind",
+        "input_prompt": "Record breeze stores value amber.\nThe value stored by breeze is",
+        "stopped_eos": false
+      },
+      "id": "r7e_01",
+      "target": "copper"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          21,
+          282,
+          260,
+          1685
+        ],
+        "generated_text": " 100% of the value",
+        "input_prompt": "Record canyon stores value silver.\nThe value stored by canyon is",
+        "stopped_eos": false
+      },
+      "id": "r7e_02",
+      "target": "silver"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          32,
+          1711,
+          2852,
+          670
+        ],
+        "generated_text": " 1000 times greater than",
+        "input_prompt": "Record canyon stores value quartz.\nThe value stored by canyon is",
+        "stopped_eos": false
+      },
+      "id": "r7e_02",
+      "target": "silver"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          32,
+          1711,
+          2852,
+          670
+        ],
+        "generated_text": " 1000 times greater than",
+        "input_prompt": "Record canyon stores value quartz.\nThe value stored by canyon is",
+        "stopped_eos": false
+      },
+      "id": "r7e_02",
+      "target": "quartz"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          21,
+          282,
+          260,
+          1685
+        ],
+        "generated_text": " 100% of the value",
+        "input_prompt": "Record canyon stores value silver.\nThe value stored by canyon is",
+        "stopped_eos": false
+      },
+      "id": "r7e_02",
+      "target": "quartz"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          2672
+        ],
+        "generated_text": " the sum of the value of the previous",
+        "input_prompt": "Record delta stores value bronze.\nThe value stored by delta is",
+        "stopped_eos": false
+      },
+      "id": "r7e_03",
+      "target": "bronze"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1574,
+          1685,
+          284,
+          260
+        ],
+        "generated_text": " the difference between the current value and the",
+        "input_prompt": "Record delta stores value gold.\nThe value stored by delta is",
+        "stopped_eos": false
+      },
+      "id": "r7e_03",
+      "target": "bronze"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1574,
+          1685,
+          284,
+          260
+        ],
+        "generated_text": " the difference between the current value and the",
+        "input_prompt": "Record delta stores value gold.\nThe value stored by delta is",
+        "stopped_eos": false
+      },
+      "id": "r7e_03",
+      "target": "gold"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          2672
+        ],
+        "generated_text": " the sum of the value of the previous",
+        "input_prompt": "Record delta stores value bronze.\nThe value stored by delta is",
+        "stopped_eos": false
+      },
+      "id": "r7e_03",
+      "target": "gold"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          253,
+          1685,
+          282,
+          260,
+          1502,
+          282,
+          260,
+          649
+        ],
+        "generated_text": " a value of the type of the em",
+        "input_prompt": "Record ember stores value marble.\nThe value stored by ember is",
+        "stopped_eos": false
+      },
+      "id": "r7e_04",
+      "target": "marble"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          649,
+          593,
+          30,
+          198
+        ],
+        "generated_text": " the value of the ember.\n",
+        "input_prompt": "Record ember stores value cedar.\nThe value stored by ember is",
+        "stopped_eos": false
+      },
+      "id": "r7e_04",
+      "target": "marble"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          649,
+          593,
+          30,
+          198
+        ],
+        "generated_text": " the value of the ember.\n",
+        "input_prompt": "Record ember stores value cedar.\nThe value stored by ember is",
+        "stopped_eos": false
+      },
+      "id": "r7e_04",
+      "target": "cedar"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          253,
+          1685,
+          282,
+          260,
+          1502,
+          282,
+          260,
+          649
+        ],
+        "generated_text": " a value of the type of the em",
+        "input_prompt": "Record ember stores value marble.\nThe value stored by ember is",
+        "stopped_eos": false
+      },
+      "id": "r7e_04",
+      "target": "cedar"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          15912
+        ],
+        "generated_text": " the difference between the value of the frost",
+        "input_prompt": "Record frost stores value copper.\nThe value stored by frost is",
+        "stopped_eos": false
+      },
+      "id": "r7e_05",
+      "target": "copper"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          6314,
+          1685,
+          282,
+          260
+        ],
+        "generated_text": " the value of the stored value of the",
+        "input_prompt": "Record frost stores value amber.\nThe value stored by frost is",
+        "stopped_eos": false
+      },
+      "id": "r7e_05",
+      "target": "copper"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          6314,
+          1685,
+          282,
+          260
+        ],
+        "generated_text": " the value of the stored value of the",
+        "input_prompt": "Record frost stores value amber.\nThe value stored by frost is",
+        "stopped_eos": false
+      },
+      "id": "r7e_05",
+      "target": "amber"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          3193,
+          826,
+          260,
+          1685,
+          282,
+          260,
+          15912
+        ],
+        "generated_text": " the difference between the value of the frost",
+        "input_prompt": "Record frost stores value copper.\nThe value stored by frost is",
+        "stopped_eos": false
+      },
+      "id": "r7e_05",
+      "target": "amber"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": true,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          24802,
+          281,
+          260,
+          11102
+        ],
+        "generated_text": " the value of the quartz in the gro",
+        "input_prompt": "Record grove stores value quartz.\nThe value stored by grove is",
+        "stopped_eos": false
+      },
+      "id": "r7e_06",
+      "target": "quartz"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          198
+        ],
+        "generated_text": " the sum of the value of the\n",
+        "input_prompt": "Record grove stores value silver.\nThe value stored by grove is",
+        "stopped_eos": false
+      },
+      "id": "r7e_06",
+      "target": "quartz"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          2028,
+          282,
+          260,
+          1685,
+          282,
+          260,
+          198
+        ],
+        "generated_text": " the sum of the value of the\n",
+        "input_prompt": "Record grove stores value silver.\nThe value stored by grove is",
+        "stopped_eos": false
+      },
+      "id": "r7e_06",
+      "target": "silver"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          24802,
+          281,
+          260,
+          11102
+        ],
+        "generated_text": " the value of the quartz in the gro",
+        "input_prompt": "Record grove stores value quartz.\nThe value stored by grove is",
+        "stopped_eos": false
+      },
+      "id": "r7e_06",
+      "target": "silver"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          5432,
+          30,
+          198,
+          504
+        ],
+        "generated_text": " the value of the island.\nThe",
+        "input_prompt": "Record island stores value gold.\nThe value stored by island is",
+        "stopped_eos": false
+      },
+      "id": "r7e_07",
+      "target": "gold"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "A",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": " 1000000",
+        "input_prompt": "Record island stores value bronze.\nThe value stored by island is",
+        "stopped_eos": false
+      },
+      "id": "r7e_07",
+      "target": "gold"
+    },
+    {
+      "condition": "relevant",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": " 1000000",
+        "input_prompt": "Record island stores value bronze.\nThe value stored by island is",
+        "stopped_eos": false
+      },
+      "id": "r7e_07",
+      "target": "bronze"
+    },
+    {
+      "condition": "counterfactual",
+      "correct_factual_continuation": false,
+      "direction": "B",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          260,
+          1685,
+          282,
+          260,
+          5432,
+          30,
+          198,
+          504
+        ],
+        "generated_text": " the value of the island.\nThe",
+        "input_prompt": "Record island stores value gold.\nThe value stored by island is",
+        "stopped_eos": false
+      },
+      "id": "r7e_07",
+      "target": "bronze"
+    }
+  ],
+  "schema": "LITE-008X-R7-generation-v1",
+  "status": "UNQUALIFIED",
+  "total_generated_rows": 32
+}

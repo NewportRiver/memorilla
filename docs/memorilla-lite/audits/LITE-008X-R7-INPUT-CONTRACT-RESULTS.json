@@ -1,0 +1,14 @@
+{
+  "candidate_identity_fixed": false,
+  "generation_limit_verified": true,
+  "negative_tests": [
+    "duplicate-marker rejection in source contract",
+    "overlength rejection in source contract",
+    "non-single-token candidate rejection in source contract"
+  ],
+  "ordinary_evidence_rows": 32,
+  "query_only_has_no_evidence": true,
+  "raw_decoded_inputs_verified": true,
+  "schema": "LITE-008X-R7-input-contract-v1",
+  "status": "PASS"
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "LITE-008X-R7-manifest-v1",
+  "construction": "deterministic content-bound prospective pairs; no W/X cases or protected holdout",
+  "calibration": [
+    {
+      "id": "r7c_00",
+      "entity": "lantern",
+      "a": "cedar",
+      "b": "marble"
+    },
+    {
+      "id": "r7c_01",
+      "entity": "harbor",
+      "a": "amber",
+      "b": "copper"
+    },
+    {
+      "id": "r7c_02",
+      "entity": "meadow",
+      "a": "silver",
+      "b": "quartz"
+    },
+    {
+      "id": "r7c_03",
+      "entity": "signal",
+      "a": "bronze",
+      "b": "gold"
+    }
+  ],
+  "evaluation": [
+    {
+      "id": "r7e_00",
+      "entity": "atlas",
+      "a": "cedar",
+      "b": "marble"
+    },
+    {
+      "id": "r7e_01",
+      "entity": "breeze",
+      "a": "amber",
+      "b": "copper"
+    },
+    {
+      "id": "r7e_02",
+      "entity": "canyon",
+      "a": "silver",
+      "b": "quartz"
+    },
+    {
+      "id": "r7e_03",
+      "entity": "delta",
+      "a": "bronze",
+      "b": "gold"
+    },
+    {
+      "id": "r7e_04",
+      "entity": "ember",
+      "a": "marble",
+      "b": "cedar"
+    },
+    {
+      "id": "r7e_05",
+      "entity": "frost",
+      "a": "copper",
+      "b": "amber"
+    },
+    {
+      "id": "r7e_06",
+      "entity": "grove",
+      "a": "quartz",
+      "b": "silver"
+    },
+    {
+      "id": "r7e_07",
+      "entity": "island",
+      "a": "gold",
+      "b": "bronze"
+    }
+  ],
+  "balanced_directions": [
+    "A",
+    "B"
+  ],
+  "selection_rule": [
+    "complete_factual_generation",
+    "factual_preference",
+    "shorter_valid_format"
+  ]
+}

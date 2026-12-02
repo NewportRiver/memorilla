@@ -1,0 +1,7 @@
+{
+  "optimizer_updates": 0,
+  "reason": "ordinary-text unrestricted generation gate failed; authorization requires textual qualification first",
+  "schema": "LITE-008X-R7-latent-v1",
+  "selected_cases": [],
+  "status": "DEFERRED"
+}
