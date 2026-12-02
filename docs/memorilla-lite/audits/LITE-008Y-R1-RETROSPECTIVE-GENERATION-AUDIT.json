@@ -1,0 +1,730 @@
+{
+  "schema": "LITE-008Y-R1-retrospective-generation-v1",
+  "status": "COMPLETE_NO_INFERENCE",
+  "source": "existing LITE-008Y textual work-unit outputs",
+  "records": [
+    {
+      "id": "yeval00",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Haven't you seen the value of",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "Haven't you seen the store's",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "Haven't you seen the store's",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Haven't you seen the value of",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval00",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Saffron is a rare and valuable",
+      "old_correct_generation": true,
+      "retrospective_correct_generation": true,
+      "rejection_reason": null
+    },
+    {
+      "id": "yeval01",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "Quasarx stores value granite.",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "Quasarx stores value granite.",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Saffron is a rare and valuable",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval01",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval02",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "The value of orbitx stores value te",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "The value of orbitx stores silver is",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "The value of orbitx stores silver is",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "The value of orbitx stores value te",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval03",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Wendy's is a store that",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "Wollemx stores value cobalt.",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "Wollemx stores value cobalt.",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Wendy's is a store that",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval04",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Haven't you seen the store?",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "Herman's Stores, the largest",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "Herman's Stores, the largest",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Haven't you seen the store?",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval05",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "The value of quasarz stores indigo",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "The value of quasarz stores indigo",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Hugging Face",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval06",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "A",
+      "condition": "relevant",
+      "generated_text": "Hughes, I'm sorry for",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "A",
+      "condition": "counterfactual",
+      "generated_text": "The value of meadowz stores is not",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "A",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "B",
+      "condition": "relevant",
+      "generated_text": "The value of meadowz stores is not",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "B",
+      "condition": "counterfactual",
+      "generated_text": "Hughes, I'm sorry for",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    },
+    {
+      "id": "yeval07",
+      "direction": "B",
+      "condition": "unrelated_none",
+      "generated_text": "",
+      "old_correct_generation": false,
+      "retrospective_correct_generation": false,
+      "rejection_reason": "exact first-answer normalization failed"
+    }
+  ],
+  "scoring_policy": "answer is correct only when normalized first answer token exactly equals the expected value; occurrences later in continuation do not count; contradiction markers reject",
+  "optimizer_updates": 0,
+  "records_count": 80
+}

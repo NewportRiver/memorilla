@@ -1,0 +1,16 @@
+{
+  "schema": "LITE-008Y-R1-regression-v1",
+  "status": "PASS",
+  "required_start_commit": "14d035792cf2eb5c28a610d075c3425b63aeab94",
+  "python_compile": "PASS",
+  "json_validation": "PASS",
+  "targeted_tests": "5 passed",
+  "git_diff_check": "PASS",
+  "historical_artifacts_unchanged": true,
+  "base_decoder_preserved": true,
+  "instruct_decoder_preserved": true,
+  "optimizer_updates": 0,
+  "protected_holdout_accessed": false,
+  "latent_phase": "DEFERRED_BY_FAILED_TEXTUAL_GENERATION_GATE",
+  "process_cleanup": "PASS"
+}

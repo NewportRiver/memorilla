@@ -1,0 +1,9 @@
+{
+  "schema": "LITE-008Y-R1-control-correction-v1",
+  "status": "PASS",
+  "query_entity_policy": "fixed query entity across relevant, counterfactual and unrelated controls",
+  "evidence_entity_policy": "evidence entity is independently selected; it is never formed by mutating the query entity",
+  "duplicate_policy": "unique manifest IDs only",
+  "answer_policy": "exact normalized first answer token; later occurrence does not count",
+  "historical_r7_mutated": false
+}

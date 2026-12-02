@@ -1,0 +1,16 @@
+{
+  "schema": "LITE-008Y-R1-resource-v1",
+  "status": "PASS_WITHIN_R1_BUDGET",
+  "cumulative_budget_limit_seconds": 1800,
+  "persistent_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y-R1/cumulative-budget.json",
+  "r1_actual_seconds": 28.41941691399552,
+  "r1_reserved_seconds": 0,
+  "r1_work_units": ["natural-factual-relationships"],
+  "supervisor_wall_seconds": 55.89048109401483,
+  "optimizer_updates": 0,
+  "latent_diagnostic": "not executed: ordinary-text generation prerequisite failed",
+  "cpu_only": true,
+  "one_numerical_thread": true,
+  "batch_size": 1,
+  "process_cleanup": "verified"
+}

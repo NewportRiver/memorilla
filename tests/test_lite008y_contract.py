@@ -14,4 +14,8 @@ class YContractTests(unittest.TestCase):
    self.assertEqual(json.load(open(AUD/n))['status'],'DEFERRED')
  def test_textual_thresholds_not_weakened(self):
   r=json.load(open(AUD/'LITE-008Y-TEXTUAL-COMPETENCE-RESULTS.json'));self.assertEqual(r['complete_generation_reversals'],0);self.assertEqual(r['thresholds']['generation'],6)
+ def test_r1_audits_and_budget(self):
+  r=json.load(open(AUD/'LITE-008Y-R1-RETROSPECTIVE-GENERATION-AUDIT.json'));self.assertEqual(r['status'],'COMPLETE_NO_INFERENCE');self.assertEqual(r['records_count'],80)
+  n=json.load(open(AUD/'LITE-008Y-R1-NATURAL-RELATIONSHIPS.json'));self.assertEqual(len(n['rows']),4)
+  b=json.load(open(Path.home()/'.cache/memorilla-lite/LITE-008Y-R1/cumulative-budget.json'));self.assertLessEqual(b['actual_seconds']+b['reserved_seconds'],1800)
 if __name__=='__main__':unittest.main()

@@ -1,0 +1,49 @@
+{
+  "schema": "LITE-008Y-R1-natural-v1",
+  "status": "PASS",
+  "rows": [
+    {
+      "entity": "cedarfox",
+      "relation": "orbits",
+      "value": "cobalt",
+      "input_tokens": 49,
+      "generated_tokens": 7,
+      "generated_text": "Cedarfox orbits cobalt.",
+      "correct_answer": false,
+      "query_entity_preserved": true
+    },
+    {
+      "entity": "larkspur",
+      "relation": "guards",
+      "value": "granite",
+      "input_tokens": 50,
+      "generated_tokens": 7,
+      "generated_text": "larkspur guards granite.",
+      "correct_answer": false,
+      "query_entity_preserved": true
+    },
+    {
+      "entity": "mistral",
+      "relation": "crosses",
+      "value": "silver",
+      "input_tokens": 48,
+      "generated_tokens": 6,
+      "generated_text": "mistral crosses silver.",
+      "correct_answer": false,
+      "query_entity_preserved": true
+    },
+    {
+      "entity": "opaline",
+      "relation": "contains",
+      "value": "saffron",
+      "input_tokens": 48,
+      "generated_tokens": 8,
+      "generated_text": "Opaline contains a type of fiber called",
+      "correct_answer": false,
+      "query_entity_preserved": true
+    }
+  ],
+  "optimizer_updates": 0,
+  "model_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y/model",
+  "budget_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y-R1/cumulative-budget.json"
+}

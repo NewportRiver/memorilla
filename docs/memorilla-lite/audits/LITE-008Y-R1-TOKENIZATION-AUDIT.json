@@ -1,0 +1,31 @@
+{
+  "schema": "LITE-008Y-R1-tokenization-v1",
+  "status": "PASS",
+  "rows": [
+    {
+      "entity": "juniper",
+      "value": "cobalt",
+      "chat_tokens": 50,
+      "candidate_ids_without_special_tokens": [
+        83,
+        30155
+      ],
+      "candidate_text": "cobalt",
+      "assistant_boundary_verified": true,
+      "manual_markers_used": false
+    },
+    {
+      "entity": "quartz",
+      "value": "linen",
+      "chat_tokens": 48,
+      "candidate_ids_without_special_tokens": [
+        4226,
+        264
+      ],
+      "candidate_text": "linen",
+      "assistant_boundary_verified": true,
+      "manual_markers_used": false
+    }
+  ],
+  "method": "official apply_chat_template with add_generation_prompt=True; candidate tokenization inspected independently at continuation boundary"
+}
