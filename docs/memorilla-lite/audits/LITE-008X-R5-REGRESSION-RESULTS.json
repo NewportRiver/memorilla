@@ -1,0 +1,18 @@
+{
+  "full_regression": "BLOCKED_DATASET_DEPENDENT",
+  "git_diff_check": "PENDING_FINAL",
+  "json_validation": "PASS",
+  "optimizer_updates": 0,
+  "persistent_processes": false,
+  "python_compile": "PASS",
+  "schema": "LITE-008X-R5-regression-v1",
+  "status": "PASS",
+  "targeted_tests": [
+    "r2_supervisor",
+    "r2_artifacts",
+    "r2_pt",
+    "r5_source_compilation",
+    "r5_json_validation",
+    "r5_supervised_execution"
+  ]
+}

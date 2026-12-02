@@ -1,0 +1,336 @@
+{
+  "constrained_decoding": false,
+  "max_new_tokens": 8,
+  "normalization": "not used to discard contradictory content",
+  "rows": [
+    {
+      "case_id": "wdev_00",
+      "eos_memory": {
+        "generated_ids": [
+          2838,
+          30,
+          198,
+          198,
+          504,
+          6314,
+          1685,
+          12698
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_00? Answer: No.\n\nThe stored value belongs",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          32,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "latent_correct": {
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_00? Answer: 1. 1. 2",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          32,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "latent_counterfactual": {
+        "generated_ids": [
+          9230,
+          30,
+          198,
+          198,
+          504,
+          1695,
+          314,
+          253
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_00? Answer: Yes.\n\nThe following is a",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          32,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "ordinary": {
+        "generated_ids": [
+          216,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_00? Answer: 0000000",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          32,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "query_only": {
+        "generated_ids": [
+          216,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_00? Answer: 0000000",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          32,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      }
+    },
+    {
+      "case_id": "wdev_02",
+      "eos_memory": {
+        "generated_ids": [
+          2838,
+          30,
+          198,
+          198,
+          504,
+          6314,
+          1685,
+          12698
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_02? Answer: No.\n\nThe stored value belongs",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "latent_correct": {
+        "generated_ids": [
+          378,
+          216,
+          33,
+          302,
+          216,
+          34,
+          268,
+          216
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_02? Answer: The 1st 2nd ",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "latent_counterfactual": {
+        "generated_ids": [
+          9230,
+          30,
+          198,
+          198,
+          65,
+          42,
+          1812,
+          314
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_02? Answer: Yes.\n\nQ: What is",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "ordinary": {
+        "generated_ids": [
+          216,
+          32,
+          30,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_02? Answer: 0.00000",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      },
+      "query_only": {
+        "generated_ids": [
+          216,
+          32,
+          30,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "generated_text": "Which stored value belongs to record quartz_wdev_02? Answer: 0.00000",
+        "input_ids": [
+          14413,
+          6314,
+          1685,
+          12698,
+          288,
+          2004,
+          24802,
+          79,
+          103,
+          6301,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "length": 8
+      }
+    }
+  ],
+  "schema": "LITE-008X-R5-generation-v1",
+  "status": "PASS_BOUNDED",
+  "unrestricted_greedy": true
+}

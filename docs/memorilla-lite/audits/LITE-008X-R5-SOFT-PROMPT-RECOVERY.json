@@ -1,0 +1,13 @@
+{
+  "dtype": "torch.float32",
+  "expected_sha256": "not separately prescribed; filename digest differs from file digest",
+  "finite": true,
+  "metadata": "identity/config/trajectory/completed_updates present",
+  "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R4/dd5bf13863707936678b156c4a94b8f08b479979ac2441592214d26aefa2abcb.soft_prompt.pt",
+  "restricted_load": "PASS",
+  "sha256": "b5b34ea7fa9d68659753f94ab9465d9df2c5835dd2a8f2b60c5fa114d8e736b7",
+  "shape": [
+    1,
+    576
+  ]
+}

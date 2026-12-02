@@ -1,0 +1,78 @@
+{
+  "correlation_claim": "none",
+  "limitations": [
+    "small diagnostic set",
+    "prospective replay only",
+    "no semantic acceptance"
+  ],
+  "rows": [
+    {
+      "case_id": "wdev_00",
+      "direction": "a",
+      "feature_norm": 0.9999999910247502,
+      "latent_displacement_from_eos": 5.468006134033203,
+      "max_training_cosine": 0.8714525083755689,
+      "orthogonal_residual_norm": 0.4681417836597824,
+      "parallel_norm": 0.8836533553613314,
+      "projected_orthogonal_residual_norm": 1.2704417429176829e-07,
+      "squared_relative_coverage": 0.780843266457866
+    },
+    {
+      "case_id": "wdev_00",
+      "direction": "b",
+      "feature_norm": 0.9999999970214173,
+      "latent_displacement_from_eos": 5.840327739715576,
+      "max_training_cosine": 0.9184663156232268,
+      "orthogonal_residual_norm": 0.3738230579199543,
+      "parallel_norm": 0.9275000352615677,
+      "projected_orthogonal_residual_norm": 1.0942681427650314e-07,
+      "squared_relative_coverage": 0.8602563205348983
+    },
+    {
+      "case_id": "wdev_02",
+      "direction": "a",
+      "feature_norm": 1.0000000287935273,
+      "latent_displacement_from_eos": 6.043334484100342,
+      "max_training_cosine": 0.9313643948557703,
+      "orthogonal_residual_norm": 0.33176725524373,
+      "parallel_norm": 0.943361301906697,
+      "projected_orthogonal_residual_norm": 9.5650328546526e-08,
+      "squared_relative_coverage": 0.8899304946866216
+    },
+    {
+      "case_id": "wdev_02",
+      "direction": "b",
+      "feature_norm": 0.9999999461188794,
+      "latent_displacement_from_eos": 5.722843647003174,
+      "max_training_cosine": 0.8671616947746819,
+      "orthogonal_residual_norm": 0.4720934893318317,
+      "parallel_norm": 0.8815484272393987,
+      "projected_orthogonal_residual_norm": 1.2790802372819599e-07,
+      "squared_relative_coverage": 0.7771277133132792
+    },
+    {
+      "case_id": "wdev_04",
+      "direction": "a",
+      "feature_norm": 0.9999999513970979,
+      "latent_displacement_from_eos": 5.302661895751953,
+      "max_training_cosine": 0.7899406452438066,
+      "orthogonal_residual_norm": 0.5791681451344607,
+      "parallel_norm": 0.8152080485714714,
+      "projected_orthogonal_residual_norm": 1.679378129892939e-07,
+      "squared_relative_coverage": 0.6645642270552052
+    },
+    {
+      "case_id": "wdev_04",
+      "direction": "b",
+      "feature_norm": 1.0000000065998587,
+      "latent_displacement_from_eos": 5.6711249351501465,
+      "max_training_cosine": 0.8611248732259524,
+      "orthogonal_residual_norm": 0.48246587309375777,
+      "parallel_norm": 0.8759147758198824,
+      "projected_orthogonal_residual_norm": 1.4564443517883774e-07,
+      "squared_relative_coverage": 0.7672266843724196
+    }
+  ],
+  "schema": "LITE-008X-R5-coverage-performance-v1",
+  "status": "PARTIAL"
+}

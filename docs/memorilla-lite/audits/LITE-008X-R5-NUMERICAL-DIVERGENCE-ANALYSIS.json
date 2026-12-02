@@ -1,0 +1,11 @@
+{
+  "first_significant_divergence": "none observed between BF16-prequantized and FP32-external-before-model-cast paths",
+  "interpretation": "The compared paths converge at the model BF16 input boundary. This does not establish parity with the historical W-R4 implementation.",
+  "max_logit_abs_difference": 0.0,
+  "schema": "LITE-008X-R5-divergence-v1",
+  "status": "NO_MATERIAL_DIVERGENCE_IN_MATCHED_INPUT_CAST_COMPARISON",
+  "unexecuted": [
+    "selected intermediate states across all 30 layers",
+    "full layerwise FP32 model execution"
+  ]
+}

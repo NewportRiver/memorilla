@@ -1,0 +1,21 @@
+{
+  "EOS_tensor_sha256": "3dfb36f580eb9ea479731eca1694c111304181536310eb2a0dc704b479bdc01c",
+  "W_tensor_sha256": "02389569128e15fc51f56988564b08387e896418dc3cccc6806a5a2950ec553b",
+  "optimizer_updates": 0,
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "schema": "LITE-008X-R5-artifact-integrity-v1",
+  "soft_prompt": {
+    "dtype": "torch.float32",
+    "expected_sha256": "not separately prescribed; filename digest differs from file digest",
+    "finite": true,
+    "metadata": "identity/config/trajectory/completed_updates present",
+    "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R4/dd5bf13863707936678b156c4a94b8f08b479979ac2441592214d26aefa2abcb.soft_prompt.pt",
+    "restricted_load": "PASS",
+    "sha256": "b5b34ea7fa9d68659753f94ab9465d9df2c5835dd2a8f2b60c5fa114d8e736b7",
+    "shape": [
+      1,
+      576
+    ]
+  },
+  "status": "PASS"
+}
