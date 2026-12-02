@@ -1,0 +1,406 @@
+{
+  "answer_scoring_uses_continuation_only": true,
+  "competence_claim": "unqualified",
+  "constrained_decoding": false,
+  "construction": "two fresh predeclared calibration pairs; evidence explicitly in prompt",
+  "max_new_tokens": 8,
+  "max_total_sequence_length": 32,
+  "rows": [
+    {
+      "condition": "text_relevant",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          19842,
+          42,
+          216,
+          34,
+          30
+        ],
+        "generated_text": " 1. Answer: 2.",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          35115,
+          79,
+          32,
+          33,
+          47,
+          16051,
+          35115,
+          79,
+          32,
+          33,
+          7821,
+          1685,
+          33952,
+          30,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_01",
+      "input_evidence": "Record amber_01 stores value cedar."
+    },
+    {
+      "condition": "text_counterfactual",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          35115,
+          79,
+          32,
+          33,
+          47,
+          16051,
+          35115,
+          79,
+          32,
+          33,
+          7821,
+          1685,
+          18540,
+          30,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_01",
+      "input_evidence": "Record amber_01 stores value marble."
+    },
+    {
+      "condition": "latent_relevant",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          0,
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          35115,
+          79,
+          32,
+          33,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_01"
+    },
+    {
+      "condition": "latent_counterfactual",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          198,
+          198,
+          21350,
+          42,
+          216
+        ],
+        "generated_text": " 1.\n\nAnswer: ",
+        "input_ids": [
+          0,
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          35115,
+          79,
+          32,
+          33,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_01"
+    },
+    {
+      "condition": "query_only",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          35115,
+          79,
+          32,
+          33,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_01"
+    },
+    {
+      "condition": "text_relevant",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          17974,
+          79,
+          32,
+          34,
+          47,
+          16051,
+          17974,
+          79,
+          32,
+          34,
+          7821,
+          1685,
+          18540,
+          30,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_02",
+      "input_evidence": "Record bronze_02 stores value marble."
+    },
+    {
+      "condition": "text_counterfactual",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          17974,
+          79,
+          32,
+          34,
+          47,
+          16051,
+          17974,
+          79,
+          32,
+          34,
+          7821,
+          1685,
+          33952,
+          30,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_02",
+      "input_evidence": "Record bronze_02 stores value cedar."
+    },
+    {
+      "condition": "latent_relevant",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          0,
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          17974,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_02"
+    },
+    {
+      "condition": "latent_counterfactual",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          0,
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          17974,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_02"
+    },
+    {
+      "condition": "query_only",
+      "generation": {
+        "generated_count": 8,
+        "generated_ids": [
+          216,
+          33,
+          30,
+          216,
+          33,
+          30,
+          216,
+          34
+        ],
+        "generated_text": " 1. 1. 2",
+        "input_ids": [
+          17872,
+          42,
+          10366,
+          1685,
+          12698,
+          288,
+          2004,
+          17974,
+          79,
+          32,
+          34,
+          47,
+          19842,
+          42
+        ],
+        "stopped_eos": false
+      },
+      "id": "r6_fresh_02"
+    }
+  ],
+  "schema": "LITE-008X-R6-ordinary-generation-v1",
+  "status": "PASS_EXECUTION_UNQUALIFIED_COMPETENCE"
+}

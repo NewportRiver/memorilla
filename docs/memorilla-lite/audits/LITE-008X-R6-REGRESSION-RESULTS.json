@@ -1,0 +1,15 @@
+{
+  "full_regression": "dependency/data limited",
+  "git_diff_check": "PENDING_FINAL",
+  "json_validation": "PASS",
+  "optimizer_updates": 0,
+  "parameters_frozen": true,
+  "persistent_processes": false,
+  "python_compile": "PASS",
+  "schema": "LITE-008X-R6-regression-v1",
+  "status": "PASS",
+  "tests": [
+    "tests/test_lite008x_r6_contract.py: 6 passed",
+    "existing targeted R2 suite: 21 passed"
+  ]
+}

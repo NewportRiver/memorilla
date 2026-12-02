@@ -1,0 +1,51 @@
+{
+  "basis": "Float64 reduced QR over exactly the ten projection teacher_keys",
+  "causal_claim": false,
+  "duplicate_or_missing_associations": "rejected",
+  "measured_rank": 10,
+  "rows": [
+    {
+      "case_id": "wdev_00",
+      "coverage_squared": 0.778592778172808,
+      "evidence_hash": "4fd570ede25ebb6d5887313818deb089460b21809bcfdeccf0b83a7ffe681722",
+      "feature_norm": 0.9999999910247502,
+      "latent_displacement": 5.468006134033203,
+      "nearest_training_cosine": 0.8714525083755689,
+      "orthogonal_residual": 0.47053928406969536,
+      "projected_orthogonal_residual": 1.3252881103653635e-07
+    },
+    {
+      "case_id": "wdev_00",
+      "coverage_squared": 0.8577828581858062,
+      "evidence_hash": "f6265e74ce397ba92f6a7b3fbb76adbb5ca3a7c9f9181f13694ab73ccb2659c5",
+      "feature_norm": 0.9999999970214173,
+      "latent_displacement": 5.840327739715576,
+      "nearest_training_cosine": 0.9184663156232268,
+      "orthogonal_residual": 0.37711687971633184,
+      "projected_orthogonal_residual": 1.1517994380483287e-07
+    },
+    {
+      "case_id": "wdev_04",
+      "coverage_squared": 0.6603606559087832,
+      "evidence_hash": "3f97f72bda21c813bce46cd6cdf6b6220432eaf0d42b7b418246d98e035f1dc9",
+      "feature_norm": 0.9999999513970979,
+      "latent_displacement": 5.302661895751953,
+      "nearest_training_cosine": 0.7899406452438066,
+      "orthogonal_residual": 0.5827858192134583,
+      "projected_orthogonal_residual": 1.5350153148574464e-07
+    },
+    {
+      "case_id": "wdev_04",
+      "coverage_squared": 0.7612412719388026,
+      "evidence_hash": "e907614cf3139c2c2ca484c8e869f45183dd4291decf4f0274bf4e384e4a2a48",
+      "feature_norm": 1.0000000065998587,
+      "latent_displacement": 5.6711249351501465,
+      "nearest_training_cosine": 0.860085149620668,
+      "orthogonal_residual": 0.48862944161475164,
+      "projected_orthogonal_residual": 1.448485136279487e-07
+    }
+  ],
+  "schema": "LITE-008X-R6-subspace-v1",
+  "selected_association_count": 10,
+  "status": "PASS_READ_ONLY"
+}

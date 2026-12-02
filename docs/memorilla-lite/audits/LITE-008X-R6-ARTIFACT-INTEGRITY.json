@@ -1,0 +1,9 @@
+{
+  "EOS_sha256": "3dfb36f580eb9ea479731eca1694c111304181536310eb2a0dc704b479bdc01c",
+  "W_sha256": "02389569128e15fc51f56988564b08387e896418dc3cccc6806a5a2950ec553b",
+  "artifact_identity_checked_before_deserialization": true,
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "schema": "LITE-008X-R6-artifact-v1",
+  "soft_prompt_sha256": "b5b34ea7fa9d68659753f94ab9465d9df2c5835dd2a8f2b60c5fa114d8e736b7",
+  "status": "PASS"
+}
