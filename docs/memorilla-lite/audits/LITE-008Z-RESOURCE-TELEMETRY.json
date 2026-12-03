@@ -2,7 +2,7 @@
   "schema": "LITE-008Z-resource-telemetry-v1",
   "status": "BLOCKED_AT_GRADIENT_GATE",
   "scientific_limit_seconds": 1800,
-  "actual_seconds": 77.75812788994517,
+  "actual_seconds": 112.94456120993709,
   "scientific_rss_limit_bytes": 1073741824,
   "observed_full_depth_rss_ru_max_bytes": 747532288,
   "production_rss_ceiling_bytes": 268435456,
@@ -10,6 +10,8 @@
   "threads": 1,
   "batch_size": 1,
   "memory_slots": 1,
-  "failed_attempts": 2,
-  "optimizer_updates": 0
+  "failed_attempts": 3,
+  "optimizer_updates": 0,
+  "layer_depth_diagnostic_rss_ru_max_bytes": 611745792,
+  "layer_depth_diagnostic_wall_seconds": 17.418382500007283
 }

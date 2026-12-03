@@ -5,5 +5,7 @@
   "optimizer_updates": 0,
   "historical_reports_modified": false,
   "true_native_parity_attempted": true,
-  "gradient_gate": "FAIL_FULL_DEPTH"
+  "gradient_gate": "FAIL_FULL_DEPTH",
+  "layer_depth_diagnostic": "PASS_EXECUTED",
+  "full_depth_gradient_gate": "FAIL"
 }

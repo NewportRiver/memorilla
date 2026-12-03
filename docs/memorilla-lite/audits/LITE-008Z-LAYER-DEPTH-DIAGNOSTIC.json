@@ -1,0 +1,81 @@
+{
+  "schema": "LITE-008Z-layer-depth-gradient-diagnostic-v1",
+  "status": "completed",
+  "rows": [
+    {
+      "depth": 1,
+      "loss": 24.769573211669922,
+      "gradient_finite": true,
+      "gradient_norm": 25.104265213012695,
+      "state_finite": true
+    },
+    {
+      "depth": 2,
+      "loss": 26.35295295715332,
+      "gradient_finite": true,
+      "gradient_norm": 2706.84619140625,
+      "state_finite": true
+    },
+    {
+      "depth": 4,
+      "loss": 27.056623458862305,
+      "gradient_finite": true,
+      "gradient_norm": 4727574.0,
+      "state_finite": true
+    },
+    {
+      "depth": 8,
+      "loss": 23.067655563354492,
+      "gradient_finite": true,
+      "gradient_norm": 1.1098344614128517e+18,
+      "state_finite": true
+    },
+    {
+      "depth": 12,
+      "loss": 25.437612533569336,
+      "gradient_finite": true,
+      "gradient_norm": Infinity,
+      "state_finite": true
+    },
+    {
+      "depth": 16,
+      "loss": 27.94977569580078,
+      "gradient_finite": false,
+      "gradient_norm": NaN,
+      "state_finite": true
+    },
+    {
+      "depth": 20,
+      "loss": 24.990877151489258,
+      "gradient_finite": false,
+      "gradient_norm": NaN,
+      "state_finite": true
+    },
+    {
+      "depth": 24,
+      "loss": 20.110111236572266,
+      "gradient_finite": false,
+      "gradient_norm": NaN,
+      "state_finite": true
+    },
+    {
+      "depth": 28,
+      "loss": 12.076398849487305,
+      "gradient_finite": false,
+      "gradient_norm": NaN,
+      "state_finite": true
+    },
+    {
+      "depth": 30,
+      "loss": 16.723365783691406,
+      "gradient_finite": false,
+      "gradient_norm": NaN,
+      "state_finite": true
+    }
+  ],
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "optimizer_updates": 0,
+  "rss_ru_max_bytes": 611745792,
+  "wall_seconds": 17.418382500007283
+}
