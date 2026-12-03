@@ -1,0 +1,10 @@
+{
+  "schema": "LITE-008Z-R3-regression-v1",
+  "status": "PASS_WITH_INCOMPLETE_COMPONENT_GATE",
+  "json_artifacts_validated": true,
+  "memory_bounded_implementation": true,
+  "optimizer_updates": 0,
+  "r2_reports_unchanged": true,
+  "resource_ceiling_passed": true,
+  "attention_mlp_component_gate": "INCOMPLETE"
+}

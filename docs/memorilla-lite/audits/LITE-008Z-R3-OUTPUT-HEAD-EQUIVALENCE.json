@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "full_vocab_denominator": true,
+  "prediction_only_logits": true,
+  "candidate_lengths": {
+    "A": 2,
+    "B": 2
+  },
+  "conditions": {
+    "native_eos": {
+      "A_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "B_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "candidate_lengths": {
+        "A": 2,
+        "B": 2
+      }
+    },
+    "projected_A": {
+      "A_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "B_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "candidate_lengths": {
+        "A": 2,
+        "B": 2
+      }
+    },
+    "projected_B": {
+      "A_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "B_logits_shape": [
+        1,
+        2,
+        49152
+      ],
+      "candidate_lengths": {
+        "A": 2,
+        "B": 2
+      }
+    }
+  }
+}

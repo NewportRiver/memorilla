@@ -1,0 +1,11 @@
+{
+  "schema": "LITE-008Z-R3-local-gradient-protocol-v1",
+  "status": "frozen_before_execution",
+  "primary_epsilons": [0.003, 0.01],
+  "secondary_epsilon": 0.1,
+  "relative_tolerance": 0.10,
+  "absolute_tolerance": "1e-6 when abs(analytic) < 1e-5; otherwise relative tolerance governs",
+  "directions": ["uniform", "random_17", "random_29", "normalized_analytical_gradient"],
+  "acceptance": "all primary-scale directional comparisons must satisfy tolerance and sign agreement; epsilon 0.1 is diagnostic only",
+  "optimizer_updates": 0
+}

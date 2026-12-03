@@ -1,0 +1,27 @@
+{
+  "schema": "LITE-008Z-R3-projected-summary-v1",
+  "conditions": {
+    "native_eos": {
+      "gradient_finite": true,
+      "primary_max_relative_error": 0.016190834382900577,
+      "primary_all_within_tolerance": true,
+      "all_primary_signs": true,
+      "secondary_max_relative_error": 0.039285683039305797
+    },
+    "projected_A": {
+      "gradient_finite": true,
+      "primary_max_relative_error": 0.4701816617478021,
+      "primary_all_within_tolerance": false,
+      "all_primary_signs": true,
+      "secondary_max_relative_error": 2.092765904497533
+    },
+    "projected_B": {
+      "gradient_finite": true,
+      "primary_max_relative_error": 0.01914635312719097,
+      "primary_all_within_tolerance": true,
+      "all_primary_signs": true,
+      "secondary_max_relative_error": 0.7856017091251374
+    }
+  },
+  "optimizer_updates": 0
+}

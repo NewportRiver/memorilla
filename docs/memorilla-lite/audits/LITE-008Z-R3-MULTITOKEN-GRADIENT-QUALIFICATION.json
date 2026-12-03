@@ -1,0 +1,62 @@
+{
+  "schema": "LITE-008Z-R3-multitoken-v1",
+  "status": "completed",
+  "candidate_token_ids": {
+    "A": [
+      5681,
+      4461
+    ],
+    "B": [
+      5681,
+      2654
+    ]
+  },
+  "candidate_lengths": {
+    "A": 2,
+    "B": 2
+  },
+  "all_causal_positions_scored": true,
+  "combined_objective": "NLL + 0.5 * softplus(-correct-answer margin)",
+  "conditions": {
+    "native_eos": {
+      "finite": true,
+      "positions": {
+        "A": [
+          40,
+          41
+        ],
+        "B": [
+          40,
+          41
+        ]
+      }
+    },
+    "projected_A": {
+      "finite": true,
+      "positions": {
+        "A": [
+          40,
+          41
+        ],
+        "B": [
+          40,
+          41
+        ]
+      }
+    },
+    "projected_B": {
+      "finite": true,
+      "positions": {
+        "A": [
+          40,
+          41
+        ],
+        "B": [
+          40,
+          41
+        ]
+      }
+    }
+  },
+  "optimizer_updates": 0
+}

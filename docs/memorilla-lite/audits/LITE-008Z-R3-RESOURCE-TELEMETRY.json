@@ -1,0 +1,15 @@
+{
+  "schema": "LITE-008Z-R3-resource-v1",
+  "status": "PASS",
+  "scientific_rss_ceiling_bytes": 1073741824,
+  "peak_rss_bytes": 777416704,
+  "peak_within_ceiling": true,
+  "wall_seconds": 184.81064640596742,
+  "supervisor_enforced": true,
+  "optimizer_updates": 0,
+  "cpu_only": true,
+  "threads": 1,
+  "batch_size": 1,
+  "child_processes": 1,
+  "termination_reason": "completed"
+}

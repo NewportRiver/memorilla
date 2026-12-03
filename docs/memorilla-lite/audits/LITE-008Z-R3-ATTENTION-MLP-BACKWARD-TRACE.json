@@ -1,0 +1,9 @@
+{
+  "schema": "LITE-008Z-R3-attention-mlp-trace-v1",
+  "status": "INCOMPLETE",
+  "ordinary_layer_vjp_qualification": "not_separately_instrumented",
+  "full_depth_execution_preserved": true,
+  "decoder_modified": false,
+  "reason": "R3 resource budget prioritized memory-bounded end-to-end qualification; component decomposition remains an explicit follow-up gate",
+  "optimizer_updates": 0
+}

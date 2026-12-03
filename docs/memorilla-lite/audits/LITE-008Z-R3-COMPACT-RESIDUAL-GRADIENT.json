@@ -1,0 +1,16 @@
+{
+  "schema": "LITE-008Z-R3-compact-residual-v1",
+  "architecture": "z = EOS_base + W*x + Dtranspose(Q)*x",
+  "D_initialization": "zero",
+  "synthetic_autograd": {
+    "status": "PASS",
+    "max_abs_error": 0.0,
+    "shape": [
+      5,
+      7
+    ],
+    "optimizer_updates": 0
+  },
+  "decoder_level_parameter_directional_check": "not_run_due_to_resource_budget",
+  "optimizer_updates": 0
+}
