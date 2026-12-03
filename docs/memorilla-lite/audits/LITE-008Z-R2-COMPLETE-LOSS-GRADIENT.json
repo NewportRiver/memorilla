@@ -1,0 +1,3784 @@
+{
+  "schema": "LITE-008Z-R2-complete-functional-gradient-v1",
+  "status": "completed",
+  "query": "What color is the boat named Arven?",
+  "batch_size": 1,
+  "memory_slots": 1,
+  "candidate_token_ids": {
+    "A": [
+      4461
+    ],
+    "B": [
+      2654
+    ]
+  },
+  "initialization_integrity": {
+    "native_eos": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.359697493979964,
+      "finite": true,
+      "sha256": "56825ba9f811e999f60a79549839ee1c2aa1181569b43632b1e54f780dc7000a"
+    },
+    "projected_A": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.3753036161027503,
+      "finite": true,
+      "sha256": "958390ee523b7679946924a9cf46517a099afb731df1d584a68a1ef5eda09bf6"
+    },
+    "projected_B": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.2478431599448894,
+      "finite": true,
+      "sha256": "25e25c7e6285fd96ad4640ea904434298005039a3a5555cdbbd85b2fb9f99d9c"
+    }
+  },
+  "results": {
+    "native_eos": {
+      "correct_A": {
+        "score": -16.599008560180664,
+        "positions": [
+          40
+        ]
+      },
+      "incorrect_B": {
+        "score": -16.918825149536133,
+        "positions": [
+          40
+        ]
+      },
+      "margin_A": 0.31981658935546875,
+      "objective_A": 16.871994018554688,
+      "combined_gradient": {
+        "norm_fp64": 20.778052266218864,
+        "max_abs": 2.0149104595184326,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "memory_gradient": {
+        "norm_fp64": 4.453667480215284,
+        "max_abs": 1.7071924209594727,
+        "finite": true,
+        "finite_count": 576,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "full_sequence_gradient": {
+        "norm_fp64": 20.778052266218864,
+        "max_abs": 2.0149104595184326,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "gradient_formula_max_error": 0.0,
+      "trace_A": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.13324091340945837,
+            "max_abs": 0.01648286171257496,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.18314486893170723,
+            "max_abs": 0.05515965074300766,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3745392781036454
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.18314486893170723,
+            "max_abs": 0.05515965074300766,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.18327466760246222,
+            "max_abs": 0.04775188863277435,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0007087213063195
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.18327466760246222,
+            "max_abs": 0.04775188863277435,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.19835230487104125,
+            "max_abs": 0.049058832228183746,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0822679831633013
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.19835230487104125,
+            "max_abs": 0.049058832228183746,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20535049268177913,
+            "max_abs": 0.04180983826518059,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0352816057029826
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.20535049268177913,
+            "max_abs": 0.04180983826518059,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.21214826871296041,
+            "max_abs": 0.04300163313746452,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.033103285716073
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.21214826871296041,
+            "max_abs": 0.04300163313746452,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2341163922102443,
+            "max_abs": 0.05013396590948105,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1035508026087504
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.2341163922102443,
+            "max_abs": 0.05013396590948105,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.34305990010298104,
+            "max_abs": 0.07445308566093445,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.4653390856753927
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.34305990010298104,
+            "max_abs": 0.07445308566093445,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.39130784599262,
+            "max_abs": 0.09254567325115204,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1406400044865508
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.39130784599262,
+            "max_abs": 0.09254567325115204,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.4381301969536005,
+            "max_abs": 0.09012113511562347,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1196560494262708
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.4381301969536005,
+            "max_abs": 0.09012113511562347,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.48712672340708096,
+            "max_abs": 0.07991290092468262,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1118309735192011
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.48712672340708096,
+            "max_abs": 0.07991290092468262,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.515824956142128,
+            "max_abs": 0.07408452033996582,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.058913279350237
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.515824956142128,
+            "max_abs": 0.07408452033996582,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5697695732761433,
+            "max_abs": 0.07655839622020721,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.104579308332557
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.5697695732761433,
+            "max_abs": 0.07655839622020721,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6354006768511727,
+            "max_abs": 0.07909508049488068,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1151888529211103
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.6354006768511727,
+            "max_abs": 0.07909508049488068,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6732580251275243,
+            "max_abs": 0.10204187035560608,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0595802769111917
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.6732580251275243,
+            "max_abs": 0.10204187035560608,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7617660201583274,
+            "max_abs": 0.10568355023860931,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.131462220615994
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.7617660201583274,
+            "max_abs": 0.10568355023860931,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9005089810131303,
+            "max_abs": 0.08563023805618286,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1821333023307683
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.9005089810131303,
+            "max_abs": 0.08563023805618286,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9127666450050731,
+            "max_abs": 0.09509526938199997,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0136119286430127
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.9127666450050731,
+            "max_abs": 0.09509526938199997,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9087645763480613,
+            "max_abs": 0.08780054748058319,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9956154525596304
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.9087645763480613,
+            "max_abs": 0.08780054748058319,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8339236549128718,
+            "max_abs": 0.07497980445623398,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.917645423927126
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.8339236549128718,
+            "max_abs": 0.07497980445623398,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8775496996345408,
+            "max_abs": 0.08281973004341125,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0523141950281132
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.8775496996345408,
+            "max_abs": 0.08281973004341125,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9356098684195571,
+            "max_abs": 0.1094871237874031,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0661616872630642
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.9356098684195571,
+            "max_abs": 0.1094871237874031,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9476250713276879,
+            "max_abs": 0.08062645047903061,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0128421079273426
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.9476250713276879,
+            "max_abs": 0.08062645047903061,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.0024503092228048,
+            "max_abs": 0.09042586386203766,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0578554109151026
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 1.0024503092228048,
+            "max_abs": 0.09042586386203766,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.092106346200707,
+            "max_abs": 0.10328808426856995,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0894368889440635
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 1.092106346200707,
+            "max_abs": 0.10328808426856995,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.1308960105721078,
+            "max_abs": 0.10227925330400467,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0355182116708184
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 1.1308960105721078,
+            "max_abs": 0.10227925330400467,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.222419203457608,
+            "max_abs": 0.09218943864107132,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0809298043585809
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 1.222419203457608,
+            "max_abs": 0.09218943864107132,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.4331406722153979,
+            "max_abs": 0.11034633219242096,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1723806924513007
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 1.4331406722153979,
+            "max_abs": 0.11034633219242096,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.5971980925758504,
+            "max_abs": 0.10672271996736526,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1144740523669927
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.5971980925758504,
+            "max_abs": 0.10672271996736526,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 2.012955056077093,
+            "max_abs": 0.18879054486751556,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.2603039444097623
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 2.012955056077093,
+            "max_abs": 0.18879054486751556,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 19.220293544347403,
+            "max_abs": 1.866323471069336,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 9.548297407993045
+        }
+      ],
+      "trace_B": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.13114707411697812,
+            "max_abs": 0.01741972006857395,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.1880411664371193,
+            "max_abs": 0.05403556302189827,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.4338189982751262
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.1880411664371193,
+            "max_abs": 0.05403556302189827,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.18726319238260758,
+            "max_abs": 0.04159616678953171,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9958627460717658
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.18726319238260758,
+            "max_abs": 0.04159616678953171,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20708581476100174,
+            "max_abs": 0.04071792587637901,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1058543439646884
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.20708581476100174,
+            "max_abs": 0.04071792587637901,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.21676201211583912,
+            "max_abs": 0.04158465936779976,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0467255440263
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.21676201211583912,
+            "max_abs": 0.04158465936779976,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.22402675041670328,
+            "max_abs": 0.043084681034088135,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0335148129967617
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.22402675041670328,
+            "max_abs": 0.043084681034088135,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.24688145017143684,
+            "max_abs": 0.049562837928533554,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1020177265090996
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.24688145017143684,
+            "max_abs": 0.049562837928533554,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.28068271799599853,
+            "max_abs": 0.058288175612688065,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1369129507344102
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.28068271799599853,
+            "max_abs": 0.058288175612688065,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.3255685062070109,
+            "max_abs": 0.07874209433794022,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.159916465578947
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.3255685062070109,
+            "max_abs": 0.07874209433794022,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.37671863627217533,
+            "max_abs": 0.07949449867010117,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1571101906049872
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.37671863627217533,
+            "max_abs": 0.07949449867010117,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.40933091358965645,
+            "max_abs": 0.07116411626338959,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.086569323036939
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.40933091358965645,
+            "max_abs": 0.07116411626338959,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.4309886830717702,
+            "max_abs": 0.0664200484752655,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.052910173072892
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.4309886830717702,
+            "max_abs": 0.0664200484752655,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.47136532174172824,
+            "max_abs": 0.06495383381843567,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0936837561074297
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.47136532174172824,
+            "max_abs": 0.06495383381843567,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5188284223109703,
+            "max_abs": 0.06115366518497467,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1006928137900822
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.5188284223109703,
+            "max_abs": 0.06115366518497467,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5317208892656846,
+            "max_abs": 0.06285640597343445,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0248491917564744
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.5317208892656846,
+            "max_abs": 0.06285640597343445,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5801295656348952,
+            "max_abs": 0.06371472030878067,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0910415169809553
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.5801295656348952,
+            "max_abs": 0.06371472030878067,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6808741076285428,
+            "max_abs": 0.07824138551950455,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1736586927497699
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.6808741076285428,
+            "max_abs": 0.07824138551950455,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6963682922804848,
+            "max_abs": 0.07467757910490036,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0227563135069235
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.6963682922804848,
+            "max_abs": 0.07467757910490036,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6768361887187687,
+            "max_abs": 0.06456306576728821,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.971951474847093
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.6768361887187687,
+            "max_abs": 0.06456306576728821,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6147863858530838,
+            "max_abs": 0.05224448814988136,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.908323751152929
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.6147863858530838,
+            "max_abs": 0.05224448814988136,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6120660617610627,
+            "max_abs": 0.05216280743479729,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9955751718733227
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.6120660617610627,
+            "max_abs": 0.05216280743479729,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6401665306025327,
+            "max_abs": 0.06509917974472046,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0459108429580593
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.6401665306025327,
+            "max_abs": 0.06509917974472046,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.659632194125617,
+            "max_abs": 0.053207606077194214,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0304071871810652
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.659632194125617,
+            "max_abs": 0.053207606077194214,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.683537202244296,
+            "max_abs": 0.05094718933105469,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0362399051040354
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 0.683537202244296,
+            "max_abs": 0.05094718933105469,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7287698953259196,
+            "max_abs": 0.058867745101451874,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0661744422002322
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 0.7287698953259196,
+            "max_abs": 0.058867745101451874,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7553568079808378,
+            "max_abs": 0.062212225049734116,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0364819030333683
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 0.7553568079808378,
+            "max_abs": 0.062212225049734116,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8230476267146063,
+            "max_abs": 0.0589972622692585,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0896143624027357
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 0.8230476267146063,
+            "max_abs": 0.0589972622692585,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9596260098382299,
+            "max_abs": 0.05894478037953377,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1659422598286435
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 0.9596260098382299,
+            "max_abs": 0.05894478037953377,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.082179203430351,
+            "max_abs": 0.05724625289440155,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1277093287756765
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.082179203430351,
+            "max_abs": 0.05724625289440155,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.3778521156617227,
+            "max_abs": 0.09753499925136566,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.2732199170840943
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 1.3778521156617227,
+            "max_abs": 0.09753499925136566,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 14.139408633678137,
+            "max_abs": 1.1786378622055054,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 10.261920327267918
+        }
+      ]
+    },
+    "projected_A": {
+      "correct_A": {
+        "score": -16.801332473754883,
+        "positions": [
+          40
+        ]
+      },
+      "incorrect_B": {
+        "score": -17.40515899658203,
+        "positions": [
+          40
+        ]
+      },
+      "margin_A": 0.6038265228271484,
+      "objective_A": 17.019399642944336,
+      "combined_gradient": {
+        "norm_fp64": 24.722364032517664,
+        "max_abs": 3.984434127807617,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "memory_gradient": {
+        "norm_fp64": 9.902885511809004,
+        "max_abs": 3.984434127807617,
+        "finite": true,
+        "finite_count": 576,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "full_sequence_gradient": {
+        "norm_fp64": 24.722364032517664,
+        "max_abs": 3.984434127807617,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "gradient_formula_max_error": 0.0,
+      "trace_A": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.12325553188459476,
+            "max_abs": 0.014532109722495079,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.16129058974450186,
+            "max_abs": 0.043477654457092285,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.308587024682346
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.16129058974450186,
+            "max_abs": 0.043477654457092285,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.16725724635336447,
+            "max_abs": 0.03406919166445732,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.036993209698807
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.16725724635336447,
+            "max_abs": 0.03406919166445732,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.1830570220615779,
+            "max_abs": 0.03631142899394035,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.094463923403553
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.1830570220615779,
+            "max_abs": 0.03631142899394035,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.19344918542390982,
+            "max_abs": 0.03874314948916435,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0567700886057032
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.19344918542390982,
+            "max_abs": 0.03874314948916435,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20161122919403185,
+            "max_abs": 0.04110976308584213,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0421921847447242
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.20161122919403185,
+            "max_abs": 0.04110976308584213,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2235173934608619,
+            "max_abs": 0.04096278175711632,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1086554769513728
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.2235173934608619,
+            "max_abs": 0.04096278175711632,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.3083415393728062,
+            "max_abs": 0.06501535326242447,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.37949684630157
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.3083415393728062,
+            "max_abs": 0.06501535326242447,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.3921468288071705,
+            "max_abs": 0.09149782359600067,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.2717937051388912
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.3921468288071705,
+            "max_abs": 0.09149782359600067,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.44228585138586995,
+            "max_abs": 0.08926043659448624,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.12785777901408
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.44228585138586995,
+            "max_abs": 0.08926043659448624,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.48584295399093747,
+            "max_abs": 0.07825816422700882,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0984817906080073
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.48584295399093747,
+            "max_abs": 0.07825816422700882,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.506402307618037,
+            "max_abs": 0.07142899185419083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0423168710345916
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.506402307618037,
+            "max_abs": 0.07142899185419083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5407966830767206,
+            "max_abs": 0.07067907601594925,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0679190733163606
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.5407966830767206,
+            "max_abs": 0.07067907601594925,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5917059409469753,
+            "max_abs": 0.0696706473827362,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0941375187078068
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.5917059409469753,
+            "max_abs": 0.0696706473827362,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6109378135032456,
+            "max_abs": 0.07293563336133957,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0325024158545566
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.6109378135032456,
+            "max_abs": 0.07293563336133957,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.682781800651077,
+            "max_abs": 0.0778893306851387,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1175962357541152
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.682781800651077,
+            "max_abs": 0.0778893306851387,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8188434105450466,
+            "max_abs": 0.09685337543487549,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.19927539041642
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.8188434105450466,
+            "max_abs": 0.09685337543487549,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8206962188708912,
+            "max_abs": 0.07035617530345917,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.002262713849784
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.8206962188708912,
+            "max_abs": 0.07035617530345917,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8146924344082443,
+            "max_abs": 0.07119720429182053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9926845228178256
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.8146924344082443,
+            "max_abs": 0.07119720429182053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7911271594858041,
+            "max_abs": 0.07289694249629974,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9710746363570235
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.7911271594858041,
+            "max_abs": 0.07289694249629974,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8419777413611911,
+            "max_abs": 0.07461052387952805,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0642761170131454
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.8419777413611911,
+            "max_abs": 0.07461052387952805,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9022887096598956,
+            "max_abs": 0.10147590935230255,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0716301219569087
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.9022887096598956,
+            "max_abs": 0.10147590935230255,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9287908258298077,
+            "max_abs": 0.07637258619070053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.029372102173263
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.9287908258298077,
+            "max_abs": 0.07637258619070053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9890907243821394,
+            "max_abs": 0.07139675319194794,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0649230126691422
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 0.9890907243821394,
+            "max_abs": 0.07139675319194794,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.0507853078542126,
+            "max_abs": 0.09760957211256027,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0623750500851297
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 1.0507853078542126,
+            "max_abs": 0.09760957211256027,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.0905561674406654,
+            "max_abs": 0.10687223821878433,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0378487016226636
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 1.0905561674406654,
+            "max_abs": 0.10687223821878433,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.1376226126018865,
+            "max_abs": 0.08966846764087677,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.043158203645464
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 1.1376226126018865,
+            "max_abs": 0.08966846764087677,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.2692614810764886,
+            "max_abs": 0.09239374101161957,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1157140048170522
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 1.2692614810764886,
+            "max_abs": 0.09239374101161957,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.8647471399688835,
+            "max_abs": 0.16800814867019653,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.4691591667836248
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.8647471399688835,
+            "max_abs": 0.16800814867019653,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 3.073718389378986,
+            "max_abs": 0.31782323122024536,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.6483298585084711
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 3.073718389378986,
+            "max_abs": 0.31782323122024536,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 23.402779380222103,
+            "max_abs": 3.979910135269165,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 7.613833284496307
+        }
+      ],
+      "trace_B": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.12111430412550608,
+            "max_abs": 0.016035351902246475,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.1673675121785664,
+            "max_abs": 0.042127642780542374,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3818971539904148
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.1673675121785664,
+            "max_abs": 0.042127642780542374,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.17279028698909607,
+            "max_abs": 0.033695708960294724,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0324004028018534
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.17279028698909607,
+            "max_abs": 0.033695708960294724,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.19426504576612755,
+            "max_abs": 0.03317180648446083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.124282210251706
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.19426504576612755,
+            "max_abs": 0.03317180648446083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20487840623429468,
+            "max_abs": 0.034088242799043655,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0546334026603241
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.20487840623429468,
+            "max_abs": 0.034088242799043655,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.21379721915545594,
+            "max_abs": 0.035182494670152664,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0435322252114843
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.21379721915545594,
+            "max_abs": 0.035182494670152664,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.23763495526056586,
+            "max_abs": 0.04117302596569061,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1114969418183922
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.23763495526056586,
+            "max_abs": 0.04117302596569061,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.26759142728852087,
+            "max_abs": 0.0451757051050663,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1260608818896523
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.26759142728852087,
+            "max_abs": 0.0451757051050663,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.337836603875267,
+            "max_abs": 0.07628870010375977,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.2625090695114338
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.337836603875267,
+            "max_abs": 0.07628870010375977,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.39746947558549756,
+            "max_abs": 0.07791507244110107,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1765139449846225
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.39746947558549756,
+            "max_abs": 0.07791507244110107,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.42919422438920063,
+            "max_abs": 0.06900669634342194,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0798168180260146
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.42919422438920063,
+            "max_abs": 0.06900669634342194,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.44214160381551426,
+            "max_abs": 0.06295224279165268,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0301667140203004
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.44214160381551426,
+            "max_abs": 0.06295224279165268,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.47052372678054827,
+            "max_abs": 0.061460334807634354,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0641923825310875
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.47052372678054827,
+            "max_abs": 0.061460334807634354,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.506039900257135,
+            "max_abs": 0.06013995781540871,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0754822157845219
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.506039900257135,
+            "max_abs": 0.06013995781540871,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5113159427943358,
+            "max_abs": 0.060964129865169525,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0104261393904312
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.5113159427943358,
+            "max_abs": 0.060964129865169525,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5608614981133514,
+            "max_abs": 0.05218212679028511,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0968981233955855
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.5608614981133514,
+            "max_abs": 0.05218212679028511,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6581156115306648,
+            "max_abs": 0.06904568523168564,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1734013009351876
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.6581156115306648,
+            "max_abs": 0.06904568523168564,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6657748342001959,
+            "max_abs": 0.05643046274781227,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0116381112001234
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.6657748342001959,
+            "max_abs": 0.05643046274781227,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6466925727461884,
+            "max_abs": 0.0488765649497509,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.971338265621092
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.6466925727461884,
+            "max_abs": 0.0488765649497509,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6199715750358582,
+            "max_abs": 0.04699600487947464,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9586805248174428
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.6199715750358582,
+            "max_abs": 0.04699600487947464,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.628464922891736,
+            "max_abs": 0.05322454869747162,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0136995762352277
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.628464922891736,
+            "max_abs": 0.05322454869747162,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6647346221060344,
+            "max_abs": 0.060626935213804245,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.057711572902767
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.6647346221060344,
+            "max_abs": 0.060626935213804245,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6881317656076469,
+            "max_abs": 0.05403639003634453,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0351977205993648
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.6881317656076469,
+            "max_abs": 0.05403639003634453,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7275239109591112,
+            "max_abs": 0.05431468412280083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0572450616586193
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 0.7275239109591112,
+            "max_abs": 0.05431468412280083,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7595132493259852,
+            "max_abs": 0.06273848563432693,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0439701539495818
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 0.7595132493259852,
+            "max_abs": 0.06273848563432693,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.793164000027806,
+            "max_abs": 0.061760928481817245,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.044305679633217
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 0.793164000027806,
+            "max_abs": 0.061760928481817245,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8360757368811312,
+            "max_abs": 0.057724729180336,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0541019724190974
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 0.8360757368811312,
+            "max_abs": 0.057724729180336,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9257054128916599,
+            "max_abs": 0.05608469992876053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.107202819142773
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 0.9257054128916599,
+            "max_abs": 0.05608469992876053,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.3534450420936448,
+            "max_abs": 0.11221319437026978,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.4620688431169901
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.3534450420936448,
+            "max_abs": 0.11221319437026978,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 2.2163343453049857,
+            "max_abs": 0.21006102859973907,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.6375503078252347
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 2.2163343453049857,
+            "max_abs": 0.21006102859973907,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 18.137543156645528,
+            "max_abs": 3.954312562942505,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 8.183577173303089
+        }
+      ]
+    },
+    "projected_B": {
+      "correct_A": {
+        "score": -16.129676818847656,
+        "positions": [
+          40
+        ]
+      },
+      "incorrect_B": {
+        "score": -17.143604278564453,
+        "positions": [
+          40
+        ]
+      },
+      "margin_A": 1.0139274597167969,
+      "objective_A": 16.28444480895996,
+      "combined_gradient": {
+        "norm_fp64": 16.078265501119724,
+        "max_abs": 1.388415813446045,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "memory_gradient": {
+        "norm_fp64": 3.8057406378051075,
+        "max_abs": 1.388415813446045,
+        "finite": true,
+        "finite_count": 576,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "full_sequence_gradient": {
+        "norm_fp64": 16.078265501119724,
+        "max_abs": 1.388415813446045,
+        "finite": true,
+        "finite_count": 23616,
+        "nan_count": 0,
+        "inf_count": 0
+      },
+      "gradient_formula_max_error": 0.0,
+      "trace_A": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.12601019302595184,
+            "max_abs": 0.014760768041014671,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.16538113106049881,
+            "max_abs": 0.045883387327194214,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3124424865093136
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.16538113106049881,
+            "max_abs": 0.045883387327194214,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.169895224016574,
+            "max_abs": 0.03856966644525528,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.027295090601502
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.169895224016574,
+            "max_abs": 0.03856966644525528,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.18532020660654439,
+            "max_abs": 0.04030277580022812,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0907911489522837
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.18532020660654439,
+            "max_abs": 0.04030277580022812,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.19639852489514198,
+            "max_abs": 0.03804204240441322,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0597793327098868
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.19639852489514198,
+            "max_abs": 0.03804204240441322,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20469227026973877,
+            "max_abs": 0.04067530855536461,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0422291632741378
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.20469227026973877,
+            "max_abs": 0.04067530855536461,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2238341946610103,
+            "max_abs": 0.04304571822285652,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.093515619158685
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.2238341946610103,
+            "max_abs": 0.04304571822285652,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.30582361708166605,
+            "max_abs": 0.06038186326622963,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3662953399270656
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.30582361708166605,
+            "max_abs": 0.06038186326622963,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.3706042711170492,
+            "max_abs": 0.09022241830825806,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.21182358201618
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.3706042711170492,
+            "max_abs": 0.09022241830825806,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.41376078460183396,
+            "max_abs": 0.08724655210971832,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1164490451086964
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.41376078460183396,
+            "max_abs": 0.08724655210971832,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.4618283938683168,
+            "max_abs": 0.07577010244131088,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.116172462580616
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.4618283938683168,
+            "max_abs": 0.07577010244131088,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.48604026822136376,
+            "max_abs": 0.06821464747190475,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.052426127701344
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.48604026822136376,
+            "max_abs": 0.06821464747190475,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5226557525809211,
+            "max_abs": 0.06823782622814178,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0753342608700913
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.5226557525809211,
+            "max_abs": 0.06823782622814178,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5656937599859941,
+            "max_abs": 0.0638136938214302,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0823448459000928
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.5656937599859941,
+            "max_abs": 0.0638136938214302,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5820967557115034,
+            "max_abs": 0.07422083616256714,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0289962465308358
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.5820967557115034,
+            "max_abs": 0.07422083616256714,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6676262498430043,
+            "max_abs": 0.06849756836891174,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1469334664594673
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.6676262498430043,
+            "max_abs": 0.06849756836891174,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7525058778920274,
+            "max_abs": 0.07565298676490784,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1271364450828332
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.7525058778920274,
+            "max_abs": 0.07565298676490784,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7454034333876753,
+            "max_abs": 0.07089700549840927,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9905616092670958
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.7454034333876753,
+            "max_abs": 0.07089700549840927,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7404364723868785,
+            "max_abs": 0.0619971826672554,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9933365466560528
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.7404364723868785,
+            "max_abs": 0.0619971826672554,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6891170708561282,
+            "max_abs": 0.06287539005279541,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9306903381389134
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.6891170708561282,
+            "max_abs": 0.06287539005279541,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.721174323097532,
+            "max_abs": 0.06511517614126205,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0465193123159429
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.721174323097532,
+            "max_abs": 0.06511517614126205,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7861845973666499,
+            "max_abs": 0.09118649363517761,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0901450206794534
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.7861845973666499,
+            "max_abs": 0.09118649363517761,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8207130267342949,
+            "max_abs": 0.07327863574028015,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0439189847820716
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.8207130267342949,
+            "max_abs": 0.07327863574028015,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.866992199750987,
+            "max_abs": 0.07801008224487305,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0563889831270765
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 0.866992199750987,
+            "max_abs": 0.07801008224487305,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9368553785379449,
+            "max_abs": 0.08051732927560806,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0805810926638366
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 0.9368553785379449,
+            "max_abs": 0.08051732927560806,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.9641121666717705,
+            "max_abs": 0.08554999530315399,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.029093912206986
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 0.9641121666717705,
+            "max_abs": 0.08554999530315399,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.0151178940333248,
+            "max_abs": 0.08556905388832092,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0529043498513582
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 1.0151178940333248,
+            "max_abs": 0.08556905388832092,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.1730345859373053,
+            "max_abs": 0.09228763729333878,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1555648785546837
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 1.1730345859373053,
+            "max_abs": 0.09228763729333878,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.3118119691663224,
+            "max_abs": 0.09233926236629486,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1183063013595016
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.3118119691663224,
+            "max_abs": 0.09233926236629486,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.776267061477312,
+            "max_abs": 0.2199462205171585,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3540561477009225
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 1.776267061477312,
+            "max_abs": 0.2199462205171585,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 15.278898809034455,
+            "max_abs": 1.2152467966079712,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 8.601690106400484
+        }
+      ],
+      "trace_B": [
+        {
+          "layer": 30,
+          "incoming": {
+            "norm_fp64": 0.1239810819440839,
+            "max_abs": 0.01651381328701973,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.1754205016482397,
+            "max_abs": 0.04441747069358826,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.4148973286695081
+        },
+        {
+          "layer": 29,
+          "incoming": {
+            "norm_fp64": 0.1754205016482397,
+            "max_abs": 0.04441747069358826,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.1782950954501536,
+            "max_abs": 0.037485502660274506,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.016386874823093
+        },
+        {
+          "layer": 28,
+          "incoming": {
+            "norm_fp64": 0.1782950954501536,
+            "max_abs": 0.037485502660274506,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.20032415043019489,
+            "max_abs": 0.036525312811136246,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.123553903288383
+        },
+        {
+          "layer": 27,
+          "incoming": {
+            "norm_fp64": 0.20032415043019489,
+            "max_abs": 0.036525312811136246,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2115511958775736,
+            "max_abs": 0.037717096507549286,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0560443931661194
+        },
+        {
+          "layer": 26,
+          "incoming": {
+            "norm_fp64": 0.2115511958775736,
+            "max_abs": 0.037717096507549286,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2202771719210184,
+            "max_abs": 0.038809243589639664,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0412475855182335
+        },
+        {
+          "layer": 25,
+          "incoming": {
+            "norm_fp64": 0.2202771719210184,
+            "max_abs": 0.038809243589639664,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.24246328977630702,
+            "max_abs": 0.04554750770330429,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1007190970439895
+        },
+        {
+          "layer": 24,
+          "incoming": {
+            "norm_fp64": 0.24246328977630702,
+            "max_abs": 0.04554750770330429,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.2710798780025844,
+            "max_abs": 0.049970172345638275,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.118024416202051
+        },
+        {
+          "layer": 23,
+          "incoming": {
+            "norm_fp64": 0.2710798780025844,
+            "max_abs": 0.049970172345638275,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.3283365719294091,
+            "max_abs": 0.07817372679710388,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.21121705656913
+        },
+        {
+          "layer": 22,
+          "incoming": {
+            "norm_fp64": 0.3283365719294091,
+            "max_abs": 0.07817372679710388,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.38390064028779747,
+            "max_abs": 0.07940702140331268,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1692289958193702
+        },
+        {
+          "layer": 21,
+          "incoming": {
+            "norm_fp64": 0.38390064028779747,
+            "max_abs": 0.07940702140331268,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.41901358467655825,
+            "max_abs": 0.07014479488134384,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0914636254902774
+        },
+        {
+          "layer": 20,
+          "incoming": {
+            "norm_fp64": 0.41901358467655825,
+            "max_abs": 0.07014479488134384,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.4371511006268182,
+            "max_abs": 0.06232592463493347,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0432862241549055
+        },
+        {
+          "layer": 19,
+          "incoming": {
+            "norm_fp64": 0.4371511006268182,
+            "max_abs": 0.06232592463493347,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.4650205241960213,
+            "max_abs": 0.06087750568985939,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0637523811085958
+        },
+        {
+          "layer": 18,
+          "incoming": {
+            "norm_fp64": 0.4650205241960213,
+            "max_abs": 0.06087750568985939,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.49046889676397915,
+            "max_abs": 0.06067405268549919,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0547252674749266
+        },
+        {
+          "layer": 17,
+          "incoming": {
+            "norm_fp64": 0.49046889676397915,
+            "max_abs": 0.06067405268549919,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.493730742463022,
+            "max_abs": 0.05905986577272415,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.006650463914356
+        },
+        {
+          "layer": 16,
+          "incoming": {
+            "norm_fp64": 0.493730742463022,
+            "max_abs": 0.05905986577272415,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5623082416815779,
+            "max_abs": 0.05109531059861183,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1388965549855183
+        },
+        {
+          "layer": 15,
+          "incoming": {
+            "norm_fp64": 0.5623082416815779,
+            "max_abs": 0.05109531059861183,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6247251125784947,
+            "max_abs": 0.06129545345902443,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1110011667448796
+        },
+        {
+          "layer": 14,
+          "incoming": {
+            "norm_fp64": 0.6247251125784947,
+            "max_abs": 0.06129545345902443,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6225680668438415,
+            "max_abs": 0.056918393820524216,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9965472082181069
+        },
+        {
+          "layer": 13,
+          "incoming": {
+            "norm_fp64": 0.6225680668438415,
+            "max_abs": 0.056918393820524216,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6036743175797517,
+            "max_abs": 0.051447492092847824,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9696519139507537
+        },
+        {
+          "layer": 12,
+          "incoming": {
+            "norm_fp64": 0.6036743175797517,
+            "max_abs": 0.051447492092847824,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5542685519096335,
+            "max_abs": 0.044559527188539505,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9181582448824467
+        },
+        {
+          "layer": 11,
+          "incoming": {
+            "norm_fp64": 0.5542685519096335,
+            "max_abs": 0.044559527188539505,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5469364696816368,
+            "max_abs": 0.048433568328619,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 0.9867716070075861
+        },
+        {
+          "layer": 10,
+          "incoming": {
+            "norm_fp64": 0.5469364696816368,
+            "max_abs": 0.048433568328619,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.5835437490276921,
+            "max_abs": 0.05115799605846405,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0669315018750969
+        },
+        {
+          "layer": 9,
+          "incoming": {
+            "norm_fp64": 0.5835437490276921,
+            "max_abs": 0.05115799605846405,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6176388846514661,
+            "max_abs": 0.04679938405752182,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0584277283075754
+        },
+        {
+          "layer": 8,
+          "incoming": {
+            "norm_fp64": 0.6176388846514661,
+            "max_abs": 0.04679938405752182,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6505226236149972,
+            "max_abs": 0.04874808341264725,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0532410438861657
+        },
+        {
+          "layer": 7,
+          "incoming": {
+            "norm_fp64": 0.6505226236149972,
+            "max_abs": 0.04874808341264725,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.6906832549608366,
+            "max_abs": 0.06225697323679924,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0617359487402054
+        },
+        {
+          "layer": 6,
+          "incoming": {
+            "norm_fp64": 0.6906832549608366,
+            "max_abs": 0.06225697323679924,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7146093042838874,
+            "max_abs": 0.06020963191986084,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.034641131301797
+        },
+        {
+          "layer": 5,
+          "incoming": {
+            "norm_fp64": 0.7146093042838874,
+            "max_abs": 0.06020963191986084,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.7591623271756718,
+            "max_abs": 0.07416342198848724,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.0623459876952361
+        },
+        {
+          "layer": 4,
+          "incoming": {
+            "norm_fp64": 0.7591623271756718,
+            "max_abs": 0.07416342198848724,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 0.8724643327107332,
+            "max_abs": 0.05358336493372917,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.149246085427581
+        },
+        {
+          "layer": 3,
+          "incoming": {
+            "norm_fp64": 0.8724643327107332,
+            "max_abs": 0.05358336493372917,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.0022139585028067,
+            "max_abs": 0.06134841963648796,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.1487162522609302
+        },
+        {
+          "layer": 2,
+          "incoming": {
+            "norm_fp64": 1.0022139585028067,
+            "max_abs": 0.06134841963648796,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 1.3536297407532478,
+            "max_abs": 0.1253511607646942,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 1.3506394809900835
+        },
+        {
+          "layer": 1,
+          "incoming": {
+            "norm_fp64": 1.3536297407532478,
+            "max_abs": 0.1253511607646942,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "outgoing": {
+            "norm_fp64": 12.789878970936366,
+            "max_abs": 1.1762897968292236,
+            "finite": true,
+            "finite_count": 23616,
+            "nan_count": 0,
+            "inf_count": 0
+          },
+          "amplification": 9.448580055443554
+        }
+      ]
+    }
+  },
+  "optimizer_updates": 0,
+  "wall_seconds": 15.381662422034424,
+  "rss_ru_max_bytes": 796454912
+}

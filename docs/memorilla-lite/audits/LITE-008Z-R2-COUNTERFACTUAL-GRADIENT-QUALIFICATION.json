@@ -1,0 +1,26 @@
+{
+  "schema": "LITE-008Z-R2-counterfactual-v1",
+  "status": "completed",
+  "rows": {
+    "native_A": {
+      "correct_target": "A",
+      "gradient_finite": true,
+      "base_objective": 16.871993601322174
+    },
+    "native_B": {
+      "correct_target": "B",
+      "gradient_finite": true,
+      "base_objective": 17.351718485355377
+    },
+    "projected_A": {
+      "correct_target": "A",
+      "gradient_finite": true,
+      "base_objective": 17.01939933001995
+    },
+    "projected_B": {
+      "correct_target": "B",
+      "gradient_finite": true,
+      "base_objective": 17.805335521697998
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "LITE-008Z-R2-regression-v1",
+  "status": "PASS_WITH_RESOURCE_BLOCK",
+  "baseline": "9ed1702656778b5fa89ec923687940dc3ea1e82e",
+  "json_artifact_valid": true,
+  "finite_difference_artifact_present": true,
+  "optimizer_updates": 0,
+  "historical_reports_unchanged": true,
+  "scientific_rss_ceiling": "FAIL",
+  "learning_gate": "NO-GO"
+}

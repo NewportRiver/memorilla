@@ -1,0 +1,13 @@
+{
+  "schema": "LITE-008Z-R2-resource-v1",
+  "status": "FAIL_SCIENTIFIC_RSS_CEILING",
+  "scientific_rss_ceiling_bytes": 1073741824,
+  "peak_rss_bytes": 1310781440,
+  "peak_rss_within_ceiling": false,
+  "wall_seconds": 100.79546878900146,
+  "optimizer_updates": 0,
+  "cpu_only": true,
+  "batch_size": 1,
+  "memory_slots": 1,
+  "source_artifact": "LITE-008Z-R2-MULTIDIRECTION-FINITE-DIFFERENCES.json"
+}

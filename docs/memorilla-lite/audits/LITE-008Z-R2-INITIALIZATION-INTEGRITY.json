@@ -1,0 +1,35 @@
+{
+  "schema": "LITE-008Z-R2-init-v1",
+  "status": "PASS",
+  "conditions": {
+    "native_eos": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.359697493979964,
+      "finite": true,
+      "sha256": "56825ba9f811e999f60a79549839ee1c2aa1181569b43632b1e54f780dc7000a"
+    },
+    "projected_A": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.3753036161027503,
+      "finite": true,
+      "sha256": "958390ee523b7679946924a9cf46517a099afb731df1d584a68a1ef5eda09bf6"
+    },
+    "projected_B": {
+      "shape": [
+        576
+      ],
+      "dtype": "torch.float32",
+      "norm_fp64": 3.2478431599448894,
+      "finite": true,
+      "sha256": "25e25c7e6285fd96ad4640ea904434298005039a3a5555cdbbd85b2fb9f99d9c"
+    }
+  },
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "model_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac"
+}

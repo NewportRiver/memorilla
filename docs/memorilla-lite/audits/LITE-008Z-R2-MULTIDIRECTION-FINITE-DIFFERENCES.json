@@ -1,0 +1,361 @@
+{
+  "schema": "LITE-008Z-R2-multidirection-fd-v1",
+  "status": "completed",
+  "scales": [
+    0.01,
+    0.1
+  ],
+  "relative_tolerance": 0.1,
+  "rows": {
+    "native_A": {
+      "correct_target": "A",
+      "base_objective": 16.871993601322174,
+      "gradient_finite": true,
+      "directions": [
+        {
+          "direction": "uniform",
+          "epsilon": 0.01,
+          "analytic": 0.10449647903442383,
+          "numeric": 0.10395050048828125,
+          "absolute_error": 0.0005459785461425781,
+          "relative_error": 0.0052248511259668255,
+          "sign_agreement": true,
+          "perturbation_norm": 0.010000002570450306
+        },
+        {
+          "direction": "uniform",
+          "epsilon": 0.1,
+          "analytic": 0.10449647903442383,
+          "numeric": 0.10443627834320068,
+          "absolute_error": 6.020069122314453e-05,
+          "relative_error": 0.0005761025804832417,
+          "sign_agreement": true,
+          "perturbation_norm": 0.09999997913837433
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.01,
+          "analytic": 0.16374638676643372,
+          "numeric": 0.16417652368545532,
+          "absolute_error": 0.00043013691902160645,
+          "relative_error": 0.002626848308018849,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.1,
+          "analytic": 0.16374638676643372,
+          "numeric": 0.1587994396686554,
+          "absolute_error": 0.00494694709777832,
+          "relative_error": 0.030211030578858503,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.01,
+          "analytic": 0.2629656493663788,
+          "numeric": 0.2630844712257385,
+          "absolute_error": 0.00011882185935974121,
+          "relative_error": 0.0004518531589431736,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.1,
+          "analytic": 0.2629656493663788,
+          "numeric": 0.2623078227043152,
+          "absolute_error": 0.0006578266620635986,
+          "relative_error": 0.002501568792915142,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.01,
+          "analytic": 4.453667163848877,
+          "numeric": 4.447080194950104,
+          "absolute_error": 0.006586968898773193,
+          "relative_error": 0.0014789989140276726,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999998845160007
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.1,
+          "analytic": 4.453667163848877,
+          "numeric": 4.735236465930939,
+          "absolute_error": 0.28156930208206177,
+          "relative_error": 0.06322190045264371,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        }
+      ]
+    },
+    "native_B": {
+      "correct_target": "B",
+      "base_objective": 17.351718485355377,
+      "gradient_finite": true,
+      "directions": [
+        {
+          "direction": "uniform",
+          "epsilon": 0.01,
+          "analytic": 0.11288759112358093,
+          "numeric": 0.11210441589355469,
+          "absolute_error": 0.0007831752300262451,
+          "relative_error": 0.006937655611491286,
+          "sign_agreement": true,
+          "perturbation_norm": 0.010000002570450306
+        },
+        {
+          "direction": "uniform",
+          "epsilon": 0.1,
+          "analytic": 0.11288759112358093,
+          "numeric": 0.112876296043396,
+          "absolute_error": 1.1295080184936523e-05,
+          "relative_error": 0.00010005599439686432,
+          "sign_agreement": true,
+          "perturbation_norm": 0.09999997913837433
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.01,
+          "analytic": 0.16024647653102875,
+          "numeric": 0.15974193811416626,
+          "absolute_error": 0.0005045384168624878,
+          "relative_error": 0.0031485148864711125,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.1,
+          "analytic": 0.16024647653102875,
+          "numeric": 0.1569397747516632,
+          "absolute_error": 0.0033067017793655396,
+          "relative_error": 0.02063509819964908,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.01,
+          "analytic": 0.08546768128871918,
+          "numeric": 0.08584409952163696,
+          "absolute_error": 0.00037641823291778564,
+          "relative_error": 0.004404217211020429,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.1,
+          "analytic": 0.08546768128871918,
+          "numeric": 0.08502453565597534,
+          "absolute_error": 0.00044314563274383545,
+          "relative_error": 0.0051849497501498965,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.01,
+          "analytic": 2.624321460723877,
+          "numeric": 2.622789144515991,
+          "absolute_error": 0.0015323162078857422,
+          "relative_error": 0.0005838904382785017,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.1,
+          "analytic": 2.624321460723877,
+          "numeric": 2.4806752800941467,
+          "absolute_error": 0.14364618062973022,
+          "relative_error": 0.05473650342748321,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000894069672
+        }
+      ]
+    },
+    "projected_A": {
+      "correct_target": "A",
+      "base_objective": 17.01939933001995,
+      "gradient_finite": true,
+      "directions": [
+        {
+          "direction": "uniform",
+          "epsilon": 0.01,
+          "analytic": 0.11999940872192383,
+          "numeric": 0.11893808841705322,
+          "absolute_error": 0.0010613203048706055,
+          "relative_error": 0.008844379452985612,
+          "sign_agreement": true,
+          "perturbation_norm": 0.010000002570450306
+        },
+        {
+          "direction": "uniform",
+          "epsilon": 0.1,
+          "analytic": 0.11999940872192383,
+          "numeric": 0.11810615658760071,
+          "absolute_error": 0.0018932521343231201,
+          "relative_error": 0.01577717885852569,
+          "sign_agreement": true,
+          "perturbation_norm": 0.09999997913837433
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.01,
+          "analytic": 0.8525452613830566,
+          "numeric": 0.8483737707138062,
+          "absolute_error": 0.004171490669250488,
+          "relative_error": 0.004892984405875664,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.1,
+          "analytic": 0.8525452613830566,
+          "numeric": 0.500357449054718,
+          "absolute_error": 0.3521878123283386,
+          "relative_error": 0.4131016009132415,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.01,
+          "analytic": 0.44999414682388306,
+          "numeric": 0.4488028585910797,
+          "absolute_error": 0.0011912882328033447,
+          "relative_error": 0.0026473416181335054,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.1,
+          "analytic": 0.44999414682388306,
+          "numeric": 0.46204984188079834,
+          "absolute_error": 0.012055695056915283,
+          "relative_error": 0.026790781929067167,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.01,
+          "analytic": 9.902885437011719,
+          "numeric": 9.545449167490005,
+          "absolute_error": 0.35743626952171326,
+          "relative_error": 0.036094153748947415,
+          "sign_agreement": true,
+          "perturbation_norm": 0.010000000707805157
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.1,
+          "analytic": 9.902885437011719,
+          "numeric": 1.4569174498319626,
+          "absolute_error": 8.445967987179756,
+          "relative_error": 0.8528795007173586,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        }
+      ]
+    },
+    "projected_B": {
+      "correct_target": "B",
+      "base_objective": 17.805335521697998,
+      "gradient_finite": true,
+      "directions": [
+        {
+          "direction": "uniform",
+          "epsilon": 0.01,
+          "analytic": 0.08090689778327942,
+          "numeric": 0.08112788200378418,
+          "absolute_error": 0.00022098422050476074,
+          "relative_error": 0.002731339682516295,
+          "sign_agreement": true,
+          "perturbation_norm": 0.010000002570450306
+        },
+        {
+          "direction": "uniform",
+          "epsilon": 0.1,
+          "analytic": 0.08090689778327942,
+          "numeric": 0.07654517889022827,
+          "absolute_error": 0.0043617188930511475,
+          "relative_error": 0.053910346491526956,
+          "sign_agreement": true,
+          "perturbation_norm": 0.09999997913837433
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.01,
+          "analytic": 0.3031105697154999,
+          "numeric": 0.30364990234375,
+          "absolute_error": 0.0005393326282501221,
+          "relative_error": 0.001779326365148997,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_17",
+          "epsilon": 0.1,
+          "analytic": 0.3031105697154999,
+          "numeric": 0.29559820890426636,
+          "absolute_error": 0.0075123608112335205,
+          "relative_error": 0.02478422582981727,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.01,
+          "analytic": 0.06719204783439636,
+          "numeric": 0.06816983222961426,
+          "absolute_error": 0.0009777843952178955,
+          "relative_error": 0.014552085056668815,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "random_29",
+          "epsilon": 0.1,
+          "analytic": 0.06719204783439636,
+          "numeric": 0.06290197372436523,
+          "absolute_error": 0.004290074110031128,
+          "relative_error": 0.06384794403951759,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.01,
+          "analytic": 3.355400562286377,
+          "numeric": 3.3541470766067505,
+          "absolute_error": 0.0012534856796264648,
+          "relative_error": 0.000373572590323564,
+          "sign_agreement": true,
+          "perturbation_norm": 0.009999999776482582
+        },
+        {
+          "direction": "analytic",
+          "epsilon": 0.1,
+          "analytic": 3.355400562286377,
+          "numeric": 1.5809845924377441,
+          "absolute_error": 1.7744159698486328,
+          "relative_error": 0.5288238876134485,
+          "sign_agreement": true,
+          "perturbation_norm": 0.10000000149011612
+        }
+      ]
+    }
+  },
+  "wall_seconds": 100.79546878900146,
+  "rss_ru_max_bytes": 1310781440
+}
