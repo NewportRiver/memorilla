@@ -1,0 +1,38 @@
+{
+  "schema": "LITE-008Z-R1-rmsnorm-v1",
+  "status": "completed",
+  "epsilon": 1e-05,
+  "rows": [
+    {
+      "name": "zero",
+      "input_rms": 0.0,
+      "denominator": 0.0031622776601683794,
+      "autograd_norm": 7589.46638440411,
+      "autograd_finite": true,
+      "analytic_directional": 7589.46638440411,
+      "numeric_directional": 7589.4663837453,
+      "relative_error": 8.680580877722268e-11
+    },
+    {
+      "name": "near_zero",
+      "input_rms": 9.999999747378752e-05,
+      "denominator": 0.003163858403831429,
+      "autograd_norm": 7578.096399067421,
+      "autograd_finite": true,
+      "analytic_directional": 7578.096399067418,
+      "numeric_directional": 7578.096398413337,
+      "relative_error": 8.631208555369987e-11
+    },
+    {
+      "name": "eos_scale",
+      "input_rms": 0.10000000149011612,
+      "denominator": 0.10004998899561772,
+      "autograd_norm": 0.23964043877350583,
+      "autograd_finite": true,
+      "analytic_directional": 0.23964043877350608,
+      "numeric_directional": 0.23964042838997557,
+      "relative_error": 4.332962754824916e-08
+    }
+  ],
+  "model_epsilon": "verified_from_model_config"
+}

@@ -1,0 +1,3870 @@
+{
+  "schema": "LITE-008Z-R1-full-depth-vjp-v1",
+  "conditions": {
+    "zero": {
+      "loss": 16.723365783691406,
+      "target_probability": 5.4592696585586964e-08,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": "Infinity",
+            "finite": false,
+            "nan_count": 0,
+            "inf_count": 408,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "NaN",
+            "max_abs": "NaN",
+            "finite": false,
+            "nan_count": 25920,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "NaN",
+          "amplification_ratio": "NaN"
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 2.8077316740388575e+36,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": "Infinity",
+            "finite": false,
+            "nan_count": 0,
+            "inf_count": 408,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": "Infinity"
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 6.2148748676945564e+32,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 2.8077316740388575e+36,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 4179.85741195653
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 2.870112488399025e+29,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 6.2148748676945564e+32,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 2304.204001447149
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 1.458003903807096e+26,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 2.870112488399025e+29,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 1648.2072318508356
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 1.0138425118502944e+23,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 1.458003903807096e+26,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 2121.889547600356
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": "Infinity",
+            "max_abs": 9.976859438885949e+19,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 1.0138425118502944e+23,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 1169.599436531936
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 2.154599378017321e+17,
+            "max_abs": 5.24460561048535e+16,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": "Infinity",
+            "max_abs": 9.976859438885949e+19,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": "Infinity",
+          "amplification_ratio": 2072.470897245973
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 72963902668800.0,
+            "max_abs": 11227078066176.0,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.154599378017321e+17,
+            "max_abs": 5.24460561048535e+16,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 2.154599378017321e+17,
+          "amplification_ratio": 2952.966010376703
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 32241516544.0,
+            "max_abs": 8294233600.0,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 72963902668800.0,
+            "max_abs": 11227078066176.0,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 72963902668800.0,
+          "amplification_ratio": 2263.041958604415
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 10326613.0,
+            "max_abs": 1566938.125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 32241516544.0,
+            "max_abs": 8294233600.0,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 32241516544.0,
+          "amplification_ratio": 3122.177133847721
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 4082.211181640625,
+            "max_abs": 553.4536743164062,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 10326613.0,
+            "max_abs": 1566938.125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 10326613.0,
+          "amplification_ratio": 2529.661528878096
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 1.1882896423339844,
+            "max_abs": 0.17963667213916779,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 4082.211181640625,
+            "max_abs": 553.4536743164062,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 4082.211181640625,
+          "amplification_ratio": 3435.3393888114356
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.16331897675991058,
+            "max_abs": 0.02613407000899315,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1882896423339844,
+            "max_abs": 0.17963667213916779,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 1.1784265041351318,
+          "amplification_ratio": 7.275941415471127
+        }
+      ],
+      "gradient": {
+        "norm": "NaN",
+        "max_abs": "NaN",
+        "finite": false,
+        "nan_count": 25920,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    },
+    "native_instruct_eos": {
+      "loss": 15.533334732055664,
+      "target_probability": 1.7945627917015372e-07,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": 2.4587533473968506,
+            "max_abs": 0.21552774310112,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 20.491544723510742,
+            "max_abs": 2.289496898651123,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 2.861945390701294,
+          "amplification_ratio": 8.334123120601902
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": 1.9271385669708252,
+            "max_abs": 0.20377303659915924,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.4587533473968506,
+            "max_abs": 0.21552774310112,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.1234159767627716,
+          "amplification_ratio": 1.2758569930584172
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": 1.610580563545227,
+            "max_abs": 0.11330045014619827,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.9271385669708252,
+            "max_abs": 0.20377303659915924,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0996074452996254,
+          "amplification_ratio": 1.1965489659618747
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": 1.3611842393875122,
+            "max_abs": 0.10567862540483475,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.610580563545227,
+            "max_abs": 0.11330045014619827,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.09935040026903152,
+          "amplification_ratio": 1.1832196682296976
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": 1.2335789203643799,
+            "max_abs": 0.11183889210224152,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.3611842393875122,
+            "max_abs": 0.10567862540483475,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.09176526218652725,
+          "amplification_ratio": 1.1034434790271999
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": 1.2554259300231934,
+            "max_abs": 0.09487515687942505,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2335789203643799,
+            "max_abs": 0.11183889210224152,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.08568448573350906,
+          "amplification_ratio": 0.9825979604263098
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": 1.208935260772705,
+            "max_abs": 0.10539902746677399,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2554259300231934,
+            "max_abs": 0.09487515687942505,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0828796774148941,
+          "amplification_ratio": 1.0384559302640266
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": 1.122057557106018,
+            "max_abs": 0.12909069657325745,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.208935260772705,
+            "max_abs": 0.10539902746677399,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.07462623715400696,
+          "amplification_ratio": 1.0774270151000034
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": 1.075965166091919,
+            "max_abs": 0.09411060065031052,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.122057557106018,
+            "max_abs": 0.12909069657325745,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.06691247969865799,
+          "amplification_ratio": 1.0428384015055048
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": 1.01292884349823,
+            "max_abs": 0.10242269188165665,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.075965166091919,
+            "max_abs": 0.09411060065031052,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.06056256592273712,
+          "amplification_ratio": 1.0622315347745939
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": 0.9565274119377136,
+            "max_abs": 0.10307420790195465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.01292884349823,
+            "max_abs": 0.10242269188165665,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.04454600438475609,
+          "amplification_ratio": 1.0589648491207169
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": 1.0398972034454346,
+            "max_abs": 0.11007922887802124,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9565274119377136,
+            "max_abs": 0.10307420790195465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.01251156348735094,
+          "amplification_ratio": 0.9198289418339928
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": 1.1236093044281006,
+            "max_abs": 0.13941985368728638,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0398972034454346,
+            "max_abs": 0.11007922887802124,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006111579947173595,
+          "amplification_ratio": 0.9254970360427842
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": 1.0919445753097534,
+            "max_abs": 0.13262473046779633,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1236093044281006,
+            "max_abs": 0.13941985368728638,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0059366486966609955,
+          "amplification_ratio": 1.0289985841853642
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": 1.0388576984405518,
+            "max_abs": 0.11304337531328201,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0919445753097534,
+            "max_abs": 0.13262473046779633,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.005726281553506851,
+          "amplification_ratio": 1.0511014330299489
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": 0.829142153263092,
+            "max_abs": 0.11070157587528229,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0388576984405518,
+            "max_abs": 0.11304337531328201,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.005113164894282818,
+          "amplification_ratio": 1.2529304520988134
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": 0.7647608518600464,
+            "max_abs": 0.08413512259721756,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.829142153263092,
+            "max_abs": 0.11070157587528229,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004961405880749226,
+          "amplification_ratio": 1.0841849686472096
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": 0.6395699977874756,
+            "max_abs": 0.07585883140563965,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.7647608518600464,
+            "max_abs": 0.08413512259721756,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0046638925559818745,
+          "amplification_ratio": 1.1957422235345458
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": 0.5915675759315491,
+            "max_abs": 0.06426797062158585,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.6395699977874756,
+            "max_abs": 0.07585883140563965,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004249235615134239,
+          "amplification_ratio": 1.0811444136439161
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": 0.5087316632270813,
+            "max_abs": 0.059874605387449265,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5915675759315491,
+            "max_abs": 0.06426797062158585,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0035475974436849356,
+          "amplification_ratio": 1.1628281889976002
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": 0.40136513113975525,
+            "max_abs": 0.06027190014719963,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5087316632270813,
+            "max_abs": 0.059874605387449265,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0029229929205030203,
+          "amplification_ratio": 1.2675035440379814
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": 0.3368286192417145,
+            "max_abs": 0.05831979215145111,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.40136513113975525,
+            "max_abs": 0.06027190014719963,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0023384294472634792,
+          "amplification_ratio": 1.1916003096844736
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": 0.288321852684021,
+            "max_abs": 0.047541435807943344,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.3368286192417145,
+            "max_abs": 0.05831979215145111,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002143228193745017,
+          "amplification_ratio": 1.168238263951954
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 0.22984899580478668,
+            "max_abs": 0.04147685319185257,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.288321852684021,
+            "max_abs": 0.047541435807943344,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0020326338708400726,
+          "amplification_ratio": 1.2543969422661352
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 0.2222684621810913,
+            "max_abs": 0.043486326932907104,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.22984899580478668,
+            "max_abs": 0.04147685319185257,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0017449096776545048,
+          "amplification_ratio": 1.034105256587821
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 0.21496860682964325,
+            "max_abs": 0.052608996629714966,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.2222684621810913,
+            "max_abs": 0.043486326932907104,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.001602459466084838,
+          "amplification_ratio": 1.0339577138694924
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 0.1944597214460373,
+            "max_abs": 0.05154833942651749,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.21496860682964325,
+            "max_abs": 0.052608996629714966,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.001438513514585793,
+          "amplification_ratio": 1.1054660390522844
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 0.18006756901741028,
+            "max_abs": 0.054124318063259125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.1944597214460373,
+            "max_abs": 0.05154833942651749,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0012536466820165515,
+          "amplification_ratio": 1.0799264306459768
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 0.17520368099212646,
+            "max_abs": 0.057079415768384933,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.18006756901741028,
+            "max_abs": 0.054124318063259125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0011722827330231667,
+          "amplification_ratio": 1.027761423109091
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.18016211688518524,
+            "max_abs": 0.02890043519437313,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.17520368099212646,
+            "max_abs": 0.057079415768384933,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0010898873442783952,
+          "amplification_ratio": 0.9724779064968521
+        }
+      ],
+      "gradient": {
+        "norm": 20.491544723510742,
+        "max_abs": 2.289496898651123,
+        "finite": true,
+        "nan_count": 0,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    },
+    "base_eos": {
+      "loss": 15.551254272460938,
+      "target_probability": 1.7626901183120935e-07,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": 2.568441867828369,
+            "max_abs": 0.22155624628067017,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 21.45876693725586,
+            "max_abs": 2.3572885990142822,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 3.2654545307159424,
+          "amplification_ratio": 8.354782166260497
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": 2.0269992351531982,
+            "max_abs": 0.21370874345302582,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.568441867828369,
+            "max_abs": 0.22155624628067017,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.1343395709991455,
+          "amplification_ratio": 1.2671151103022036
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": 1.6870564222335815,
+            "max_abs": 0.12061858922243118,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.0269992351531982,
+            "max_abs": 0.21370874345302582,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.1053808256983757,
+          "amplification_ratio": 1.2015008692649018
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": 1.4255836009979248,
+            "max_abs": 0.11151812970638275,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.6870564222335815,
+            "max_abs": 0.12061858922243118,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.10431858897209167,
+          "amplification_ratio": 1.1834144645318287
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": 1.2905069589614868,
+            "max_abs": 0.11836577951908112,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.4255836009979248,
+            "max_abs": 0.11151812970638275,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.09631331264972687,
+          "amplification_ratio": 1.1046694433262512
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": 1.3199989795684814,
+            "max_abs": 0.10025393962860107,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2905069589614868,
+            "max_abs": 0.11836577951908112,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.09019527584314346,
+          "amplification_ratio": 0.9776576701950697
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": 1.2665008306503296,
+            "max_abs": 0.11063627153635025,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.3199989795684814,
+            "max_abs": 0.10025393962860107,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0874992161989212,
+          "amplification_ratio": 1.0422406905092279
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": 1.177730917930603,
+            "max_abs": 0.13898590207099915,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2665008306503296,
+            "max_abs": 0.11063627153635025,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.07953484356403351,
+          "amplification_ratio": 1.075373793706126
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": 1.1281431913375854,
+            "max_abs": 0.09898810088634491,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.177730917930603,
+            "max_abs": 0.13898590207099915,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.07220835983753204,
+          "amplification_ratio": 1.0439552285032367
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": 1.0611484050750732,
+            "max_abs": 0.1096632108092308,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1281431913375854,
+            "max_abs": 0.09898810088634491,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.06598348170518875,
+          "amplification_ratio": 1.0631341299315626
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": 0.9894818663597107,
+            "max_abs": 0.10705384612083435,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0611484050750732,
+            "max_abs": 0.1096632108092308,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.05032876133918762,
+          "amplification_ratio": 1.0724285423804842
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": 1.075932264328003,
+            "max_abs": 0.11408460885286331,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9894818663597107,
+            "max_abs": 0.10705384612083435,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.013819806277751923,
+          "amplification_ratio": 0.9196506698863686
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": 1.1627174615859985,
+            "max_abs": 0.14512939751148224,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.075932264328003,
+            "max_abs": 0.11408460885286331,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006090492010116577,
+          "amplification_ratio": 0.9253598705305895
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": 1.1159229278564453,
+            "max_abs": 0.13625778257846832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1627174615859985,
+            "max_abs": 0.14512939751148224,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0059169987216591835,
+          "amplification_ratio": 1.041933464353432
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": 1.0564255714416504,
+            "max_abs": 0.11875759065151215,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1159229278564453,
+            "max_abs": 0.13625778257846832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.005691234953701496,
+          "amplification_ratio": 1.0563196849666041
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": 0.8434248566627502,
+            "max_abs": 0.1129378005862236,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0564255714416504,
+            "max_abs": 0.11875759065151215,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.005071267951279879,
+          "amplification_ratio": 1.2525426214016762
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": 0.7718151211738586,
+            "max_abs": 0.08480718731880188,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.8434248566627502,
+            "max_abs": 0.1129378005862236,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.00491626700386405,
+          "amplification_ratio": 1.092780807298863
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": 0.6457690596580505,
+            "max_abs": 0.07821280509233475,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.7718151211738586,
+            "max_abs": 0.08480718731880188,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004619040992110968,
+          "amplification_ratio": 1.1951876056070505
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": 0.598915159702301,
+            "max_abs": 0.0665392130613327,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.6457690596580505,
+            "max_abs": 0.07821280509233475,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004207314923405647,
+          "amplification_ratio": 1.0782312745220775
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": 0.5155245065689087,
+            "max_abs": 0.06144799292087555,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.598915159702301,
+            "max_abs": 0.0665392130613327,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0035048227291554213,
+          "amplification_ratio": 1.1617588770143494
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": 0.404432088136673,
+            "max_abs": 0.06062905117869377,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5155245065689087,
+            "max_abs": 0.06144799292087555,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0028872780967503786,
+          "amplification_ratio": 1.27468741953628
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": 0.33728474378585815,
+            "max_abs": 0.05774165689945221,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.404432088136673,
+            "max_abs": 0.06062905117869377,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0022946663666516542,
+          "amplification_ratio": 1.1990818998421409
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": 0.28942614793777466,
+            "max_abs": 0.04782732576131821,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.33728474378585815,
+            "max_abs": 0.05774165689945221,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0021037610713392496,
+          "amplification_ratio": 1.1653570135488758
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 0.2305319756269455,
+            "max_abs": 0.04172167927026749,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.28942614793777466,
+            "max_abs": 0.04782732576131821,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0019924629013985395,
+          "amplification_ratio": 1.25547074975078
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 0.22264322638511658,
+            "max_abs": 0.04367377981543541,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.2305319756269455,
+            "max_abs": 0.04172167927026749,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0016991890734061599,
+          "amplification_ratio": 1.035432180497439
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 0.21514597535133362,
+            "max_abs": 0.05281446501612663,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.22264322638511658,
+            "max_abs": 0.04367377981543541,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.001555563765577972,
+          "amplification_ratio": 1.0348474225330186
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 0.19483932852745056,
+            "max_abs": 0.052049364894628525,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.21514597535133362,
+            "max_abs": 0.05281446501612663,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0013958207564428449,
+          "amplification_ratio": 1.1042225157930023
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 0.18054905533790588,
+            "max_abs": 0.054739899933338165,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.19483932852745056,
+            "max_abs": 0.052049364894628525,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.001209261710755527,
+          "amplification_ratio": 1.0791488919973617
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 0.17561310529708862,
+            "max_abs": 0.057643286883831024,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.18054905533790588,
+            "max_abs": 0.054739899933338165,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.001126889605075121,
+          "amplification_ratio": 1.0281068886097215
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.17987452447414398,
+            "max_abs": 0.028892014175653458,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.17561310529708862,
+            "max_abs": 0.057643286883831024,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0010433495044708252,
+          "amplification_ratio": 0.9763089525896969
+        }
+      ],
+      "gradient": {
+        "norm": 21.45876693725586,
+        "max_abs": 2.3572885990142822,
+        "finite": true,
+        "nan_count": 0,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    },
+    "norm_matched_random": {
+      "loss": 15.372982025146484,
+      "target_probability": 2.1066809097192163e-07,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": 4.260925769805908,
+            "max_abs": 0.9080420136451721,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 79.32943725585938,
+            "max_abs": 20.472749710083008,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 45.98624038696289,
+          "amplification_ratio": 18.617911208427962
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": 1.6096270084381104,
+            "max_abs": 0.13799110054969788,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 4.260925769805908,
+            "max_abs": 0.9080420136451721,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 3.419523000717163,
+          "amplification_ratio": 2.647156609564109
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": 1.3257797956466675,
+            "max_abs": 0.12021608650684357,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.6096270084381104,
+            "max_abs": 0.13799110054969788,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.36343151330947876,
+          "amplification_ratio": 1.2140980497877807
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": 1.1455886363983154,
+            "max_abs": 0.08870936185121536,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.3257797956466675,
+            "max_abs": 0.12021608650684357,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11991723626852036,
+          "amplification_ratio": 1.157291561426322
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": 1.063114047050476,
+            "max_abs": 0.08675149828195572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1455886363983154,
+            "max_abs": 0.08870936185121536,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11437873542308807,
+          "amplification_ratio": 1.0775783622214408
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": 1.0859510898590088,
+            "max_abs": 0.08063247799873352,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.063114047050476,
+            "max_abs": 0.08675149828195572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11254070699214935,
+          "amplification_ratio": 0.9789701885170464
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": 1.0540703535079956,
+            "max_abs": 0.0895765870809555,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0859510898590088,
+            "max_abs": 0.08063247799873352,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11243018507957458,
+          "amplification_ratio": 1.0302455780468136
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": 0.9848793148994446,
+            "max_abs": 0.10182355344295502,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0540703535079956,
+            "max_abs": 0.0895765870809555,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.10969896614551544,
+          "amplification_ratio": 1.0702532076479498
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": 0.9637879133224487,
+            "max_abs": 0.0887441635131836,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9848793148994446,
+            "max_abs": 0.10182355344295502,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.10267993062734604,
+          "amplification_ratio": 1.0218837809739167
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": 0.9223373532295227,
+            "max_abs": 0.09076109528541565,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9637879133224487,
+            "max_abs": 0.0887441635131836,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.1010732501745224,
+          "amplification_ratio": 1.0449409922490192
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": 0.8873279094696045,
+            "max_abs": 0.09326403588056564,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9223373532295227,
+            "max_abs": 0.09076109528541565,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.08283910900354385,
+          "amplification_ratio": 1.0394546230620392
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": 0.958732545375824,
+            "max_abs": 0.12070920318365097,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.8873279094696045,
+            "max_abs": 0.09326403588056564,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.04738182574510574,
+          "amplification_ratio": 0.925522306730914
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": 1.0126591920852661,
+            "max_abs": 0.13558802008628845,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.958732545375824,
+            "max_abs": 0.12070920318365097,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.008221080526709557,
+          "amplification_ratio": 0.9467474113943416
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": 0.9932488203048706,
+            "max_abs": 0.1291418820619583,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0126591920852661,
+            "max_abs": 0.13558802008628845,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.00793888233602047,
+          "amplification_ratio": 1.0195419426282908
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": 0.9556418657302856,
+            "max_abs": 0.09815699607133865,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9932488203048706,
+            "max_abs": 0.1291418820619583,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.007723575457930565,
+          "amplification_ratio": 1.0393528135447199
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": 0.7616111636161804,
+            "max_abs": 0.09941553324460983,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9556418657302856,
+            "max_abs": 0.09815699607133865,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006920613814145327,
+          "amplification_ratio": 1.2547635618501183
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": 0.6961681842803955,
+            "max_abs": 0.07951980084180832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.7616111636161804,
+            "max_abs": 0.09941553324460983,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006749383639544249,
+          "amplification_ratio": 1.094004497260729
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": 0.5922178626060486,
+            "max_abs": 0.07268150895833969,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.6961681842803955,
+            "max_abs": 0.07951980084180832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006373682990670204,
+          "amplification_ratio": 1.175527263654639
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": 0.5480098724365234,
+            "max_abs": 0.059214428067207336,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5922178626060486,
+            "max_abs": 0.07268150895833969,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0058370488695800304,
+          "amplification_ratio": 1.0806699450054371
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": 0.4878925085067749,
+            "max_abs": 0.0589636005461216,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5480098724365234,
+            "max_abs": 0.059214428067207336,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004533022176474333,
+          "amplification_ratio": 1.123218295010005
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": 0.39510825276374817,
+            "max_abs": 0.0597732812166214,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.4878925085067749,
+            "max_abs": 0.0589636005461216,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.00383545458316803,
+          "amplification_ratio": 1.234832579317561
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": 0.3380744755268097,
+            "max_abs": 0.059371139854192734,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.39510825276374817,
+            "max_abs": 0.0597732812166214,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0032452247105538845,
+          "amplification_ratio": 1.168701770443814
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": 0.2861419916152954,
+            "max_abs": 0.04701736196875572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.3380744755268097,
+            "max_abs": 0.059371139854192734,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.003046223195269704,
+          "amplification_ratio": 1.1814918327497552
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 0.21625442802906036,
+            "max_abs": 0.0389774851500988,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.2861419916152954,
+            "max_abs": 0.04701736196875572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0029301736503839493,
+          "amplification_ratio": 1.323173291410213
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 0.21009692549705505,
+            "max_abs": 0.042079050093889236,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.21625442802906036,
+            "max_abs": 0.0389774851500988,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002694032620638609,
+          "amplification_ratio": 1.0293077054610777
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 0.20097137987613678,
+            "max_abs": 0.04053691774606705,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.21009692549705505,
+            "max_abs": 0.042079050093889236,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002554026897996664,
+          "amplification_ratio": 1.045407282311226
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 0.18131175637245178,
+            "max_abs": 0.03924169763922691,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.20097137987613678,
+            "max_abs": 0.04053691774606705,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0022757600527256727,
+          "amplification_ratio": 1.1084299314783195
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 0.16585254669189453,
+            "max_abs": 0.039729997515678406,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.18131175637245178,
+            "max_abs": 0.03924169763922691,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002048789756372571,
+          "amplification_ratio": 1.0932106148926344
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 0.15754905343055725,
+            "max_abs": 0.04323883354663849,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.16585254669189453,
+            "max_abs": 0.039729997515678406,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0019695102237164974,
+          "amplification_ratio": 1.0527042236152975
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.1729147732257843,
+            "max_abs": 0.027527695521712303,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.15754905343055725,
+            "max_abs": 0.04323883354663849,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0019114607712253928,
+          "amplification_ratio": 0.9111369911572743
+        }
+      ],
+      "gradient": {
+        "norm": 79.32943725585938,
+        "max_abs": 20.472749710083008,
+        "finite": true,
+        "nan_count": 0,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    },
+    "projected_base_eos": {
+      "loss": 14.959757804870605,
+      "target_probability": 3.184634920216922e-07,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": 2.384567975997925,
+            "max_abs": 0.23994822800159454,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 18.81339454650879,
+            "max_abs": 1.8803997039794922,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 4.344795227050781,
+          "amplification_ratio": 7.889640815778131
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": 1.7427501678466797,
+            "max_abs": 0.14705827832221985,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.384567975997925,
+            "max_abs": 0.23994822800159454,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.5597209930419922,
+          "amplification_ratio": 1.3682797493377814
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": 1.399296760559082,
+            "max_abs": 0.10871269553899765,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.7427501678466797,
+            "max_abs": 0.14705827832221985,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.21304573118686676,
+          "amplification_ratio": 1.245447308033135
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": 1.2729341983795166,
+            "max_abs": 0.1225888803601265,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.399296760559082,
+            "max_abs": 0.10871269553899765,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.07154256850481033,
+          "amplification_ratio": 1.099268341714593
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": 1.2047405242919922,
+            "max_abs": 0.13903973996639252,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2729341983795166,
+            "max_abs": 0.1225888803601265,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.06455423682928085,
+          "amplification_ratio": 1.0566045124865753
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": 1.180550456047058,
+            "max_abs": 0.08733763545751572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.2047405242919922,
+            "max_abs": 0.13903973996639252,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0564047172665596,
+          "amplification_ratio": 1.0204903732067891
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": 1.1300228834152222,
+            "max_abs": 0.10673180967569351,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.180550456047058,
+            "max_abs": 0.08733763545751572,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.05168857052922249,
+          "amplification_ratio": 1.0447136064261764
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": 1.0154305696487427,
+            "max_abs": 0.08882126957178116,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1300228834152222,
+            "max_abs": 0.10673180967569351,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.046784356236457825,
+          "amplification_ratio": 1.1128511942610382
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": 0.9714929461479187,
+            "max_abs": 0.09278839081525803,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0154305696487427,
+            "max_abs": 0.08882126957178116,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.03940892592072487,
+          "amplification_ratio": 1.0452269884055339
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": 0.9043073058128357,
+            "max_abs": 0.07914918661117554,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9714929461479187,
+            "max_abs": 0.09278839081525803,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.03410862386226654,
+          "amplification_ratio": 1.074295132265425
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": 0.8475443720817566,
+            "max_abs": 0.09478110820055008,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9043073058128357,
+            "max_abs": 0.07914918661117554,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.02812492847442627,
+          "amplification_ratio": 1.0669734219976683
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": 0.8842681646347046,
+            "max_abs": 0.08659735321998596,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.8475443720817566,
+            "max_abs": 0.09478110820055008,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0187225341796875,
+          "amplification_ratio": 0.9584697642425523
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": 0.9241520762443542,
+            "max_abs": 0.10412013530731201,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.8842681646347046,
+            "max_abs": 0.08659735321998596,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.011874602176249027,
+          "amplification_ratio": 0.9568427791229979
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": 0.9297114014625549,
+            "max_abs": 0.1288437843322754,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9241520762443542,
+            "max_abs": 0.10412013530731201,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.011578623205423355,
+          "amplification_ratio": 0.9940203100845126
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": 0.8514477610588074,
+            "max_abs": 0.09284690767526627,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9297114014625549,
+            "max_abs": 0.1288437843322754,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.011262563988566399,
+          "amplification_ratio": 1.0919184696459325
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": 0.7052336931228638,
+            "max_abs": 0.08174695819616318,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.8514477610588074,
+            "max_abs": 0.09284690767526627,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.009822537191212177,
+          "amplification_ratio": 1.2073270833274268
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": 0.6647202968597412,
+            "max_abs": 0.08280444145202637,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.7052336931228638,
+            "max_abs": 0.08174695819616318,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.009441711008548737,
+          "amplification_ratio": 1.0609480732111856
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": 0.5662818551063538,
+            "max_abs": 0.06649979948997498,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.6647202968597412,
+            "max_abs": 0.08280444145202637,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.009092033840715885,
+          "amplification_ratio": 1.1738327813253204
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": 0.5282884836196899,
+            "max_abs": 0.05258450657129288,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5662818551063538,
+            "max_abs": 0.06649979948997498,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.00817712303251028,
+          "amplification_ratio": 1.0719178514695895
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": 0.47981181740760803,
+            "max_abs": 0.05738179013133049,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5282884836196899,
+            "max_abs": 0.05258450657129288,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006722271908074617,
+          "amplification_ratio": 1.1010327272917184
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": 0.39096927642822266,
+            "max_abs": 0.060573264956474304,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.47981181740760803,
+            "max_abs": 0.05738179013133049,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.005402612499892712,
+          "amplification_ratio": 1.2272365840591573
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": 0.3398210406303406,
+            "max_abs": 0.061872802674770355,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.39096927642822266,
+            "max_abs": 0.060573264956474304,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004085955210030079,
+          "amplification_ratio": 1.1505151345293165
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": 0.26302391290664673,
+            "max_abs": 0.04517291858792305,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.3398210406303406,
+            "max_abs": 0.061872802674770355,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0037821808364242315,
+          "amplification_ratio": 1.2919776842984538
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 0.20360255241394043,
+            "max_abs": 0.037503864616155624,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.26302391290664673,
+            "max_abs": 0.04517291858792305,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.003572720568627119,
+          "amplification_ratio": 1.2918498282469488
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 0.19633960723876953,
+            "max_abs": 0.040793225169181824,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.20360255241394043,
+            "max_abs": 0.037503864616155624,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0031778067350387573,
+          "amplification_ratio": 1.0369919069264888
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 0.18748252093791962,
+            "max_abs": 0.03954116627573967,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.19633960723876953,
+            "max_abs": 0.040793225169181824,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0028670153114944696,
+          "amplification_ratio": 1.0472420808833582
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 0.16628926992416382,
+            "max_abs": 0.034244708716869354,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.18748252093791962,
+            "max_abs": 0.03954116627573967,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002433694899082184,
+          "amplification_ratio": 1.1274481127541585
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 0.15265409648418427,
+            "max_abs": 0.0341595858335495,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.16628926992416382,
+            "max_abs": 0.034244708716869354,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0020631535444408655,
+          "amplification_ratio": 1.0893207617701934
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 0.1440717577934265,
+            "max_abs": 0.039064254611730576,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.15265409648418427,
+            "max_abs": 0.0341595858335495,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0019507280085235834,
+          "amplification_ratio": 1.059569900882379
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.15456998348236084,
+            "max_abs": 0.024030784144997597,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.1440717577934265,
+            "max_abs": 0.039064254611730576,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0018385545117780566,
+          "amplification_ratio": 0.9320810645043565
+        }
+      ],
+      "gradient": {
+        "norm": 18.81339454650879,
+        "max_abs": 1.8803997039794922,
+        "finite": true,
+        "nan_count": 0,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    },
+    "projected_instruct_eos": {
+      "loss": 15.354524612426758,
+      "target_probability": 2.1459257482092653e-07,
+      "rows": [
+        {
+          "layer": 1,
+          "incoming_vjp": {
+            "norm": 2.3603785037994385,
+            "max_abs": 0.1963064819574356,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 20.157428741455078,
+            "max_abs": 2.3303303718566895,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 2.8188323974609375,
+          "amplification_ratio": 8.539912694199865
+        },
+        {
+          "layer": 2,
+          "incoming_vjp": {
+            "norm": 1.8548130989074707,
+            "max_abs": 0.20382066071033478,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 2.3603785037994385,
+            "max_abs": 0.1963064819574356,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.1601685881614685,
+          "amplification_ratio": 1.2725698185249286
+        },
+        {
+          "layer": 3,
+          "incoming_vjp": {
+            "norm": 1.5367213487625122,
+            "max_abs": 0.10096269100904465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.8548130989074707,
+            "max_abs": 0.20382066071033478,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.12455003708600998,
+          "amplification_ratio": 1.2069938807197145
+        },
+        {
+          "layer": 4,
+          "incoming_vjp": {
+            "norm": 1.3316388130187988,
+            "max_abs": 0.09947910159826279,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.5367213487625122,
+            "max_abs": 0.10096269100904465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.12404752522706985,
+          "amplification_ratio": 1.1540071626517194
+        },
+        {
+          "layer": 5,
+          "incoming_vjp": {
+            "norm": 1.218595027923584,
+            "max_abs": 0.09856602549552917,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.3316388130187988,
+            "max_abs": 0.09947910159826279,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11612221598625183,
+          "amplification_ratio": 1.0927660136863695
+        },
+        {
+          "layer": 6,
+          "incoming_vjp": {
+            "norm": 1.227952241897583,
+            "max_abs": 0.08764742314815521,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.218595027923584,
+            "max_abs": 0.09856602549552917,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.11015097051858902,
+          "amplification_ratio": 0.9923797735429696
+        },
+        {
+          "layer": 7,
+          "incoming_vjp": {
+            "norm": 1.1691067218780518,
+            "max_abs": 0.09403461217880249,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.227952241897583,
+            "max_abs": 0.08764742314815521,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.10727106779813766,
+          "amplification_ratio": 1.0503340403830497
+        },
+        {
+          "layer": 8,
+          "incoming_vjp": {
+            "norm": 1.0799506902694702,
+            "max_abs": 0.12173525243997574,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.1691067218780518,
+            "max_abs": 0.09403461217880249,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.09897518903017044,
+          "amplification_ratio": 1.0825552289536915
+        },
+        {
+          "layer": 9,
+          "incoming_vjp": {
+            "norm": 1.0349210500717163,
+            "max_abs": 0.09896156191825867,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0799506902694702,
+            "max_abs": 0.12173525243997574,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.08978716284036636,
+          "amplification_ratio": 1.0435104293211415
+        },
+        {
+          "layer": 10,
+          "incoming_vjp": {
+            "norm": 0.9792162775993347,
+            "max_abs": 0.0972050279378891,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0349210500717163,
+            "max_abs": 0.09896156191825867,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0826316624879837,
+          "amplification_ratio": 1.0568872285469502
+        },
+        {
+          "layer": 11,
+          "incoming_vjp": {
+            "norm": 0.9186188578605652,
+            "max_abs": 0.09844008088111877,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9792162775993347,
+            "max_abs": 0.0972050279378891,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.06904513388872147,
+          "amplification_ratio": 1.0659660235927029
+        },
+        {
+          "layer": 12,
+          "incoming_vjp": {
+            "norm": 1.0068106651306152,
+            "max_abs": 0.11532782763242722,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9186188578605652,
+            "max_abs": 0.09844008088111877,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.013756691478192806,
+          "amplification_ratio": 0.912404378402247
+        },
+        {
+          "layer": 13,
+          "incoming_vjp": {
+            "norm": 1.0799049139022827,
+            "max_abs": 0.1434839367866516,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0068106651306152,
+            "max_abs": 0.11532782763242722,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.010952647775411606,
+          "amplification_ratio": 0.9323143681304498
+        },
+        {
+          "layer": 14,
+          "incoming_vjp": {
+            "norm": 1.0581700801849365,
+            "max_abs": 0.12865321338176727,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0799049139022827,
+            "max_abs": 0.1434839367866516,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.010766488499939442,
+          "amplification_ratio": 1.0205399796170256
+        },
+        {
+          "layer": 15,
+          "incoming_vjp": {
+            "norm": 0.9978556632995605,
+            "max_abs": 0.11130957305431366,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 1.0581700801849365,
+            "max_abs": 0.12865321338176727,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.010348953306674957,
+          "amplification_ratio": 1.060443952143631
+        },
+        {
+          "layer": 16,
+          "incoming_vjp": {
+            "norm": 0.775449275970459,
+            "max_abs": 0.10008057206869125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.9978556632995605,
+            "max_abs": 0.11130957305431366,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.00912331324070692,
+          "amplification_ratio": 1.2868096801646938
+        },
+        {
+          "layer": 17,
+          "incoming_vjp": {
+            "norm": 0.720653235912323,
+            "max_abs": 0.08180925995111465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.775449275970459,
+            "max_abs": 0.10008057206869125,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.008820363320410252,
+          "amplification_ratio": 1.076036857908563
+        },
+        {
+          "layer": 18,
+          "incoming_vjp": {
+            "norm": 0.6040425300598145,
+            "max_abs": 0.07614672929048538,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.720653235912323,
+            "max_abs": 0.08180925995111465,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.008348206989467144,
+          "amplification_ratio": 1.1930504097236228
+        },
+        {
+          "layer": 19,
+          "incoming_vjp": {
+            "norm": 0.5591878294944763,
+            "max_abs": 0.06165127456188202,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.6040425300598145,
+            "max_abs": 0.07614672929048538,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.007540965918451548,
+          "amplification_ratio": 1.080213861391945
+        },
+        {
+          "layer": 20,
+          "incoming_vjp": {
+            "norm": 0.48759451508522034,
+            "max_abs": 0.05665600672364235,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.5591878294944763,
+            "max_abs": 0.06165127456188202,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.006252353545278311,
+          "amplification_ratio": 1.146829818396496
+        },
+        {
+          "layer": 21,
+          "incoming_vjp": {
+            "norm": 0.3725369870662689,
+            "max_abs": 0.05821757763624191,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.48759451508522034,
+            "max_abs": 0.05665600672364235,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0050881109200417995,
+          "amplification_ratio": 1.3088485344263272
+        },
+        {
+          "layer": 22,
+          "incoming_vjp": {
+            "norm": 0.31837573647499084,
+            "max_abs": 0.056937552988529205,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.3725369870662689,
+            "max_abs": 0.05821757763624191,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.004078998696058989,
+          "amplification_ratio": 1.17011755862528
+        },
+        {
+          "layer": 23,
+          "incoming_vjp": {
+            "norm": 0.2760911285877228,
+            "max_abs": 0.04566352814435959,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.31837573647499084,
+            "max_abs": 0.056937552988529205,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0037363707087934017,
+          "amplification_ratio": 1.15315412762787
+        },
+        {
+          "layer": 24,
+          "incoming_vjp": {
+            "norm": 0.2219799906015396,
+            "max_abs": 0.03960280865430832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.2760911285877228,
+            "max_abs": 0.04566352814435959,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0035362145863473415,
+          "amplification_ratio": 1.2437660637983918
+        },
+        {
+          "layer": 25,
+          "incoming_vjp": {
+            "norm": 0.21443316340446472,
+            "max_abs": 0.041661038994789124,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.2219799906015396,
+            "max_abs": 0.03960280865430832,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.003050220664590597,
+          "amplification_ratio": 1.0351942825173266
+        },
+        {
+          "layer": 26,
+          "incoming_vjp": {
+            "norm": 0.20645897090435028,
+            "max_abs": 0.04818037524819374,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.21443316340446472,
+            "max_abs": 0.041661038994789124,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.002764006145298481,
+          "amplification_ratio": 1.038623603328649
+        },
+        {
+          "layer": 27,
+          "incoming_vjp": {
+            "norm": 0.1850006878376007,
+            "max_abs": 0.0452752523124218,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.20645897090435028,
+            "max_abs": 0.04818037524819374,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0024224561639130116,
+          "amplification_ratio": 1.1159903806422997
+        },
+        {
+          "layer": 28,
+          "incoming_vjp": {
+            "norm": 0.16983287036418915,
+            "max_abs": 0.04704994335770607,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.1850006878376007,
+            "max_abs": 0.0452752523124218,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0020373498555272818,
+          "amplification_ratio": 1.0893103616294004
+        },
+        {
+          "layer": 29,
+          "incoming_vjp": {
+            "norm": 0.16378766298294067,
+            "max_abs": 0.05053019896149635,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.16983287036418915,
+            "max_abs": 0.04704994335770607,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0018854738445952535,
+          "amplification_ratio": 1.036908681448596
+        },
+        {
+          "layer": 30,
+          "incoming_vjp": {
+            "norm": 0.17009294033050537,
+            "max_abs": 0.02707069367170334,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "outgoing_vjp": {
+            "norm": 0.16378766298294067,
+            "max_abs": 0.05053019896149635,
+            "finite": true,
+            "nan_count": 0,
+            "inf_count": 0,
+            "element_count": 25920
+          },
+          "memory_gradient_norm": 0.0017659773584455252,
+          "amplification_ratio": 0.9629304661606121
+        }
+      ],
+      "gradient": {
+        "norm": 20.157428741455078,
+        "max_abs": 2.3303303718566895,
+        "finite": true,
+        "nan_count": 0,
+        "inf_count": 0,
+        "element_count": 25920
+      }
+    }
+  },
+  "status": "completed"
+}

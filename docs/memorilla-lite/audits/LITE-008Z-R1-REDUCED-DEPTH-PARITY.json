@@ -1,0 +1,13 @@
+{
+  "schema": "LITE-008Z-R1-reduced-depth-parity-v1",
+  "status": "PASS",
+  "source": {
+    "layers": 2,
+    "loss_abs_error": 0.0,
+    "logit_max_abs_error": 0.0,
+    "gradient_max_abs_error": 0.0,
+    "gradient_cosine": 1.0,
+    "gradient_norm_ratio": 1.0
+  },
+  "interpretation": "2-layer conventional and layerwise FP32 paths agree exactly; this does not by itself qualify full depth."
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "LITE-008Z-R1-resource-v1",
+  "status": "completed",
+  "cumulative_seconds": 312.8153795689577,
+  "limit_seconds": 1800,
+  "scientific_rss_limit_bytes": 1073741824,
+  "initialization_vjp_rss_bytes": 761552896,
+  "bf16_audit_wall_seconds": 43.50445414002752,
+  "optimizer_updates": 0,
+  "cpu_only": true,
+  "threads": 1,
+  "batch_size": 1,
+  "memory_slots": 1,
+  "failed_and_completed_units": 11,
+  "hard_deadline": 300,
+  "soft_deadline": 240
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "LITE-008Z-R1-regression-v1",
+  "status": "PASS_WITH_BLOCKED_GRADIENT_OUTCOME",
+  "baseline": "9ed1702656778b5fa89ec923687940dc3ea1e82e",
+  "artifact_identities_verified": true,
+  "native_input_ids_parity_executed": true,
+  "optimizer_updates": 0,
+  "json_nonfinite_encoding": "strings",
+  "historical_reports_unchanged": true
+}

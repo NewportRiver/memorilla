@@ -1,0 +1,90 @@
+{
+  "schema": "LITE-008Z-R1-finite-difference-v1",
+  "conditions": {
+    "native_instruct_eos": {
+      "gradient_finite": true,
+      "gradient_norm": 20.491544723510742,
+      "sweep": [
+        {
+          "epsilon": 0.0001,
+          "analytic": 0.17380163073539734,
+          "numeric": 0.13828277587890625,
+          "relative_error": 0.20436433597430645,
+          "plus_loss": 15.533360481262207,
+          "minus_loss": 15.533332824707031
+        },
+        {
+          "epsilon": 0.001,
+          "analytic": 0.17380163073539734,
+          "numeric": 0.17833709716796875,
+          "relative_error": 0.02609564946761857,
+          "plus_loss": 15.53351879119873,
+          "minus_loss": 15.533162117004395
+        },
+        {
+          "epsilon": 0.01,
+          "analytic": 0.17380163073539734,
+          "numeric": 0.1735210418701172,
+          "relative_error": 0.0016144202105176518,
+          "plus_loss": 15.535077095031738,
+          "minus_loss": 15.531606674194336
+        },
+        {
+          "epsilon": 0.1,
+          "analytic": 0.17380163073539734,
+          "numeric": 0.17385005950927734,
+          "relative_error": 0.00027864395561244656,
+          "plus_loss": 15.55084228515625,
+          "minus_loss": 15.516072273254395
+        }
+      ]
+    },
+    "projected_base_eos": {
+      "gradient_finite": true,
+      "gradient_norm": 18.81339454650879,
+      "sweep": [
+        {
+          "epsilon": 0.0001,
+          "analytic": 0.02499467134475708,
+          "numeric": 0.05245208740234375,
+          "relative_error": 1.0985307899776078,
+          "plus_loss": 14.959756851196289,
+          "minus_loss": 14.959746360778809
+        },
+        {
+          "epsilon": 0.001,
+          "analytic": 0.02499467134475708,
+          "numeric": 0.027179718017578125,
+          "relative_error": 0.087420500261124,
+          "plus_loss": 14.959789276123047,
+          "minus_loss": 14.959734916687012
+        },
+        {
+          "epsilon": 0.01,
+          "analytic": 0.02499467134475708,
+          "numeric": 0.02460479736328125,
+          "relative_error": 0.015598283974140377,
+          "plus_loss": 14.960004806518555,
+          "minus_loss": 14.959512710571289
+        },
+        {
+          "epsilon": 0.1,
+          "analytic": 0.02499467134475708,
+          "numeric": 0.02578258514404297,
+          "relative_error": 0.031523271037175,
+          "plus_loss": 14.961856842041016,
+          "minus_loss": 14.956700325012207
+        }
+      ]
+    }
+  },
+  "reduced_depth_parity": {
+    "layers": 2,
+    "loss_abs_error": 0.0,
+    "logit_max_abs_error": 0.0,
+    "gradient_max_abs_error": 0.0,
+    "gradient_cosine": 1.0,
+    "gradient_norm_ratio": 1.0
+  },
+  "wall_seconds": 42.68062265601475
+}

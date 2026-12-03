@@ -1,0 +1,3798 @@
+{
+  "schema": "LITE-008Z-R1-forward-state-v1",
+  "conditions": {
+    "zero": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 364.9893493652344,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 278.37567138671875,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 489.7031555175781,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 165.4634246826172,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 160.3101043701172,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 164.01504516601562,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 176.69483947753906,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 210.15988159179688,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 294.4430847167969,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 345.9617004394531,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 346.6816711425781,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 18078.013671875,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 235.85751342773438,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 248.1644744873047,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 245.05677795410156,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 294.3611145019531,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 322.1482849121094,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 308.874755859375,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 376.1092224121094,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 465.9971923828125,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 580.3941040039062,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 569.1898193359375,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 658.4368896484375,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 896.2791137695312,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 1633.844970703125,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 877.461669921875,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 931.0850830078125,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 1502.925048828125,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 15004.416015625,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.003162277629598975,
+        "residual_norm": 6250.8203125,
+        "post_memory": {
+          "norm": 0.0,
+          "max_abs": 0.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ],
+    "native_instruct_eos": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 3.359697103500366,
+          "max_abs": 1.078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.1400231122970581,
+        "residual_norm": 381.0272216796875,
+        "post_memory": {
+          "norm": 104.60066223144531,
+          "max_abs": 44.80283737182617,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 104.60066223144531,
+          "max_abs": 44.80283737182617,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 4.358361721038818,
+        "residual_norm": 453.73468017578125,
+        "post_memory": {
+          "norm": 310.9790344238281,
+          "max_abs": 259.99993896484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 310.9790344238281,
+          "max_abs": 259.99993896484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 12.9574613571167,
+        "residual_norm": 906.651123046875,
+        "post_memory": {
+          "norm": 816.48779296875,
+          "max_abs": 776.5135498046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 816.48779296875,
+          "max_abs": 776.5135498046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.02032470703125,
+        "residual_norm": 149.91297912597656,
+        "post_memory": {
+          "norm": 812.1625366210938,
+          "max_abs": 772.8422241210938,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 812.1625366210938,
+          "max_abs": 772.8422241210938,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 33.84010696411133,
+        "residual_norm": 151.17396545410156,
+        "post_memory": {
+          "norm": 807.5283813476562,
+          "max_abs": 768.9596557617188,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 807.5283813476562,
+          "max_abs": 768.9596557617188,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 33.64701461791992,
+        "residual_norm": 163.2908935546875,
+        "post_memory": {
+          "norm": 799.1507568359375,
+          "max_abs": 761.997802734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 799.1507568359375,
+          "max_abs": 761.997802734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 33.29794692993164,
+        "residual_norm": 172.26719665527344,
+        "post_memory": {
+          "norm": 790.7218017578125,
+          "max_abs": 754.5806884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 790.7218017578125,
+          "max_abs": 754.5806884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 32.94674301147461,
+        "residual_norm": 199.2383575439453,
+        "post_memory": {
+          "norm": 779.5482788085938,
+          "max_abs": 742.5874633789062,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 779.5482788085938,
+          "max_abs": 742.5874633789062,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 32.481178283691406,
+        "residual_norm": 339.3089904785156,
+        "post_memory": {
+          "norm": 643.9631958007812,
+          "max_abs": 615.5323486328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 643.9631958007812,
+          "max_abs": 615.5323486328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 26.831798553466797,
+        "residual_norm": 864.7090454101562,
+        "post_memory": {
+          "norm": 149.0176544189453,
+          "max_abs": 64.91571044921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 149.0176544189453,
+          "max_abs": 64.91571044921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 6.209069728851318,
+        "residual_norm": 377.6030578613281,
+        "post_memory": {
+          "norm": 182.01156616210938,
+          "max_abs": 36.20532989501953,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 182.01156616210938,
+          "max_abs": 36.20532989501953,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 7.583815574645996,
+        "residual_norm": 36988.0625,
+        "post_memory": {
+          "norm": 25938.0625,
+          "max_abs": 25791.259765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 25938.0625,
+          "max_abs": 25791.259765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1080.752685546875,
+        "residual_norm": 227.20155334472656,
+        "post_memory": {
+          "norm": 25929.015625,
+          "max_abs": 25781.13671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 25929.015625,
+          "max_abs": 25781.13671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1080.375732421875,
+        "residual_norm": 255.39602661132812,
+        "post_memory": {
+          "norm": 25916.4296875,
+          "max_abs": 25767.220703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 25916.4296875,
+          "max_abs": 25767.220703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1079.8511962890625,
+        "residual_norm": 256.8119812011719,
+        "post_memory": {
+          "norm": 25903.693359375,
+          "max_abs": 25753.380859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 25903.693359375,
+          "max_abs": 25753.380859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1079.320556640625,
+        "residual_norm": 295.9922790527344,
+        "post_memory": {
+          "norm": 25886.23046875,
+          "max_abs": 25735.685546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 25886.23046875,
+          "max_abs": 25735.685546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1078.5928955078125,
+        "residual_norm": 324.7974853515625,
+        "post_memory": {
+          "norm": 25871.96484375,
+          "max_abs": 25720.029296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 25871.96484375,
+          "max_abs": 25720.029296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1077.99853515625,
+        "residual_norm": 311.7853698730469,
+        "post_memory": {
+          "norm": 25858.375,
+          "max_abs": 25705.314453125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 25858.375,
+          "max_abs": 25705.314453125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1077.4322509765625,
+        "residual_norm": 382.6303405761719,
+        "post_memory": {
+          "norm": 25850.603515625,
+          "max_abs": 25696.810546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 25850.603515625,
+          "max_abs": 25696.810546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1077.1083984375,
+        "residual_norm": 472.98052978515625,
+        "post_memory": {
+          "norm": 25843.814453125,
+          "max_abs": 25689.22265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 25843.814453125,
+          "max_abs": 25689.22265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1076.82568359375,
+        "residual_norm": 585.2730102539062,
+        "post_memory": {
+          "norm": 25842.26171875,
+          "max_abs": 25687.310546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 25842.26171875,
+          "max_abs": 25687.310546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1076.760986328125,
+        "residual_norm": 574.0896606445312,
+        "post_memory": {
+          "norm": 25849.931640625,
+          "max_abs": 25696.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 25849.931640625,
+          "max_abs": 25696.0,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1077.0804443359375,
+        "residual_norm": 653.7664184570312,
+        "post_memory": {
+          "norm": 25845.58984375,
+          "max_abs": 25691.30078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 25845.58984375,
+          "max_abs": 25691.30078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1076.899658203125,
+        "residual_norm": 893.35888671875,
+        "post_memory": {
+          "norm": 25845.779296875,
+          "max_abs": 25691.177734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 25845.779296875,
+          "max_abs": 25691.177734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1076.907470703125,
+        "residual_norm": 1630.032470703125,
+        "post_memory": {
+          "norm": 25814.69921875,
+          "max_abs": 25652.587890625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 25814.69921875,
+          "max_abs": 25652.587890625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1075.612548828125,
+        "residual_norm": 861.4349365234375,
+        "post_memory": {
+          "norm": 25817.421875,
+          "max_abs": 25654.21484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 25817.421875,
+          "max_abs": 25654.21484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1075.7259521484375,
+        "residual_norm": 912.5148315429688,
+        "post_memory": {
+          "norm": 25810.71484375,
+          "max_abs": 25646.794921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 25810.71484375,
+          "max_abs": 25646.794921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1075.446533203125,
+        "residual_norm": 1598.2318115234375,
+        "post_memory": {
+          "norm": 25621.9453125,
+          "max_abs": 25448.02734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 25621.9453125,
+          "max_abs": 25448.02734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1067.5809326171875,
+        "residual_norm": 22320.5625,
+        "post_memory": {
+          "norm": 10201.3310546875,
+          "max_abs": 9875.33984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 10201.3310546875,
+          "max_abs": 9875.33984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 425.05548095703125,
+        "residual_norm": 9474.1240234375,
+        "post_memory": {
+          "norm": 5654.1181640625,
+          "max_abs": 4254.5087890625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ],
+    "base_eos": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 3.306762218475342,
+          "max_abs": 1.0625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.13781806826591492,
+        "residual_norm": 380.9444885253906,
+        "post_memory": {
+          "norm": 102.32025146484375,
+          "max_abs": 43.15313720703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 102.32025146484375,
+          "max_abs": 43.15313720703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 4.263345241546631,
+        "residual_norm": 469.31439208984375,
+        "post_memory": {
+          "norm": 322.51629638671875,
+          "max_abs": 269.8197937011719,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 322.51629638671875,
+          "max_abs": 269.8197937011719,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 13.438179969787598,
+        "residual_norm": 920.3887939453125,
+        "post_memory": {
+          "norm": 849.050537109375,
+          "max_abs": 807.2193603515625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 849.050537109375,
+          "max_abs": 807.2193603515625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 35.377105712890625,
+        "residual_norm": 150.38232421875,
+        "post_memory": {
+          "norm": 844.663330078125,
+          "max_abs": 803.5238037109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 844.663330078125,
+          "max_abs": 803.5238037109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 35.19430923461914,
+        "residual_norm": 151.81483459472656,
+        "post_memory": {
+          "norm": 839.8845825195312,
+          "max_abs": 799.5244750976562,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 839.8845825195312,
+          "max_abs": 799.5244750976562,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.99518585205078,
+        "residual_norm": 163.81121826171875,
+        "post_memory": {
+          "norm": 831.4453735351562,
+          "max_abs": 792.5279541015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 831.4453735351562,
+          "max_abs": 792.5279541015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.6435546875,
+        "residual_norm": 172.4064483642578,
+        "post_memory": {
+          "norm": 822.787109375,
+          "max_abs": 784.9119873046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 822.787109375,
+          "max_abs": 784.9119873046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.282798767089844,
+        "residual_norm": 200.17108154296875,
+        "post_memory": {
+          "norm": 811.4215087890625,
+          "max_abs": 772.7061157226562,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 811.4215087890625,
+          "max_abs": 772.7061157226562,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 33.80923080444336,
+        "residual_norm": 342.89239501953125,
+        "post_memory": {
+          "norm": 673.3135375976562,
+          "max_abs": 643.6159057617188,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 673.3135375976562,
+          "max_abs": 643.6159057617188,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 28.054731369018555,
+        "residual_norm": 892.5693359375,
+        "post_memory": {
+          "norm": 153.68692016601562,
+          "max_abs": 68.27191162109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 153.68692016601562,
+          "max_abs": 68.27191162109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 6.403622627258301,
+        "residual_norm": 381.4584655761719,
+        "post_memory": {
+          "norm": 188.8324737548828,
+          "max_abs": 37.869712829589844,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 188.8324737548828,
+          "max_abs": 37.869712829589844,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 7.868020534515381,
+        "residual_norm": 37594.83203125,
+        "post_memory": {
+          "norm": 26534.794921875,
+          "max_abs": 26384.169921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 26534.794921875,
+          "max_abs": 26384.169921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1105.6163330078125,
+        "residual_norm": 228.44935607910156,
+        "post_memory": {
+          "norm": 26525.75390625,
+          "max_abs": 26374.0546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 26525.75390625,
+          "max_abs": 26374.0546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1105.2398681640625,
+        "residual_norm": 257.0484619140625,
+        "post_memory": {
+          "norm": 26513.154296875,
+          "max_abs": 26360.123046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 26513.154296875,
+          "max_abs": 26360.123046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1104.71484375,
+        "residual_norm": 257.8218078613281,
+        "post_memory": {
+          "norm": 26500.427734375,
+          "max_abs": 26346.287109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 26500.427734375,
+          "max_abs": 26346.287109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1104.1844482421875,
+        "residual_norm": 296.08258056640625,
+        "post_memory": {
+          "norm": 26482.94921875,
+          "max_abs": 26328.580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 26482.94921875,
+          "max_abs": 26328.580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1103.4561767578125,
+        "residual_norm": 325.8285827636719,
+        "post_memory": {
+          "norm": 26468.67578125,
+          "max_abs": 26312.912109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 26468.67578125,
+          "max_abs": 26312.912109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1102.861572265625,
+        "residual_norm": 312.7934265136719,
+        "post_memory": {
+          "norm": 26455.07421875,
+          "max_abs": 26298.185546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 26455.07421875,
+          "max_abs": 26298.185546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1102.294921875,
+        "residual_norm": 383.6208801269531,
+        "post_memory": {
+          "norm": 26447.29296875,
+          "max_abs": 26289.66796875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 26447.29296875,
+          "max_abs": 26289.66796875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.970458984375,
+        "residual_norm": 474.3752136230469,
+        "post_memory": {
+          "norm": 26440.529296875,
+          "max_abs": 26282.10546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 26440.529296875,
+          "max_abs": 26282.10546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.6888427734375,
+        "residual_norm": 587.9719848632812,
+        "post_memory": {
+          "norm": 26438.939453125,
+          "max_abs": 26280.154296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 26438.939453125,
+          "max_abs": 26280.154296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.6224365234375,
+        "residual_norm": 576.36279296875,
+        "post_memory": {
+          "norm": 26446.595703125,
+          "max_abs": 26288.833984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 26446.595703125,
+          "max_abs": 26288.833984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.941650390625,
+        "residual_norm": 655.0831298828125,
+        "post_memory": {
+          "norm": 26442.228515625,
+          "max_abs": 26284.1015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 26442.228515625,
+          "max_abs": 26284.1015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.75927734375,
+        "residual_norm": 895.82666015625,
+        "post_memory": {
+          "norm": 26442.3515625,
+          "max_abs": 26283.912109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 26442.3515625,
+          "max_abs": 26283.912109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1101.7646484375,
+        "residual_norm": 1629.06494140625,
+        "post_memory": {
+          "norm": 26411.259765625,
+          "max_abs": 26245.328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 26411.259765625,
+          "max_abs": 26245.328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1100.46923828125,
+        "residual_norm": 863.502197265625,
+        "post_memory": {
+          "norm": 26414.0,
+          "max_abs": 26246.9765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 26414.0,
+          "max_abs": 26246.9765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1100.5833740234375,
+        "residual_norm": 914.2164916992188,
+        "post_memory": {
+          "norm": 26407.34765625,
+          "max_abs": 26239.611328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 26407.34765625,
+          "max_abs": 26239.611328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1100.30615234375,
+        "residual_norm": 1594.2703857421875,
+        "post_memory": {
+          "norm": 26219.30859375,
+          "max_abs": 26041.869140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 26219.30859375,
+          "max_abs": 26041.869140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1092.47119140625,
+        "residual_norm": 22338.61328125,
+        "post_memory": {
+          "norm": 10766.3232421875,
+          "max_abs": 10448.8447265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 10766.3232421875,
+          "max_abs": 10448.8447265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 448.5968017578125,
+        "residual_norm": 9511.7734375,
+        "post_memory": {
+          "norm": 6025.646484375,
+          "max_abs": 4759.46875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ],
+    "norm_matched_random": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 3.359696865081787,
+          "max_abs": 0.60368812084198,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.14002308249473572,
+        "residual_norm": 366.5816345214844,
+        "post_memory": {
+          "norm": 28.001811981201172,
+          "max_abs": 9.970765113830566,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 28.001811981201172,
+          "max_abs": 9.970765113830566,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1.1667464971542358,
+        "residual_norm": 341.07501220703125,
+        "post_memory": {
+          "norm": 153.3017578125,
+          "max_abs": 123.23799896240234,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 153.3017578125,
+          "max_abs": 123.23799896240234,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 6.387574195861816,
+        "residual_norm": 1116.2691650390625,
+        "post_memory": {
+          "norm": 1088.823974609375,
+          "max_abs": 1047.9849853515625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 1088.823974609375,
+          "max_abs": 1047.9849853515625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 45.3676643371582,
+        "residual_norm": 146.22589111328125,
+        "post_memory": {
+          "norm": 1085.7188720703125,
+          "max_abs": 1045.48046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 1085.7188720703125,
+          "max_abs": 1045.48046875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 45.238285064697266,
+        "residual_norm": 143.59063720703125,
+        "post_memory": {
+          "norm": 1081.614501953125,
+          "max_abs": 1041.9681396484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 1081.614501953125,
+          "max_abs": 1041.9681396484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 45.0672607421875,
+        "residual_norm": 157.56565856933594,
+        "post_memory": {
+          "norm": 1073.0831298828125,
+          "max_abs": 1034.650390625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 1073.0831298828125,
+          "max_abs": 1034.650390625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 44.71179962158203,
+        "residual_norm": 165.8153076171875,
+        "post_memory": {
+          "norm": 1065.3306884765625,
+          "max_abs": 1027.8875732421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 1065.3306884765625,
+          "max_abs": 1027.8875732421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 44.38877868652344,
+        "residual_norm": 188.06533813476562,
+        "post_memory": {
+          "norm": 1053.30908203125,
+          "max_abs": 1015.8742065429688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 1053.30908203125,
+          "max_abs": 1015.8742065429688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 43.887874603271484,
+        "residual_norm": 301.8517150878906,
+        "post_memory": {
+          "norm": 933.0540161132812,
+          "max_abs": 904.7021484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 933.0540161132812,
+          "max_abs": 904.7021484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 38.87725067138672,
+        "residual_norm": 709.5785522460938,
+        "post_memory": {
+          "norm": 353.4598388671875,
+          "max_abs": 327.86956787109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 353.4598388671875,
+          "max_abs": 327.86956787109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 14.727493286132812,
+        "residual_norm": 452.3526611328125,
+        "post_memory": {
+          "norm": 127.12818145751953,
+          "max_abs": 25.77569580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 127.12818145751953,
+          "max_abs": 25.77569580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 5.297008514404297,
+        "residual_norm": 23815.90625,
+        "post_memory": {
+          "norm": 23214.578125,
+          "max_abs": 23087.34375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 23214.578125,
+          "max_abs": 23087.34375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 967.2741088867188,
+        "residual_norm": 226.7833251953125,
+        "post_memory": {
+          "norm": 23205.46875,
+          "max_abs": 23077.1875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 23205.46875,
+          "max_abs": 23077.1875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 966.89453125,
+        "residual_norm": 247.86190795898438,
+        "post_memory": {
+          "norm": 23192.908203125,
+          "max_abs": 23063.31640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 23192.908203125,
+          "max_abs": 23063.31640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 966.3712158203125,
+        "residual_norm": 257.7842712402344,
+        "post_memory": {
+          "norm": 23180.228515625,
+          "max_abs": 23049.541015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 23180.228515625,
+          "max_abs": 23049.541015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 965.8428344726562,
+        "residual_norm": 293.7098083496094,
+        "post_memory": {
+          "norm": 23162.888671875,
+          "max_abs": 23031.955078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 23162.888671875,
+          "max_abs": 23031.955078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 965.1203002929688,
+        "residual_norm": 326.514892578125,
+        "post_memory": {
+          "norm": 23148.7265625,
+          "max_abs": 23016.44140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 23148.7265625,
+          "max_abs": 23016.44140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 964.5303344726562,
+        "residual_norm": 308.8753967285156,
+        "post_memory": {
+          "norm": 23135.248046875,
+          "max_abs": 23001.87109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 23135.248046875,
+          "max_abs": 23001.87109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.9686889648438,
+        "residual_norm": 381.4432067871094,
+        "post_memory": {
+          "norm": 23127.63671875,
+          "max_abs": 22993.548828125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 23127.63671875,
+          "max_abs": 22993.548828125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.6515502929688,
+        "residual_norm": 461.5231628417969,
+        "post_memory": {
+          "norm": 23121.025390625,
+          "max_abs": 22986.158203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 23121.025390625,
+          "max_abs": 22986.158203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.3760375976562,
+        "residual_norm": 573.6937255859375,
+        "post_memory": {
+          "norm": 23119.537109375,
+          "max_abs": 22984.32421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 23119.537109375,
+          "max_abs": 22984.32421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.3140258789062,
+        "residual_norm": 575.7548217773438,
+        "post_memory": {
+          "norm": 23127.48046875,
+          "max_abs": 22993.25,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 23127.48046875,
+          "max_abs": 22993.25,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.64501953125,
+        "residual_norm": 650.7008666992188,
+        "post_memory": {
+          "norm": 23123.28125,
+          "max_abs": 22988.701171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 23123.28125,
+          "max_abs": 22988.701171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.4701538085938,
+        "residual_norm": 889.3922729492188,
+        "post_memory": {
+          "norm": 23123.623046875,
+          "max_abs": 22988.72265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 23123.623046875,
+          "max_abs": 22988.72265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 963.4842529296875,
+        "residual_norm": 1649.8447265625,
+        "post_memory": {
+          "norm": 23092.53515625,
+          "max_abs": 22950.072265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 23092.53515625,
+          "max_abs": 22950.072265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 962.1889038085938,
+        "residual_norm": 860.413330078125,
+        "post_memory": {
+          "norm": 23095.306640625,
+          "max_abs": 22951.75,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 23095.306640625,
+          "max_abs": 22951.75,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 962.304443359375,
+        "residual_norm": 897.2486572265625,
+        "post_memory": {
+          "norm": 23088.81640625,
+          "max_abs": 22944.5625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 23088.81640625,
+          "max_abs": 22944.5625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 962.0340576171875,
+        "residual_norm": 1556.10009765625,
+        "post_memory": {
+          "norm": 22899.0703125,
+          "max_abs": 22743.576171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 22899.0703125,
+          "max_abs": 22743.576171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 954.1279296875,
+        "residual_norm": 19287.123046875,
+        "post_memory": {
+          "norm": 7645.30419921875,
+          "max_abs": 7257.783203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 7645.30419921875,
+          "max_abs": 7257.783203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 318.55438232421875,
+        "residual_norm": 7082.9091796875,
+        "post_memory": {
+          "norm": 4471.83056640625,
+          "max_abs": 2290.18994140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ],
+    "projected_base_eos": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 3.3753035068511963,
+          "max_abs": 0.4733334183692932,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.1406732052564621,
+        "residual_norm": 344.0950927734375,
+        "post_memory": {
+          "norm": 31.530746459960938,
+          "max_abs": 17.03392219543457,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 31.530746459960938,
+          "max_abs": 17.03392219543457,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1.3137849569320679,
+        "residual_norm": 279.23638916015625,
+        "post_memory": {
+          "norm": 80.0995864868164,
+          "max_abs": 57.43980407714844,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 80.0995864868164,
+          "max_abs": 57.43980407714844,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 3.337484359741211,
+        "residual_norm": 1303.8748779296875,
+        "post_memory": {
+          "norm": 1225.760009765625,
+          "max_abs": 1177.1807861328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 1225.760009765625,
+          "max_abs": 1177.1807861328125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 51.073333740234375,
+        "residual_norm": 123.08020782470703,
+        "post_memory": {
+          "norm": 1222.6497802734375,
+          "max_abs": 1174.6851806640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 1222.6497802734375,
+          "max_abs": 1174.6851806640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 50.94374084472656,
+        "residual_norm": 123.09539794921875,
+        "post_memory": {
+          "norm": 1218.2230224609375,
+          "max_abs": 1170.903076171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 1218.2230224609375,
+          "max_abs": 1170.903076171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 50.75929260253906,
+        "residual_norm": 141.18565368652344,
+        "post_memory": {
+          "norm": 1209.248046875,
+          "max_abs": 1163.1998291015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 1209.248046875,
+          "max_abs": 1163.1998291015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 50.385337829589844,
+        "residual_norm": 151.29953002929688,
+        "post_memory": {
+          "norm": 1201.2646484375,
+          "max_abs": 1156.1689453125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 1201.2646484375,
+          "max_abs": 1156.1689453125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 50.05268859863281,
+        "residual_norm": 172.2639923095703,
+        "post_memory": {
+          "norm": 1189.2833251953125,
+          "max_abs": 1144.06884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 1189.2833251953125,
+          "max_abs": 1144.06884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 49.553466796875,
+        "residual_norm": 276.0138854980469,
+        "post_memory": {
+          "norm": 1064.42333984375,
+          "max_abs": 1028.86572265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 1064.42333984375,
+          "max_abs": 1028.86572265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 44.350975036621094,
+        "residual_norm": 685.0311279296875,
+        "post_memory": {
+          "norm": 465.400634765625,
+          "max_abs": 433.11944580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 465.400634765625,
+          "max_abs": 433.11944580078125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 19.391691207885742,
+        "residual_norm": 462.30279541015625,
+        "post_memory": {
+          "norm": 197.84756469726562,
+          "max_abs": 117.056884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 197.84756469726562,
+          "max_abs": 117.056884765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 8.243647575378418,
+        "residual_norm": 22781.8828125,
+        "post_memory": {
+          "norm": 22893.498046875,
+          "max_abs": 22772.76171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 22893.498046875,
+          "max_abs": 22772.76171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 953.895751953125,
+        "residual_norm": 229.81594848632812,
+        "post_memory": {
+          "norm": 22884.515625,
+          "max_abs": 22762.751953125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 22884.515625,
+          "max_abs": 22762.751953125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 953.5214233398438,
+        "residual_norm": 246.22409057617188,
+        "post_memory": {
+          "norm": 22872.14453125,
+          "max_abs": 22749.138671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 22872.14453125,
+          "max_abs": 22749.138671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 953.0060424804688,
+        "residual_norm": 249.21437072753906,
+        "post_memory": {
+          "norm": 22859.625,
+          "max_abs": 22735.578125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 22859.625,
+          "max_abs": 22735.578125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 952.484375,
+        "residual_norm": 304.5311584472656,
+        "post_memory": {
+          "norm": 22842.419921875,
+          "max_abs": 22718.1875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 22842.419921875,
+          "max_abs": 22718.1875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 951.7675170898438,
+        "residual_norm": 330.6908874511719,
+        "post_memory": {
+          "norm": 22828.177734375,
+          "max_abs": 22702.609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 22828.177734375,
+          "max_abs": 22702.609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 951.1740112304688,
+        "residual_norm": 309.9184875488281,
+        "post_memory": {
+          "norm": 22814.728515625,
+          "max_abs": 22688.10546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 22814.728515625,
+          "max_abs": 22688.10546875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.6136474609375,
+        "residual_norm": 386.6346740722656,
+        "post_memory": {
+          "norm": 22807.1484375,
+          "max_abs": 22679.83203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 22807.1484375,
+          "max_abs": 22679.83203125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.2977294921875,
+        "residual_norm": 469.15704345703125,
+        "post_memory": {
+          "norm": 22800.38671875,
+          "max_abs": 22672.31640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 22800.38671875,
+          "max_abs": 22672.31640625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.0161743164062,
+        "residual_norm": 580.0267944335938,
+        "post_memory": {
+          "norm": 22798.70703125,
+          "max_abs": 22670.296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 22798.70703125,
+          "max_abs": 22670.296875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 949.9461669921875,
+        "residual_norm": 576.067138671875,
+        "post_memory": {
+          "norm": 22806.466796875,
+          "max_abs": 22679.052734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 22806.466796875,
+          "max_abs": 22679.052734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.26953125,
+        "residual_norm": 638.4963989257812,
+        "post_memory": {
+          "norm": 22802.314453125,
+          "max_abs": 22674.572265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 22802.314453125,
+          "max_abs": 22674.572265625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.096435546875,
+        "residual_norm": 904.0423583984375,
+        "post_memory": {
+          "norm": 22802.615234375,
+          "max_abs": 22674.57421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 22802.615234375,
+          "max_abs": 22674.57421875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 950.1089477539062,
+        "residual_norm": 1646.0133056640625,
+        "post_memory": {
+          "norm": 22771.365234375,
+          "max_abs": 22635.966796875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 22771.365234375,
+          "max_abs": 22635.966796875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 948.8069458007812,
+        "residual_norm": 850.229248046875,
+        "post_memory": {
+          "norm": 22774.107421875,
+          "max_abs": 22637.638671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 22774.107421875,
+          "max_abs": 22637.638671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 948.921142578125,
+        "residual_norm": 883.7564697265625,
+        "post_memory": {
+          "norm": 22767.57421875,
+          "max_abs": 22630.44140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 22767.57421875,
+          "max_abs": 22630.44140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 948.6489868164062,
+        "residual_norm": 1514.8907470703125,
+        "post_memory": {
+          "norm": 22576.931640625,
+          "max_abs": 22427.876953125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 22576.931640625,
+          "max_abs": 22427.876953125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 940.7055053710938,
+        "residual_norm": 15434.474609375,
+        "post_memory": {
+          "norm": 7606.3544921875,
+          "max_abs": 7230.8134765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 7606.3544921875,
+          "max_abs": 7230.8134765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 316.9314270019531,
+        "residual_norm": 7077.544921875,
+        "post_memory": {
+          "norm": 4490.33349609375,
+          "max_abs": 2377.3427734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ],
+    "projected_instruct_eos": [
+      {
+        "layer": 1,
+        "input_memory": {
+          "norm": 4.0084404945373535,
+          "max_abs": 1.094807744026184,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 0.16704827547073364,
+        "residual_norm": 373.244873046875,
+        "post_memory": {
+          "norm": 91.42620086669922,
+          "max_abs": 39.95675277709961,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 2,
+        "input_memory": {
+          "norm": 91.42620086669922,
+          "max_abs": 39.95675277709961,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 3.8094263076782227,
+        "residual_norm": 398.6615295410156,
+        "post_memory": {
+          "norm": 294.4801330566406,
+          "max_abs": 243.61822509765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 3,
+        "input_memory": {
+          "norm": 294.4801330566406,
+          "max_abs": 243.61822509765625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 12.27000617980957,
+        "residual_norm": 919.8212280273438,
+        "post_memory": {
+          "norm": 844.29150390625,
+          "max_abs": 804.6469116210938,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 4,
+        "input_memory": {
+          "norm": 844.29150390625,
+          "max_abs": 804.6469116210938,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 35.17881393432617,
+        "residual_norm": 146.64773559570312,
+        "post_memory": {
+          "norm": 840.549072265625,
+          "max_abs": 801.590576171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 5,
+        "input_memory": {
+          "norm": 840.549072265625,
+          "max_abs": 801.590576171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 35.02288055419922,
+        "residual_norm": 148.02365112304688,
+        "post_memory": {
+          "norm": 835.8762817382812,
+          "max_abs": 797.645263671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 6,
+        "input_memory": {
+          "norm": 835.8762817382812,
+          "max_abs": 797.645263671875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.82817840576172,
+        "residual_norm": 162.10104370117188,
+        "post_memory": {
+          "norm": 827.2015991210938,
+          "max_abs": 790.4103393554688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 7,
+        "input_memory": {
+          "norm": 827.2015991210938,
+          "max_abs": 790.4103393554688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.466732025146484,
+        "residual_norm": 170.08299255371094,
+        "post_memory": {
+          "norm": 819.62890625,
+          "max_abs": 783.7462768554688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 8,
+        "input_memory": {
+          "norm": 819.62890625,
+          "max_abs": 783.7462768554688,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 34.15120315551758,
+        "residual_norm": 195.92868041992188,
+        "post_memory": {
+          "norm": 807.7788696289062,
+          "max_abs": 771.18798828125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 9,
+        "input_memory": {
+          "norm": 807.7788696289062,
+          "max_abs": 771.18798828125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 33.65745544433594,
+        "residual_norm": 322.70916748046875,
+        "post_memory": {
+          "norm": 672.0986328125,
+          "max_abs": 643.9683837890625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 10,
+        "input_memory": {
+          "norm": 672.0986328125,
+          "max_abs": 643.9683837890625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 28.004108428955078,
+        "residual_norm": 805.3629760742188,
+        "post_memory": {
+          "norm": 142.3470001220703,
+          "max_abs": 54.11083984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 11,
+        "input_memory": {
+          "norm": 142.3470001220703,
+          "max_abs": 54.11083984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 5.931125640869141,
+        "residual_norm": 376.31243896484375,
+        "post_memory": {
+          "norm": 194.1392822265625,
+          "max_abs": 40.36598587036133,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 12,
+        "input_memory": {
+          "norm": 194.1392822265625,
+          "max_abs": 40.36598587036133,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 8.08913803100586,
+        "residual_norm": 26183.783203125,
+        "post_memory": {
+          "norm": 26193.986328125,
+          "max_abs": 26043.990234375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 13,
+        "input_memory": {
+          "norm": 26193.986328125,
+          "max_abs": 26043.990234375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1091.416015625,
+        "residual_norm": 240.4422607421875,
+        "post_memory": {
+          "norm": 26184.947265625,
+          "max_abs": 26033.869140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 14,
+        "input_memory": {
+          "norm": 26184.947265625,
+          "max_abs": 26033.869140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1091.0394287109375,
+        "residual_norm": 262.7536315917969,
+        "post_memory": {
+          "norm": 26172.328125,
+          "max_abs": 26019.91015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 15,
+        "input_memory": {
+          "norm": 26172.328125,
+          "max_abs": 26019.91015625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1090.5137939453125,
+        "residual_norm": 268.0637512207031,
+        "post_memory": {
+          "norm": 26159.5546875,
+          "max_abs": 26006.021484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 16,
+        "input_memory": {
+          "norm": 26159.5546875,
+          "max_abs": 26006.021484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1089.9814453125,
+        "residual_norm": 301.4617919921875,
+        "post_memory": {
+          "norm": 26142.064453125,
+          "max_abs": 25988.294921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 17,
+        "input_memory": {
+          "norm": 26142.064453125,
+          "max_abs": 25988.294921875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1089.2525634765625,
+        "residual_norm": 332.2586669921875,
+        "post_memory": {
+          "norm": 26127.794921875,
+          "max_abs": 25972.625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 18,
+        "input_memory": {
+          "norm": 26127.794921875,
+          "max_abs": 25972.625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1088.6580810546875,
+        "residual_norm": 319.1448669433594,
+        "post_memory": {
+          "norm": 26114.16015625,
+          "max_abs": 25957.859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 19,
+        "input_memory": {
+          "norm": 26114.16015625,
+          "max_abs": 25957.859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1088.0899658203125,
+        "residual_norm": 384.194580078125,
+        "post_memory": {
+          "norm": 26106.31640625,
+          "max_abs": 25949.2734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 20,
+        "input_memory": {
+          "norm": 26106.31640625,
+          "max_abs": 25949.2734375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.7630615234375,
+        "residual_norm": 477.0399169921875,
+        "post_memory": {
+          "norm": 26099.548828125,
+          "max_abs": 25941.701171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 21,
+        "input_memory": {
+          "norm": 26099.548828125,
+          "max_abs": 25941.701171875,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.481201171875,
+        "residual_norm": 584.1681518554688,
+        "post_memory": {
+          "norm": 26097.9296875,
+          "max_abs": 25939.720703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 22,
+        "input_memory": {
+          "norm": 26097.9296875,
+          "max_abs": 25939.720703125,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.4136962890625,
+        "residual_norm": 578.3480834960938,
+        "post_memory": {
+          "norm": 26105.580078125,
+          "max_abs": 25948.396484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 23,
+        "input_memory": {
+          "norm": 26105.580078125,
+          "max_abs": 25948.396484375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.732421875,
+        "residual_norm": 655.670654296875,
+        "post_memory": {
+          "norm": 26101.228515625,
+          "max_abs": 25943.68359375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 24,
+        "input_memory": {
+          "norm": 26101.228515625,
+          "max_abs": 25943.68359375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.5511474609375,
+        "residual_norm": 902.5365600585938,
+        "post_memory": {
+          "norm": 26101.3359375,
+          "max_abs": 25943.4609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 25,
+        "input_memory": {
+          "norm": 26101.3359375,
+          "max_abs": 25943.4609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1087.5556640625,
+        "residual_norm": 1639.5206298828125,
+        "post_memory": {
+          "norm": 26070.25,
+          "max_abs": 25904.83984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 26,
+        "input_memory": {
+          "norm": 26070.25,
+          "max_abs": 25904.83984375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1086.2603759765625,
+        "residual_norm": 869.3106079101562,
+        "post_memory": {
+          "norm": 26073.005859375,
+          "max_abs": 25906.49609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 27,
+        "input_memory": {
+          "norm": 26073.005859375,
+          "max_abs": 25906.49609375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1086.3751220703125,
+        "residual_norm": 915.698974609375,
+        "post_memory": {
+          "norm": 26066.36328125,
+          "max_abs": 25899.140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 28,
+        "input_memory": {
+          "norm": 26066.36328125,
+          "max_abs": 25899.140625,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1086.098388671875,
+        "residual_norm": 1501.339111328125,
+        "post_memory": {
+          "norm": 25878.49609375,
+          "max_abs": 25701.490234375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 29,
+        "input_memory": {
+          "norm": 25878.49609375,
+          "max_abs": 25701.490234375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 1078.2706298828125,
+        "residual_norm": 15882.6640625,
+        "post_memory": {
+          "norm": 10385.837890625,
+          "max_abs": 10060.05859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      },
+      {
+        "layer": 30,
+        "input_memory": {
+          "norm": 10385.837890625,
+          "max_abs": 10060.05859375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        },
+        "rmsnorm_denominator": 432.74322509765625,
+        "residual_norm": 7230.53466796875,
+        "post_memory": {
+          "norm": 5774.3037109375,
+          "max_abs": 4413.41162109375,
+          "finite": true,
+          "nan_count": 0,
+          "inf_count": 0,
+          "element_count": 576
+        }
+      }
+    ]
+  },
+  "status": "completed"
+}

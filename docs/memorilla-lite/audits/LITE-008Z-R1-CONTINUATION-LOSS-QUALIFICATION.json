@@ -1,0 +1,46 @@
+{
+  "schema": "LITE-008Z-R1-continuation-loss-v1",
+  "status": "completed",
+  "query": "What color is the boat named Arven? Answer with a short phrase.",
+  "batch_size": 1,
+  "memory_slots": 1,
+  "candidates": {
+    "A": {
+      "text": "bright blue",
+      "token_ids": [
+        5681,
+        4461
+      ],
+      "token_count": 2,
+      "token_log_probabilities": [
+        -16.346460342407227,
+        -1.424403429031372
+      ],
+      "complete_log_probability": -17.7708637714386,
+      "length_normalized_log_probability": -8.8854318857193,
+      "gradient_finite_final_token": true,
+      "gradient_norm_final_token": 13.35617446899414,
+      "memory_preserved_through_candidate": true
+    },
+    "B": {
+      "text": "bright green",
+      "token_ids": [
+        5681,
+        2654
+      ],
+      "token_count": 2,
+      "token_log_probabilities": [
+        -16.346460342407227,
+        -3.616238832473755
+      ],
+      "complete_log_probability": -19.96269917488098,
+      "length_normalized_log_probability": -9.98134958744049,
+      "gradient_finite_final_token": true,
+      "gradient_norm_final_token": 12.487825393676758,
+      "memory_preserved_through_candidate": true
+    }
+  },
+  "candidate_answer_tokens_not_in_memory_encoder": true,
+  "first_token_only": "not_used",
+  "wall_seconds": 16.59245863300748
+}

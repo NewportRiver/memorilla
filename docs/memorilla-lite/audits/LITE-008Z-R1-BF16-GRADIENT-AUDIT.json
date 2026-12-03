@@ -1,0 +1,59 @@
+{
+  "schema": "LITE-008Z-R1-bf16-gradient-audit-v1",
+  "status": "completed",
+  "rows": {
+    "zero": {
+      "loss": 16.956817626953125,
+      "memory_leaf": {
+        "present": true,
+        "finite": false,
+        "norm": NaN,
+        "dtype": "torch.float32",
+        "zero": false
+      },
+      "assembled_fp32": {
+        "present": true,
+        "finite": false,
+        "norm": NaN,
+        "dtype": "torch.float32",
+        "zero": false
+      },
+      "bf16_converted": {
+        "present": true,
+        "finite": false,
+        "norm": NaN,
+        "dtype": "torch.bfloat16",
+        "zero": false
+      },
+      "decoder_parameter_grads_absent": true
+    },
+    "native_instruct_eos": {
+      "loss": 15.594913482666016,
+      "memory_leaf": {
+        "present": true,
+        "finite": true,
+        "norm": 2.789524793624878,
+        "dtype": "torch.float32",
+        "zero": false
+      },
+      "assembled_fp32": {
+        "present": true,
+        "finite": true,
+        "norm": 20.502748489379883,
+        "dtype": "torch.float32",
+        "zero": false
+      },
+      "bf16_converted": {
+        "present": true,
+        "finite": true,
+        "norm": 20.502748489379883,
+        "dtype": "torch.bfloat16",
+        "zero": false
+      },
+      "decoder_parameter_grads_absent": true
+    }
+  },
+  "cast_operation": "Tensor.to(torch.bfloat16)",
+  "optimizer_updates": 0,
+  "wall_seconds": 43.50445414002752
+}
