@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008Z-R4",
+  "status": "BLOCKED_BEFORE_EXECUTION",
+  "reason": "insufficient safe cumulative ledger budget for independent R4 work units",
+  "optimizer_updates": 0,
+  "r3_baseline": "866eea99983fb6090397a078aa21115d45efb3de",
+  "ledger_actual_seconds": 1118.8825709360535,
+  "ledger_reserved_seconds": 300.0,
+  "ledger_limit_seconds": 1800,
+  "available_safe_budget_seconds": 381.1174290639465,
+  "resource_ceiling_bytes": 1073741824
+}

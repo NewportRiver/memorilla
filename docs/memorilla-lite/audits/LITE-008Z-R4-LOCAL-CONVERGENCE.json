@@ -1,0 +1,15 @@
+{
+  "schema": "LITE-008Z-R4",
+  "status": "BLOCKED_BEFORE_EXECUTION",
+  "reason": "insufficient safe cumulative ledger budget for independent R4 work units",
+  "optimizer_updates": 0,
+  "r3_baseline": "866eea99983fb6090397a078aa21115d45efb3de",
+  "required_epsilons": [
+    0.0005,
+    0.001,
+    0.002,
+    0.003,
+    0.01
+  ],
+  "historical_epsilon_0_1": "preserved in R3"
+}
