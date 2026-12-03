@@ -1,0 +1,66 @@
+{
+  "schema": "LITE-008Y-R3-control-comparison-v1",
+  "status": "PASS",
+  "summary": {
+    "relevant_base": {
+      "direction_reversals": 7,
+      "directions": 12,
+      "complete_pair_reversals": 1,
+      "pairs": 6
+    },
+    "relevant_instruct": {
+      "direction_reversals": 6,
+      "directions": 12,
+      "complete_pair_reversals": 0,
+      "pairs": 6
+    },
+    "query_no_memory": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "reserved_native_eos": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "reserved_base_eos": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "zero": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "fixed_random": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "fixed_soft_prompt": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "counterfactual_base": {
+      "direction_reversals": 5,
+      "directions": 12
+    },
+    "counterfactual_instruct": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "wrong_same_base": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "wrong_opposite_base": {
+      "direction_reversals": 6,
+      "directions": 12
+    }
+  },
+  "fixed_control_hashes": {
+    "reserved_native_eos": "56825ba9f811e999f60a79549839ee1c2aa1181569b43632b1e54f780dc7000a",
+    "reserved_base_eos": "ff9d038786de6f336822a5c4dd672356d0a63de46957e6d326413dfb4c736543",
+    "zero": "cfc335996cfae29fdf14fd2db7ea853366d350a5d387aa3c322616e81dacd56b",
+    "fixed_random": "6be7746f4727b658313a334d3e32946903bc0ab5373f48f59c6bbc7705ea60a7",
+    "fixed_soft_prompt": "1a743be1739538567f9aad323f0a929de3a498f5b6ec8af4037078e8c5998f49"
+  },
+  "controls_direction_invariant": true
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "LITE-008Y-R3-regression-v1",
+  "status": "PASS",
+  "baseline": "d75b6a853b4edb20b55a86ceb01acf7bc3e8e6f6",
+  "scorer_and_r3_contract_tests": "PASS",
+  "projection_sha256_verified": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "parity": "PASS",
+  "optimizer_updates": 0,
+  "model_parameters_frozen": true,
+  "historical_reports_unchanged": true
+}

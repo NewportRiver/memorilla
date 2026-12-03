@@ -1,0 +1,17 @@
+{
+  "schema":"LITE-008Y-R3-dataset-v1",
+  "status":"FROZEN",
+  "decoder_prompt_policy":"question and fixed instruction only; no evidence, answer candidates, target values or evidence entity",
+  "replay":[
+    {"id":"r2replay00","entity":"brel","subject":"kite","relation":"is colored","a":"coral","b":"indigo","evidence_a":"The kite named brel is colored coral.","evidence_b":"The kite named brel is colored indigo.","wrong_entity":"cairn","wrong_same":"The sculpture named cairn is colored coral.","wrong_opposite":"The sculpture named cairn is colored indigo."},
+    {"id":"r2replay01","entity":"dorin","subject":"tile","relation":"is made of","a":"granite","b":"copper","evidence_a":"The tile named dorin is made of granite.","evidence_b":"The tile named dorin is made of copper.","wrong_entity":"elva","wrong_same":"The vessel named elva is made of granite.","wrong_opposite":"The vessel named elva is made of copper."}
+  ],
+  "prospective":[
+    {"id":"r3p00","entity":"tavik","subject":"arch","relation":"is painted","a":"saffron","b":"violet","evidence_a":"The arch named tavik is painted saffron.","evidence_b":"The arch named tavik is painted violet.","wrong_entity":"rulon","wrong_same":"The arch named rulon is painted saffron.","wrong_opposite":"The arch named rulon is painted violet."},
+    {"id":"r3p01","entity":"merek","subject":"tile","relation":"is made of","a":"basalt","b":"ivory","evidence_a":"The tile named merek is made of basalt.","evidence_b":"The tile named merek is made of ivory.","wrong_entity":"sorin","wrong_same":"The tile named sorin is made of basalt.","wrong_opposite":"The tile named sorin is made of ivory."},
+    {"id":"r3p02","entity":"sela","subject":"garden","relation":"is located near","a":"harbor","b":"orchard","evidence_a":"The garden named sela is located near harbor.","evidence_b":"The garden named sela is located near orchard.","wrong_entity":"tovin","wrong_same":"The garden named tovin is located near harbor.","wrong_opposite":"The garden named tovin is located near orchard."},
+    {"id":"r3p03","entity":"vanta","subject":"traveler","relation":"owns","a":"compass","b":"lantern","evidence_a":"The traveler named vanta owns compass.","evidence_b":"The traveler named vanta owns lantern.","wrong_entity":"pella","wrong_same":"The traveler named pella owns compass.","wrong_opposite":"The traveler named pella owns lantern."}
+  ],
+  "selection_policy":"fixed before latent results; no latent-based selection",
+  "protected_holdout_accessed":false
+}

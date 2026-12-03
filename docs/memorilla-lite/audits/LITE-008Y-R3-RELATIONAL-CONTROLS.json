@@ -1,0 +1,25 @@
+{
+  "schema": "LITE-008Y-R3-relational-controls-v1",
+  "status": "PASS",
+  "queried_entity_fixed": true,
+  "wrong_entities": [
+    "brel",
+    "dorin",
+    "tavik",
+    "merek",
+    "sela",
+    "vanta"
+  ],
+  "evidence_entity_independent": true,
+  "summary": {
+    "wrong_same_base": {
+      "direction_reversals": 6,
+      "directions": 12
+    },
+    "wrong_opposite_base": {
+      "direction_reversals": 6,
+      "directions": 12
+    }
+  },
+  "no_abstention_inference": true
+}

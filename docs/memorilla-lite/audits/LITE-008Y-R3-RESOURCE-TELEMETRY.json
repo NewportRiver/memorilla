@@ -1,0 +1,15 @@
+{
+  "schema": "LITE-008Y-R3-resource-v1",
+  "status": "PASS",
+  "limit_seconds": 1800,
+  "actual_seconds": 1062.8213148820214,
+  "failed_attempts_settled_by_parent": 2,
+  "completed_slices": 3,
+  "soft_deadline": 240,
+  "hard_deadline": 300,
+  "cpu_only": true,
+  "one_subprocess_at_a_time": true,
+  "optimizer_updates": 0,
+  "model_downloads": 0,
+  "protected_holdout_accessed": false
+}

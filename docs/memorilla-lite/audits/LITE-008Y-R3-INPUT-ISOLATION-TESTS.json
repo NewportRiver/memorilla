@@ -1,0 +1,22 @@
+{
+  "schema": "LITE-008Y-R3-input-isolation-tests-v1",
+  "status": "PASS",
+  "test_command": "python -m unittest tests/test_lite008y_r3_contracts.py -q",
+  "tests_passed": 5,
+  "negative_fixtures": [
+    "factual_value_in_prompt",
+    "direction_mutated_prompt",
+    "replaced_chat_token",
+    "varying_random_control",
+    "wrong_entity_query_mutation",
+    "incomplete_pair_reversal"
+  ],
+  "actual_run_assertions": {
+    "evidence_in_decoder_prompt": false,
+    "prompt_ids_identical_across_directions": true,
+    "dedicated_prefix_slot": true,
+    "wrong_entity_independent": true,
+    "projection_identity_enforced": true
+  },
+  "resource_exhaustion_fail_closed": true
+}
