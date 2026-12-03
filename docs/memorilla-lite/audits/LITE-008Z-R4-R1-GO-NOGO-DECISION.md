@@ -1,7 +1,7 @@
 # LITE-008Z-R4-R1 GO / NO-GO
 
-Status: INCOMPLETE / BLOCKED at this continuation boundary.
+Stage A: NO-GO for learning readiness. Native EOS is finite and locally accurate, but independent actual-Instruct autograd parity and attention/MLP decomposition remain unqualified.
 
-The cumulative scientific ceiling was extended from 1,800 to 3,600 seconds without resetting historical accounting. Existing actual consumption and the outstanding 300-second reservation were preserved conservatively because no recoverable process record established that reservation as unused.
+Stage B: NO-GO for learning readiness. Projected-A fails the primary local criterion and the required independent JVP and residual-parameter checks remain unqualified.
 
-No R4-R1 optimizer updates occurred. No new scientific result is claimed in this administrative continuation artifact. Stage A and Stage B remain BLOCKED pending actual Instruct multi-token independent autograd parity and the remaining authorized checks.
+Optimizer updates: 0. Full-depth bounded rerun completed under the 1 GiB ceiling; no production or immutable artifacts changed.
