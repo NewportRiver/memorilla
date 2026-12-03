@@ -1,0 +1,28 @@
+{
+  "schema": "LITE-008Z-artifact-integrity-v1",
+  "status": "PASS_IMMUTABLES_VERIFIED",
+  "instruct_revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "artifacts": [
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt",
+      "sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+      "size": 889477
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y/model/model.safetensors",
+      "sha256": "5af571cbf074e6d21a03528d2330792e532ca608f24ac70a143f6b369968ab8c",
+      "size": 269060552
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y/model/tokenizer.json",
+      "sha256": "9ca9acddb6525a194ec8ac7a87f24fbba7232a9a15ffa1af0c1224fcd888e47c",
+      "size": 2104556
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/minilm-1110a243/onnx/model_qint8_arm64.onnx",
+      "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+      "size": 23026053
+    }
+  ],
+  "projection_required_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85"
+}

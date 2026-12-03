@@ -1,0 +1,43 @@
+{
+  "schema": "LITE-008Z-update-ledger-v1",
+  "status": "CLOSED_NO_UPDATES",
+  "authorized_maximum": 96,
+  "optimizer_updates": 0,
+  "parent_ledger": {
+    "limit_seconds": 1800,
+    "actual_seconds": 77.75812788994517,
+    "reserved_seconds": 0.0,
+    "work_units": [
+      {
+        "id": 0,
+        "label": "z-gradient-gate",
+        "estimate": 300.0,
+        "status": "failed",
+        "started": 1796301969.8057895,
+        "returncode": 1,
+        "elapsed_seconds": 39.04608976497548,
+        "settled_by": "parent"
+      },
+      {
+        "id": 1,
+        "label": "z-layerwise-gradient-gate",
+        "estimate": 300.0,
+        "status": "failed",
+        "started": 1796302050.719427,
+        "returncode": 1,
+        "elapsed_seconds": 19.964754960965365,
+        "settled_by": "parent"
+      },
+      {
+        "id": 2,
+        "label": "z-layerwise-gradient-diagnostics",
+        "estimate": 300.0,
+        "status": "completed",
+        "started": 1796302086.9155405,
+        "returncode": 0,
+        "elapsed_seconds": 18.74728316400433,
+        "settled_by": "parent"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "schema": "LITE-008Z-regression-v1",
+  "status": "PASS_STATIC",
+  "baseline": "882bcd0f33df6aafe542607123274d27ca883272",
+  "optimizer_updates": 0,
+  "historical_reports_modified": false,
+  "true_native_parity_attempted": true,
+  "gradient_gate": "FAIL_FULL_DEPTH"
+}

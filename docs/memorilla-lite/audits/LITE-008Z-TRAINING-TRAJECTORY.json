@@ -1,0 +1,7 @@
+{
+  "schema": "LITE-008Z-training-trajectory-v1",
+  "status": "NOT_EXECUTED",
+  "stage_a_updates": 0,
+  "stage_b_updates": 0,
+  "reason": "learning prohibited after failed numerical gate"
+}

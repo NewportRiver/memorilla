@@ -1,0 +1,6 @@
+{
+  "schema": "LITE-008Z-per-instance-feasibility-v1",
+  "status": "NOT_EXECUTED",
+  "reason": "full-depth gradient gate failed",
+  "optimizer_updates": 0
+}

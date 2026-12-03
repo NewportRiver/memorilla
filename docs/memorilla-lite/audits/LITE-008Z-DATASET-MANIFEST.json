@@ -1,0 +1,20 @@
+{
+  "schema": "LITE-008Z-dataset-manifest-v1",
+  "status": "FROZEN_NO_LEARNING",
+  "calibration_pair": {
+    "id": "z_calibration_arven",
+    "evidence_a": "The boat named Arven is painted blue.",
+    "evidence_b": "The boat named Arven is painted green.",
+    "query": "What color is the boat named Arven?",
+    "candidates": [
+      "blue",
+      "green"
+    ],
+    "query_entity": "Arven",
+    "relationship": "painted_color"
+  },
+  "stage_b_training_pairs": [],
+  "independent_development_pairs": [],
+  "reason_not_populated": "Full-depth numerical gradient gate failed before case qualification; no cases were assigned based on latent results.",
+  "historical_overlap": "not independently established; no provenance claim"
+}

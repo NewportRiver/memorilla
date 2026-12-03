@@ -1,0 +1,6 @@
+{
+  "schema": "LITE-008Z-relational-diagnostics-v1",
+  "status": "PROTOCOL_ONLY",
+  "query_entity_fixed": true,
+  "same_answer_and_opposite_answer_orientation": "specified_not_executed"
+}
