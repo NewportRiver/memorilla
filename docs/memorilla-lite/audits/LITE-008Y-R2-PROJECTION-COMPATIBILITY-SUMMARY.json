@@ -1,0 +1,16 @@
+{
+  "schema": "LITE-008Y-R2-projection-summary-v1",
+  "status": "SCREENING_ONLY",
+  "pair_count": 2,
+  "direction_count": 4,
+  "reversals_by_condition": {
+    "native_eos": 2,
+    "zero": 2,
+    "random": 3,
+    "A_base_eos": 3,
+    "B_native_eos": 2
+  },
+  "threshold": "3/4 complete reversals proposed for future screening; not broad qualification",
+  "generation": "NOT_EXECUTED",
+  "optimizer_updates": 0
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "LITE-008Y-R2-injection-v1",
+  "status": "PARTIAL_FORWARD_ONLY",
+  "slot_position": "last official assistant-boundary input embedding",
+  "query_tokens_preserved": true,
+  "conditions": [
+    "native_eos",
+    "zero",
+    "random",
+    "A_base_eos",
+    "B_native_eos"
+  ],
+  "native_vs_equivalent_embedding_parity": "NOT_SEPARATELY_EXECUTED",
+  "deterministic_logits": "not claimed beyond single forward records",
+  "parameters_frozen": true,
+  "dtype": "bfloat16",
+  "optimizer_updates": 0,
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85"
+}

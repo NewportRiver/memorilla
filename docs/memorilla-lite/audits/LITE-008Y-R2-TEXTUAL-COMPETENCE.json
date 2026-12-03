@@ -1,0 +1,17 @@
+{
+  "schema": "LITE-008Y-R2-textual-competence-v1",
+  "status": "PASS",
+  "evaluation_pairs": 8,
+  "individual_preference_reversals": 12,
+  "individual_directions": 16,
+  "complete_preference_reversals": 6,
+  "semantic_generated_answers": 14,
+  "strict_format_generated_answers": 0,
+  "semantic_generation_pair_reversals": 3,
+  "thresholds": {
+    "information_transfer": 6,
+    "semantic_generation": 6
+  },
+  "optimizer_updates": 0,
+  "raw_source": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Y-R2-textual.stdout"
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008Y-R2-resource-v1",
+  "status": "PASS",
+  "cumulative_scientific_seconds": 368.9218714449671,
+  "limit_seconds": 1800,
+  "one_subprocess_at_a_time": true,
+  "cpu_only": true,
+  "optimizer_updates": 0,
+  "model_downloads": 0,
+  "process_cleanup": "pending final verification",
+  "projection_wall_seconds": 36.47296160098631
+}

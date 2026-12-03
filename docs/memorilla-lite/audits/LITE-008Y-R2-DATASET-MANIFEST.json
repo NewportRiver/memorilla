@@ -1,0 +1,22 @@
+{
+  "schema":"LITE-008Y-R2-dataset-v1",
+  "status":"FROZEN",
+  "protected_holdout_accessed":false,
+  "scoring_contract":"LITE-008Y-R2-SCORER-CONTRACT.md",
+  "calibration":[
+    {"id":"r2cal00","subject":"boat","entity":"arven","relation":"is painted","a":"azure","b":"ochre","wrong_entity":"brin","question":"What color is {entity}?"},
+    {"id":"r2cal01","subject":"stone","entity":"mellen","relation":"is made of","a":"basalt","b":"marble","wrong_entity":"sova","question":"What material is {entity} made of?"},
+    {"id":"r2cal02","subject":"village","entity":"tarsin","relation":"is located near","a":"harbor","b":"meadow","wrong_entity":"uln","question":"Where is {entity} located?"},
+    {"id":"r2cal03","subject":"merchant","entity":"vesper","relation":"owns","a":"lantern","b":"compass","wrong_entity":"yara","question":"What does {entity} own?"}
+  ],
+  "evaluation":[
+    {"id":"r2eval00","subject":"kite","entity":"brel","relation":"is colored","a":"coral","b":"indigo","wrong_entity":"cairn","question":"What color is {entity}?"},
+    {"id":"r2eval01","subject":"tile","entity":"dorin","relation":"is made of","a":"granite","b":"copper","wrong_entity":"elva","question":"What material is {entity} made of?"},
+    {"id":"r2eval02","subject":"camp","entity":"fara","relation":"is located near","a":"river","b":"orchard","wrong_entity":"goss","question":"Where is {entity} located?"},
+    {"id":"r2eval03","subject":"pilot","entity":"havel","relation":"owns","a":"saddle","b":"map","wrong_entity":"iris","question":"What does {entity} own?"},
+    {"id":"r2eval04","subject":"banner","entity":"jora","relation":"is colored","a":"teal","b":"amber","wrong_entity":"kestrel","question":"What color is {entity}?"},
+    {"id":"r2eval05","subject":"vessel","entity":"lumen","relation":"is made of","a":"cedar","b":"iron","wrong_entity":"mora","question":"What material is {entity} made of?"},
+    {"id":"r2eval06","subject":"garden","entity":"naris","relation":"is located near","a":"cliff","b":"station","wrong_entity":"orla","question":"Where is {entity} located?"},
+    {"id":"r2eval07","subject":"keeper","entity":"pavin","relation":"owns","a":"chisel","b":"flute","wrong_entity":"quin","question":"What does {entity} own?"}
+  ]
+}

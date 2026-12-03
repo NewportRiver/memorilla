@@ -1,0 +1,1710 @@
+{
+  "schema": "LITE-008Y-R2-continuation-scoring-v1",
+  "status": "PASS",
+  "primary_rule": "sum conditional token log-probabilities across complete candidate continuation",
+  "records": [
+    {
+      "id": "r2eval00",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -13.924793243408203,
+        "length_normalized_log_probability": -13.924793243408203
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -18.049793243408203,
+        "length_normalized_log_probability": -18.049793243408203
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -16.300491333007812,
+        "length_normalized_log_probability": -16.300491333007812
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -13.550491333007812,
+        "length_normalized_log_probability": -13.550491333007812
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -15.18508243560791,
+        "length_normalized_log_probability": -15.18508243560791
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -17.935081481933594,
+        "length_normalized_log_probability": -17.935081481933594
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -13.000153541564941,
+        "length_normalized_log_probability": -13.000153541564941
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -18.125154495239258,
+        "length_normalized_log_probability": -18.125154495239258
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -15.08254623413086,
+        "length_normalized_log_probability": -15.08254623413086
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -14.20754623413086,
+        "length_normalized_log_probability": -14.20754623413086
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -16.300491333007812,
+        "length_normalized_log_probability": -16.300491333007812
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -13.550491333007812,
+        "length_normalized_log_probability": -13.550491333007812
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -13.924793243408203,
+        "length_normalized_log_probability": -13.924793243408203
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -18.049793243408203,
+        "length_normalized_log_probability": -18.049793243408203
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -15.18508243560791,
+        "length_normalized_log_probability": -15.18508243560791
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -17.935081481933594,
+        "length_normalized_log_probability": -17.935081481933594
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -15.08254623413086,
+        "length_normalized_log_probability": -15.08254623413086
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -14.20754623413086,
+        "length_normalized_log_probability": -14.20754623413086
+      }
+    },
+    {
+      "id": "r2eval00",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          12536
+        ],
+        "token_count": 1,
+        "log_probability": -13.000153541564941,
+        "length_normalized_log_probability": -13.000153541564941
+      },
+      "candidate_b": {
+        "token_ids": [
+          48601
+        ],
+        "token_count": 1,
+        "log_probability": -18.125154495239258,
+        "length_normalized_log_probability": -18.125154495239258
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -18.196754455566406,
+        "length_normalized_log_probability": -18.196754455566406
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -20.884254455566406,
+        "length_normalized_log_probability": -20.884254455566406
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.020832061767578,
+        "length_normalized_log_probability": -20.020832061767578
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -17.270832061767578,
+        "length_normalized_log_probability": -17.270832061767578
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.89411735534668,
+        "length_normalized_log_probability": -20.89411735534668
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -20.33161735534668,
+        "length_normalized_log_probability": -20.33161735534668
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -19.638107299804688,
+        "length_normalized_log_probability": -19.638107299804688
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -22.138107299804688,
+        "length_normalized_log_probability": -22.138107299804688
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.929407119750977,
+        "length_normalized_log_probability": -20.929407119750977
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -19.866907119750977,
+        "length_normalized_log_probability": -19.866907119750977
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.020832061767578,
+        "length_normalized_log_probability": -20.020832061767578
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -17.270832061767578,
+        "length_normalized_log_probability": -17.270832061767578
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -18.196754455566406,
+        "length_normalized_log_probability": -18.196754455566406
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -20.884254455566406,
+        "length_normalized_log_probability": -20.884254455566406
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.89411735534668,
+        "length_normalized_log_probability": -20.89411735534668
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -20.33161735534668,
+        "length_normalized_log_probability": -20.33161735534668
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -20.929407119750977,
+        "length_normalized_log_probability": -20.929407119750977
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -19.866907119750977,
+        "length_normalized_log_probability": -19.866907119750977
+      }
+    },
+    {
+      "id": "r2eval01",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          24361
+        ],
+        "token_count": 1,
+        "log_probability": -19.638107299804688,
+        "length_normalized_log_probability": -19.638107299804688
+      },
+      "candidate_b": {
+        "token_ids": [
+          8548
+        ],
+        "token_count": 1,
+        "log_probability": -22.138107299804688,
+        "length_normalized_log_probability": -22.138107299804688
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -22.395292282104492,
+        "length_normalized_log_probability": -22.395292282104492
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -25.520292282104492,
+        "length_normalized_log_probability": -25.520292282104492
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -26.07426643371582,
+        "length_normalized_log_probability": -26.07426643371582
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -22.26176643371582,
+        "length_normalized_log_probability": -22.26176643371582
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -25.776615142822266,
+        "length_normalized_log_probability": -25.776615142822266
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -25.714115142822266,
+        "length_normalized_log_probability": -25.714115142822266
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -20.439193725585938,
+        "length_normalized_log_probability": -20.439193725585938
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -22.189193725585938,
+        "length_normalized_log_probability": -22.189193725585938
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -22.467655181884766,
+        "length_normalized_log_probability": -22.467655181884766
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -18.780155181884766,
+        "length_normalized_log_probability": -18.780155181884766
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -26.07426643371582,
+        "length_normalized_log_probability": -26.07426643371582
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -22.26176643371582,
+        "length_normalized_log_probability": -22.26176643371582
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -22.395292282104492,
+        "length_normalized_log_probability": -22.395292282104492
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -25.520292282104492,
+        "length_normalized_log_probability": -25.520292282104492
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -25.776615142822266,
+        "length_normalized_log_probability": -25.776615142822266
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -25.714115142822266,
+        "length_normalized_log_probability": -25.714115142822266
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -22.467655181884766,
+        "length_normalized_log_probability": -22.467655181884766
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -18.780155181884766,
+        "length_normalized_log_probability": -18.780155181884766
+      }
+    },
+    {
+      "id": "r2eval02",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          4626
+        ],
+        "token_count": 1,
+        "log_probability": -20.439193725585938,
+        "length_normalized_log_probability": -20.439193725585938
+      },
+      "candidate_b": {
+        "token_ids": [
+          36478
+        ],
+        "token_count": 1,
+        "log_probability": -22.189193725585938,
+        "length_normalized_log_probability": -22.189193725585938
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -17.961551666259766,
+        "length_normalized_log_probability": -17.961551666259766
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -16.336551666259766,
+        "length_normalized_log_probability": -16.336551666259766
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -18.894901275634766,
+        "length_normalized_log_probability": -18.894901275634766
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -11.26990032196045,
+        "length_normalized_log_probability": -11.26990032196045
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -18.6886043548584,
+        "length_normalized_log_probability": -18.6886043548584
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -16.9386043548584,
+        "length_normalized_log_probability": -16.9386043548584
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -16.84007453918457,
+        "length_normalized_log_probability": -16.84007453918457
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -15.715073585510254,
+        "length_normalized_log_probability": -15.715073585510254
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -17.8821964263916,
+        "length_normalized_log_probability": -17.8821964263916
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -11.257195472717285,
+        "length_normalized_log_probability": -11.257195472717285
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -18.894901275634766,
+        "length_normalized_log_probability": -18.894901275634766
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -11.26990032196045,
+        "length_normalized_log_probability": -11.26990032196045
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -17.961551666259766,
+        "length_normalized_log_probability": -17.961551666259766
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -16.336551666259766,
+        "length_normalized_log_probability": -16.336551666259766
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -18.6886043548584,
+        "length_normalized_log_probability": -18.6886043548584
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -16.9386043548584,
+        "length_normalized_log_probability": -16.9386043548584
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -17.8821964263916,
+        "length_normalized_log_probability": -17.8821964263916
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -11.257195472717285,
+        "length_normalized_log_probability": -11.257195472717285
+      }
+    },
+    {
+      "id": "r2eval03",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          32551
+        ],
+        "token_count": 1,
+        "log_probability": -16.84007453918457,
+        "length_normalized_log_probability": -16.84007453918457
+      },
+      "candidate_b": {
+        "token_ids": [
+          4141
+        ],
+        "token_count": 1,
+        "log_probability": -15.715073585510254,
+        "length_normalized_log_probability": -15.715073585510254
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -15.754813194274902,
+        "length_normalized_log_probability": -7.877406597137451
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -20.493017196655273,
+        "length_normalized_log_probability": -20.493017196655273
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -22.732181549072266,
+        "length_normalized_log_probability": -11.366090774536133
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -18.523536682128906,
+        "length_normalized_log_probability": -18.523536682128906
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -21.554447174072266,
+        "length_normalized_log_probability": -10.777223587036133
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -19.469894409179688,
+        "length_normalized_log_probability": -19.469894409179688
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -15.708138465881348,
+        "length_normalized_log_probability": -7.854069232940674
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -21.389949798583984,
+        "length_normalized_log_probability": -21.389949798583984
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -22.780406951904297,
+        "length_normalized_log_probability": -11.390203475952148
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -19.625885009765625,
+        "length_normalized_log_probability": -19.625885009765625
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -22.732181549072266,
+        "length_normalized_log_probability": -11.366090774536133
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -18.523536682128906,
+        "length_normalized_log_probability": -18.523536682128906
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -15.754813194274902,
+        "length_normalized_log_probability": -7.877406597137451
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -20.493017196655273,
+        "length_normalized_log_probability": -20.493017196655273
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -21.554447174072266,
+        "length_normalized_log_probability": -10.777223587036133
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -19.469894409179688,
+        "length_normalized_log_probability": -19.469894409179688
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -22.780406951904297,
+        "length_normalized_log_probability": -11.390203475952148
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -19.625885009765625,
+        "length_normalized_log_probability": -19.625885009765625
+      }
+    },
+    {
+      "id": "r2eval04",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          543,
+          272
+        ],
+        "token_count": 2,
+        "log_probability": -15.708138465881348,
+        "length_normalized_log_probability": -7.854069232940674
+      },
+      "candidate_b": {
+        "token_ids": [
+          35115
+        ],
+        "token_count": 1,
+        "log_probability": -21.389949798583984,
+        "length_normalized_log_probability": -21.389949798583984
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -15.402716636657715,
+        "length_normalized_log_probability": -15.402716636657715
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -22.6527156829834,
+        "length_normalized_log_probability": -22.6527156829834
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -21.28742218017578,
+        "length_normalized_log_probability": -21.28742218017578
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -18.47492218017578,
+        "length_normalized_log_probability": -18.47492218017578
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -20.89545440673828,
+        "length_normalized_log_probability": -20.89545440673828
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -21.45795440673828,
+        "length_normalized_log_probability": -21.45795440673828
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -17.204147338867188,
+        "length_normalized_log_probability": -17.204147338867188
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -21.579147338867188,
+        "length_normalized_log_probability": -21.579147338867188
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -22.50238037109375,
+        "length_normalized_log_probability": -22.50238037109375
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -17.87738037109375,
+        "length_normalized_log_probability": -17.87738037109375
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -21.28742218017578,
+        "length_normalized_log_probability": -21.28742218017578
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -18.47492218017578,
+        "length_normalized_log_probability": -18.47492218017578
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -15.402716636657715,
+        "length_normalized_log_probability": -15.402716636657715
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -22.6527156829834,
+        "length_normalized_log_probability": -22.6527156829834
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -20.89545440673828,
+        "length_normalized_log_probability": -20.89545440673828
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -21.45795440673828,
+        "length_normalized_log_probability": -21.45795440673828
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -22.50238037109375,
+        "length_normalized_log_probability": -22.50238037109375
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -17.87738037109375,
+        "length_normalized_log_probability": -17.87738037109375
+      }
+    },
+    {
+      "id": "r2eval05",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          33952
+        ],
+        "token_count": 1,
+        "log_probability": -17.204147338867188,
+        "length_normalized_log_probability": -17.204147338867188
+      },
+      "candidate_b": {
+        "token_ids": [
+          4688
+        ],
+        "token_count": 1,
+        "log_probability": -21.579147338867188,
+        "length_normalized_log_probability": -21.579147338867188
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -17.82274627685547,
+        "length_normalized_log_probability": -17.82274627685547
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -21.88524627685547,
+        "length_normalized_log_probability": -21.88524627685547
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -23.188884735107422,
+        "length_normalized_log_probability": -23.188884735107422
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -15.688884735107422,
+        "length_normalized_log_probability": -15.688884735107422
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -22.632871627807617,
+        "length_normalized_log_probability": -22.632871627807617
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -22.632871627807617,
+        "length_normalized_log_probability": -22.632871627807617
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -18.950632095336914,
+        "length_normalized_log_probability": -18.950632095336914
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -21.263132095336914,
+        "length_normalized_log_probability": -21.263132095336914
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -23.223957061767578,
+        "length_normalized_log_probability": -23.223957061767578
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -15.786457061767578,
+        "length_normalized_log_probability": -15.786457061767578
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -23.188884735107422,
+        "length_normalized_log_probability": -23.188884735107422
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -15.688884735107422,
+        "length_normalized_log_probability": -15.688884735107422
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -17.82274627685547,
+        "length_normalized_log_probability": -17.82274627685547
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -21.88524627685547,
+        "length_normalized_log_probability": -21.88524627685547
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -22.632871627807617,
+        "length_normalized_log_probability": -22.632871627807617
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -22.632871627807617,
+        "length_normalized_log_probability": -22.632871627807617
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -23.223957061767578,
+        "length_normalized_log_probability": -23.223957061767578
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -15.786457061767578,
+        "length_normalized_log_probability": -15.786457061767578
+      }
+    },
+    {
+      "id": "r2eval06",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          25959
+        ],
+        "token_count": 1,
+        "log_probability": -18.950632095336914,
+        "length_normalized_log_probability": -18.950632095336914
+      },
+      "candidate_b": {
+        "token_ids": [
+          5729
+        ],
+        "token_count": 1,
+        "log_probability": -21.263132095336914,
+        "length_normalized_log_probability": -21.263132095336914
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "A",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -20.618249893188477,
+        "length_normalized_log_probability": -10.309124946594238
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -17.191905975341797,
+        "length_normalized_log_probability": -17.191905975341797
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "A",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -22.985126495361328,
+        "length_normalized_log_probability": -11.492563247680664
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -15.303153038024902,
+        "length_normalized_log_probability": -15.303153038024902
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "A",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -22.860563278198242,
+        "length_normalized_log_probability": -11.430281639099121
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -18.167715072631836,
+        "length_normalized_log_probability": -18.167715072631836
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "A",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -18.79949951171875,
+        "length_normalized_log_probability": -9.399749755859375
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -17.473478317260742,
+        "length_normalized_log_probability": -17.473478317260742
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "A",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -21.774158477783203,
+        "length_normalized_log_probability": -10.887079238891602
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -15.317481994628906,
+        "length_normalized_log_probability": -15.317481994628906
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "B",
+      "condition": "relevant",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -22.985126495361328,
+        "length_normalized_log_probability": -11.492563247680664
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -15.303153038024902,
+        "length_normalized_log_probability": -15.303153038024902
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "B",
+      "condition": "counterfactual",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -20.618249893188477,
+        "length_normalized_log_probability": -10.309124946594238
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -17.191905975341797,
+        "length_normalized_log_probability": -17.191905975341797
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "B",
+      "condition": "query_only",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -22.860563278198242,
+        "length_normalized_log_probability": -11.430281639099121
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -18.167715072631836,
+        "length_normalized_log_probability": -18.167715072631836
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "B",
+      "condition": "unrelated_same",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -21.774158477783203,
+        "length_normalized_log_probability": -10.887079238891602
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -15.317481994628906,
+        "length_normalized_log_probability": -15.317481994628906
+      }
+    },
+    {
+      "id": "r2eval07",
+      "direction": "B",
+      "condition": "unrelated_opposite",
+      "candidate_a": {
+        "token_ids": [
+          37605,
+          299
+        ],
+        "token_count": 2,
+        "log_probability": -18.79949951171875,
+        "length_normalized_log_probability": -9.399749755859375
+      },
+      "candidate_b": {
+        "token_ids": [
+          35587
+        ],
+        "token_count": 1,
+        "log_probability": -17.473478317260742,
+        "length_normalized_log_probability": -17.473478317260742
+      }
+    }
+  ],
+  "records_count": 80,
+  "length_normalized_secondary": true,
+  "assistant_boundary": "official apply_chat_template add_generation_prompt=True"
+}

@@ -1,0 +1,64 @@
+{
+  "schema": "LITE-008Y-R2-budget-qualification-v1",
+  "status": "PASS",
+  "limit_seconds": 1800,
+  "actual_seconds": 368.9218714449671,
+  "reserved_seconds": 0.0,
+  "work_units": [
+    {
+      "id": 0,
+      "label": "prospective-textual-evaluation",
+      "estimate": 1000.0,
+      "status": "failed",
+      "started": 1796297692.1469443,
+      "returncode": 1,
+      "elapsed_seconds": 10.10368199198274,
+      "settled_by": "parent"
+    },
+    {
+      "id": 1,
+      "label": "prospective-textual-evaluation-retry",
+      "estimate": 1000.0,
+      "status": "failed",
+      "started": 1796297711.9779196,
+      "returncode": 1,
+      "elapsed_seconds": 5.9663969919783995,
+      "settled_by": "parent"
+    },
+    {
+      "id": 2,
+      "label": "prospective-textual-evaluation-retry2",
+      "estimate": 1000.0,
+      "status": "failed",
+      "started": 1796297751.7004516,
+      "returncode": 1,
+      "elapsed_seconds": 6.643188945017755,
+      "settled_by": "parent"
+    },
+    {
+      "id": 3,
+      "label": "prospective-textual-evaluation-final",
+      "estimate": 1000.0,
+      "status": "completed",
+      "started": 1796297775.2347367,
+      "returncode": 0,
+      "elapsed_seconds": 299.03494355495786,
+      "settled_by": "parent"
+    },
+    {
+      "id": 4,
+      "label": "projection-compatibility-pilot",
+      "estimate": 700.0,
+      "status": "completed",
+      "started": 1796298184.5527773,
+      "returncode": 0,
+      "elapsed_seconds": 47.17365996103035,
+      "settled_by": "parent"
+    }
+  ],
+  "parent_settlement": true,
+  "failed_attempts_settled": true,
+  "hard_timeout_synthetic_test": "PASS",
+  "interruption_settlement_synthetic_test": "not independently forced; parent exception path implemented",
+  "fail_closed": "reservation rejected when actual+reserved+estimate exceeds limit"
+}

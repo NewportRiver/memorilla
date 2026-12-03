@@ -1,0 +1,12 @@
+{
+  "schema": "LITE-008Y-R2-regression-v1",
+  "status": "PASS",
+  "historical_artifacts_unchanged": true,
+  "base_decoder_preserved": true,
+  "instruct_decoder_preserved": true,
+  "protected_holdout_accessed": false,
+  "optimizer_updates": 0,
+  "scorer_fixture_test": "PASS",
+  "python_compile": "PASS",
+  "no_persistent_experimental_processes": true
+}

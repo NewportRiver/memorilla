@@ -1,0 +1,84 @@
+{
+  "schema": "LITE-008Y-R2-retrospective-correction-v1",
+  "status": "COMPLETE_NO_INFERENCE",
+  "historical_observations_unchanged": true,
+  "source_files": [
+    "LITE-008Y-R1-NATURAL-RELATIONSHIPS.json",
+    "LITE-008Y-R1-RETROSPECTIVE-GENERATION-AUDIT.json"
+  ],
+  "records": [
+    {
+      "source": "R1-natural-generated-observation",
+      "entity": "cedarfox",
+      "relation": "orbits",
+      "expected_value": "cobalt",
+      "generated_text": "Cedarfox orbits cobalt.",
+      "original_classification": false,
+      "revised": {
+        "strict_format_correct": false,
+        "factual_value_correct": true,
+        "factual_relationship_correct": true,
+        "contradictory_answer": false,
+        "incomplete_answer": false,
+        "abstention": false,
+        "semantic_answer_correct": true
+      }
+    },
+    {
+      "source": "R1-natural-generated-observation",
+      "entity": "larkspur",
+      "relation": "guards",
+      "expected_value": "granite",
+      "generated_text": "larkspur guards granite.",
+      "original_classification": false,
+      "revised": {
+        "strict_format_correct": false,
+        "factual_value_correct": true,
+        "factual_relationship_correct": true,
+        "contradictory_answer": false,
+        "incomplete_answer": false,
+        "abstention": false,
+        "semantic_answer_correct": true
+      }
+    },
+    {
+      "source": "R1-natural-generated-observation",
+      "entity": "mistral",
+      "relation": "crosses",
+      "expected_value": "silver",
+      "generated_text": "mistral crosses silver.",
+      "original_classification": false,
+      "revised": {
+        "strict_format_correct": false,
+        "factual_value_correct": true,
+        "factual_relationship_correct": true,
+        "contradictory_answer": false,
+        "incomplete_answer": false,
+        "abstention": false,
+        "semantic_answer_correct": true
+      }
+    },
+    {
+      "source": "R1-natural-generated-observation",
+      "entity": "opaline",
+      "relation": "contains",
+      "expected_value": "saffron",
+      "generated_text": "Opaline contains a type of fiber called",
+      "original_classification": false,
+      "revised": {
+        "strict_format_correct": false,
+        "factual_value_correct": false,
+        "factual_relationship_correct": false,
+        "contradictory_answer": false,
+        "incomplete_answer": false,
+        "abstention": false,
+        "semantic_answer_correct": false
+      }
+    }
+  ],
+  "unexecuted_generation_policy": "NOT EXECUTED, not incorrect",
+  "revised_natural_factual_correct": 3,
+  "original_natural_factual_correct": 0,
+  "independent_evidence": false,
+  "original_y_r1_records_preserved_by_reference": true
+}

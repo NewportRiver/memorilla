@@ -1,0 +1,9 @@
+{
+  "schema": "LITE-008Y-R2-scorer-tests-v1",
+  "status": "PASS",
+  "fixtures": 10,
+  "semantic_pass_expected": 2,
+  "strict_pass_expected": 2,
+  "test_command": "python -m unittest tests/test_lite008y_r2_scorer.py -q",
+  "external_judge": false
+}
