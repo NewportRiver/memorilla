@@ -1,0 +1,195 @@
+{
+  "actual_seconds": 1389.6900448829983,
+  "mission_seconds": 88.03393949294696,
+  "reservation_seconds": 300.0,
+  "ceiling_seconds": 10800,
+  "optimizer_updates": 0,
+  "peak_wait4_rss_bytes": 323055616,
+  "runs": [
+    {
+      "label": "synthetic-01",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": -9,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 323055616,
+        "user_seconds": 18.19271,
+        "system_seconds": 4.607141
+      },
+      "peak_sampled_rss_bytes": 320999424,
+      "live_group_survivors": []
+    },
+    {
+      "label": "synthetic-isolated",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": -9,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 223494144,
+        "user_seconds": 6.686284,
+        "system_seconds": 1.446313
+      },
+      "peak_sampled_rss_bytes": 223277056,
+      "live_group_survivors": []
+    },
+    {
+      "label": "synthetic-thread-diagnostic",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": -9,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 322859008,
+        "user_seconds": 15.770743,
+        "system_seconds": 2.94344
+      },
+      "peak_sampled_rss_bytes": 322297856,
+      "live_group_survivors": []
+    },
+    {
+      "label": "thread-autograd-disabled",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": -9,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 224534528,
+        "user_seconds": 2.446164,
+        "system_seconds": 0.49902599999999997
+      },
+      "peak_sampled_rss_bytes": 223256576,
+      "live_group_survivors": []
+    },
+    {
+      "label": "thread-explicit-exit",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": 0,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 223961088,
+        "user_seconds": 6.430416,
+        "system_seconds": 0.970174
+      },
+      "peak_sampled_rss_bytes": 221777920,
+      "live_group_survivors": []
+    },
+    {
+      "label": "thread-origin",
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "returncode": -9,
+      "reason": "threads",
+      "wait4": {
+        "maxrss_bytes": 223289344,
+        "user_seconds": 6.120896,
+        "system_seconds": 1.149493
+      },
+      "peak_sampled_rss_bytes": 221634560,
+      "live_group_survivors": []
+    },
+    {
+      "label": "thread-phase-localization",
+      "state": "COMPLETED",
+      "returncode": 0,
+      "reason": null,
+      "wait4": {
+        "maxrss_bytes": 223121408,
+        "user_seconds": 6.465138,
+        "system_seconds": 0.897219
+      },
+      "peak_sampled_rss_bytes": 219533312,
+      "live_group_survivors": []
+    }
+  ],
+  "artifacts": {
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/instruct-autograd-before-mission.py": {
+      "bytes": 3469,
+      "sha256": "da6d95ff35a960ebec87561c0371478cc157a07bc754afc79799f6b819b3e0a0"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/historical-ledger.json": {
+      "bytes": 6320,
+      "sha256": "a3e8b6f8c04f7dbcc1995cc7a5011fb947459bbd3bf9ab4774e3412c4952ff29"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-01/stdout-stderr.txt": {
+      "bytes": 45,
+      "sha256": "bc55677dd0ce893687fc1e2c11824c963128e753aec5cc3e9c5f55ef7d7a01de"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-01/state.json": {
+      "bytes": 328628,
+      "sha256": "5ed6949ddce632ca6bbca8bdee1e0122d2c7ab2f173b3b61ae520758e17a799e"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-01/result.json": {
+      "bytes": 328628,
+      "sha256": "5ed6949ddce632ca6bbca8bdee1e0122d2c7ab2f173b3b61ae520758e17a799e"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-thread-diagnostic/stdout-stderr.txt": {
+      "bytes": 45,
+      "sha256": "bc55677dd0ce893687fc1e2c11824c963128e753aec5cc3e9c5f55ef7d7a01de"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-thread-diagnostic/state.json": {
+      "bytes": 226357,
+      "sha256": "67fab34e4893c7643c178351778fdbc820c20dd297f30664074d48d588103c8d"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-thread-diagnostic/result.json": {
+      "bytes": 226357,
+      "sha256": "67fab34e4893c7643c178351778fdbc820c20dd297f30664074d48d588103c8d"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-isolated/stdout-stderr.txt": {
+      "bytes": 45,
+      "sha256": "bc55677dd0ce893687fc1e2c11824c963128e753aec5cc3e9c5f55ef7d7a01de"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-isolated/state.json": {
+      "bytes": 109129,
+      "sha256": "0b5b9b5887c97c2cc52ee73d4d7cd7146fac5e1ddd0d30821882bfb777281f38"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-isolated/result.json": {
+      "bytes": 109129,
+      "sha256": "0b5b9b5887c97c2cc52ee73d4d7cd7146fac5e1ddd0d30821882bfb777281f38"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-origin/stdout-stderr.txt": {
+      "bytes": 15,
+      "sha256": "037c0015f375208720addb6421cd3db4b11d24b54b401e051899026ed2aecc43"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-origin/state.json": {
+      "bytes": 89786,
+      "sha256": "bfd3b5a92e80167dba2fa7aa04dcaf3d4912b6a3d711ae48c3ed7d2651b22afc"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-origin/result.json": {
+      "bytes": 89786,
+      "sha256": "bfd3b5a92e80167dba2fa7aa04dcaf3d4912b6a3d711ae48c3ed7d2651b22afc"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-autograd-disabled/stdout-stderr.txt": {
+      "bytes": 32,
+      "sha256": "8fff7f9ffb95d75ba2bff295cba79207c1bd2e31980fb96cd272a27a6a3ba323"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-autograd-disabled/state.json": {
+      "bytes": 39943,
+      "sha256": "dd3b3e6e601034d8670fb3ca9aae24fbebe426f6640ab8f23eb6be541be82e67"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-autograd-disabled/result.json": {
+      "bytes": 39943,
+      "sha256": "dd3b3e6e601034d8670fb3ca9aae24fbebe426f6640ab8f23eb6be541be82e67"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-explicit-exit/stdout-stderr.txt": {
+      "bytes": 32,
+      "sha256": "8fff7f9ffb95d75ba2bff295cba79207c1bd2e31980fb96cd272a27a6a3ba323"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-explicit-exit/state.json": {
+      "bytes": 90705,
+      "sha256": "10ab2da365a6fa57e5fa02cbda35b4f7783ca786c8b77022d16f93cd3a3e597a"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-explicit-exit/result.json": {
+      "bytes": 90705,
+      "sha256": "10ab2da365a6fa57e5fa02cbda35b4f7783ca786c8b77022d16f93cd3a3e597a"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-phase-localization/stdout-stderr.txt": {
+      "bytes": 363,
+      "sha256": "d0ee2966c81c1552daa443cfdeaaa5a85e983e2e32f999fb48cfdf0cbc0de74a"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-phase-localization/state.json": {
+      "bytes": 90255,
+      "sha256": "8bd3c146342719801e2b675b0b56a1dbe43c8c4120c7c20a044a147eb3b464c7"
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-phase-localization/result.json": {
+      "bytes": 90255,
+      "sha256": "8bd3c146342719801e2b675b0b56a1dbe43c8c4120c7c20a044a147eb3b464c7"
+    }
+  }
+}
