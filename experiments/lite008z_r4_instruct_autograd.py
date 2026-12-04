@@ -20,11 +20,23 @@ def assemble(memory,prefix,candidate):
     assert h.shape[1]<=64 and h.dtype==torch.float32 and h.device.type=='cpu'
     return h
 
+def restricted_grad(*args,**kwargs):
+    with torch.autograd.set_multithreading_enabled(False):
+        assert not torch.autograd.is_multithreading_enabled()
+        return torch.autograd.grad(*args,**kwargs)
+
 def synthetic_concat_regression():
+    prior=torch.autograd.is_multithreading_enabled()
+    x=torch.tensor([2.0],requires_grad=True)
+    with torch.autograd.set_multithreading_enabled(False):
+        assert not torch.autograd.is_multithreading_enabled()
+        x.square().sum().backward()
+    assert torch.equal(x.grad,torch.tensor([4.0]))
+    assert torch.autograd.is_multithreading_enabled()==prior
     for shape in [(576,),(1,1,576)]:
         z=torch.ones(shape,requires_grad=True)
         h=assemble(z,torch.zeros(1,3,576),torch.zeros(1,2,576))
-        g=torch.autograd.grad(h.square().sum(),z)[0]
+        g=restricted_grad(h.square().sum(),z)[0]
         assert h.shape==(1,6,576) and torch.equal(g,2*z) and z.is_leaf
     try: assemble(torch.zeros(576),torch.zeros(3,576),torch.zeros(1,2,576))
     except AssertionError: pass
@@ -54,13 +66,13 @@ def sequential_score(m,z,pre,target,depth):
         with torch.no_grad(): x=layer_call(layer,x,mask,pi,p,pe).detach()
         states.append(x); del layer
     h=x.detach().requires_grad_(True); s,l=head(m,h,target)
-    g=torch.autograd.grad(s,h)[0].detach(); score=float(s.detach()); logits=l.detach()
+    g=restricted_grad(s,h)[0].detach(); score=float(s.detach()); logits=l.detach()
     del s,l,h
     for i in reversed(range(depth)):
         layer=copy.deepcopy(m.model.layers[i]).float()
         h=states[i].detach().requires_grad_(True)
         y=layer_call(layer,h,mask,pi,p,pe)
-        g=torch.autograd.grad(y,h,g)[0].detach()
+        g=restricted_grad(y,h,g)[0].detach()
         del layer,h,y
     return score,logits,g[0,0]
 
@@ -103,7 +115,7 @@ def main():
             leaf=z.clone().requires_grad_(True)
             a,la=conventional_score(m,leaf,pre,targets[0],2,full)
             b,lb=conventional_score(m,leaf,pre,targets[1],2,full)
-            loss=objective(a,b,c);g=torch.autograd.grad(loss,leaf)[0].detach()
+            loss=objective(a,b,c);g=restricted_grad(loss,leaf)[0].detach()
             records.append((float(loss.detach()),[float(a.detach()),float(b.detach())],[la.detach(),lb.detach()]));gradients.append(g)
             del leaf,a,b,loss,la,lb
         sa,sb=seq[0][0],seq[1][0]

@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "evidence": {
+    "instruct-parity": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/instruct-parity.json",
+      "sha256": "fc2644328fbc8d6f700c5a0563361b16775872405c4f1467f4f5bf30d18f870f"
+    },
+    "residual": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/residual.json",
+      "sha256": "9a67b16999e43e64da3579a3f2cca03ae68c0a11329ff1b6d84e302ad0d64d2a"
+    },
+    "native-b": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/native-b.json",
+      "sha256": "a6c454afa95dcad30107746836e9b8f780431dd644bf39ecb009a83068506304"
+    },
+    "stage-a-integrity": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-integrity.json",
+      "sha256": "7c63db30633b7ff1260ad45be4e786fca1a6339f409b94a578a59bd2f74d5a0f"
+    },
+    "stage-a-controls": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-controls/result.json",
+      "sha256": "6f062fd0e627e97173d34d12e35075d9431adbbb116e209b8c1315acfc619eab"
+    },
+    "native-a-retained": {
+      "path": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008Z-R3-PROJECTED-GRADIENT-RESULTS.json",
+      "sha256": "5e2f38f1a47e8ce3e945bfaaf27a95460f34c969694166e1c7ca881ee2420339"
+    },
+    "revised-policy-instruct-confirmation": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/revised-policy-instruct-confirmation/result.json",
+      "sha256": "b8eb62e6bdce0221188d4bed703265366c3e297766b16632b24ce9b9a9444de3"
+    },
+    "stage-a-residual-strict-affinity": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-residual-strict-affinity/result.json",
+      "sha256": "93e6a8e6a5fd871b39e6e0225136e2dd9bee4cdf3d026b23e0a47c8105d6388d"
+    },
+    "stage-a-native-b-strict-affinity": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-native-b-strict-affinity/result.json",
+      "sha256": "12ed7185c97e8567df1eb34eb16f9c967fda7a355dd700bd218a73ca7f1292ad"
+    }
+  },
+  "scope": "Stage A numerical eligibility; Stage B NOT qualified",
+  "learning_rate": 0.005
+}

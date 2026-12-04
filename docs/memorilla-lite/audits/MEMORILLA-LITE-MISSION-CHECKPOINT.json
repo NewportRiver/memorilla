@@ -1,20 +1,17 @@
 {
   "baseline_commit": "3fe547c11238e742e3a7dea5b192954691fe720a",
-  "phase": "Owner-authorized thread qualification completed; identity remains unresolved",
+  "phase": "G3 Stage A authorized learning",
   "completed": [
-    "local/remote baseline verified",
-    "uncommitted source backed up",
-    "ledger reconciled and ceiling extended to 10800 seconds"
+    "G1 tensor/runtime",
+    "G2 independent Instruct parity, head equivalence, residual decomposition, native EOS both directions",
+    "ordinary-text calibration both directions"
   ],
   "outstanding": [
-    "G1 runtime test",
-    "G2 independent gradient/head/residual/native B qualification",
-    "G3 through G12"
+    "G3 Stage A learning",
+    "G4 through G12"
   ],
-  "last_verified_numerical_results": "Synthetic shape assertions and finite toy gradient observed, but NOT resource-qualified; real Instruct parity NOT RUN",
-  "active_blockers": [
-    "Second native thread dormant during toy backward, but nonnumerical auxiliary identity not established; model-based confirmation prerequisite unsatisfied"
-  ],
+  "last_verified_numerical_results": "Independent gradient relative L2 A 2.8943e-6 B 1.4317e-6; head exact; six residual tests pass; native B eight FD comparisons pass",
+  "active_blockers": [],
   "scientific_seconds_at_start": 1301.6561053900514,
   "retained_reservation_seconds": 300,
   "optimizer_attempts_consumed": 0,
@@ -24,13 +21,13 @@
     "incremental": 32
   },
   "optimizer_gate": "All updates forbidden until corresponding independent gates pass",
-  "next_action": "Establish reliable native thread identity or obtain explicit revised policy; no more numerical execution under current unresolved-role stop condition",
+  "next_action": "Execute stage-a-A-01: parent-supervised single Adam update, LR .005",
   "artifact_directory": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission",
   "preserved_uncommitted_source_sha256": "da6d95ff35a960ebec87561c0371478cc157a07bc754afc79799f6b819b3e0a0",
-  "scientific_seconds": 1436.284542890964,
+  "scientific_seconds": 2062.0887695709825,
   "completion_matrix": {
-    "G1": "PARTIAL",
-    "G2": "BLOCKED",
+    "G1": "PASS",
+    "G2": "PASS",
     "G3": "NOT RUN",
     "G4": "NOT RUN",
     "G5": "NOT RUN",
@@ -44,5 +41,5 @@
   },
   "evidence_manifest": "MEMORILLA-LITE-MISSION-EVIDENCE.json",
   "thread_evidence": "MEMORILLA-LITE-THREAD-QUALIFICATION.json",
-  "current_source_base_commit": "dd19d7bd2e417796ff683d147dde2bdfecc9f234"
+  "current_source_base_commit": "f41b52a2b130ab9c9154f025ad679ccc48596706"
 }
