@@ -20,6 +20,24 @@ class ReceiptTests(unittest.TestCase):
     def test_survivor_invalidates_receipt(self):
         r={'state':'COMPLETED','returncode':0,'limits':{'max_threads':2},'live_group_survivors':[999]}
         self.assertFalse(qualifies(r,2))
+    def test_checkpoint_reopen_and_corruption_rejection(self):
+        import hashlib
+        from experiments.lite_checkpoint_integrity import verified_bytes
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'checkpoint';data=b'owner-generated-checkpoint-fixture';p.write_bytes(data)
+            digest=hashlib.sha256(data).hexdigest()
+            self.assertEqual(verified_bytes(p,digest),data)
+            p.write_bytes(data+b'corrupt')
+            with self.assertRaises(ValueError):verified_bytes(p,digest)
+    def test_affinity_violation_is_fatal_not_exit_telemetry_gap(self):
+        from experiments.lite008x_r2_supervisor import run,Limits
+        with tempfile.TemporaryDirectory() as d:
+            def drift(_):raise RuntimeError('CPU_AFFINITY_DRIFT regression')
+            r=run([sys.executable,'-c','import time;time.sleep(.2)'],Path(d)/'run',limits=Limits(max_threads=2),sampler=drift)
+            self.assertEqual(r['state'],'FAILED')
+            self.assertIn('CPU_AFFINITY_DRIFT',r['reason'])
+            self.assertNotIn('exit_telemetry_gap',r)
+            self.assertEqual(r['live_group_survivors'],[])
     def test_atomic_interruption_preserves_previous_generation(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'checkpoint.json';atomic_json(p,{'generation':1})

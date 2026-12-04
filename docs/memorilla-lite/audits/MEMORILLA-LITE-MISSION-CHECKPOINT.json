@@ -1,45 +1,66 @@
 {
   "baseline_commit": "3fe547c11238e742e3a7dea5b192954691fe720a",
-  "phase": "G3 Stage A authorized learning",
+  "phase": "G3 interrupted by resource blocker",
   "completed": [
     "G1 tensor/runtime",
     "G2 independent Instruct parity, head equivalence, residual decomposition, native EOS both directions",
     "ordinary-text calibration both directions"
   ],
   "outstanding": [
-    "G3 Stage A learning",
-    "G4 through G12"
+    "Resolve resource enforcement blocker",
+    "Complete Stage A B learning within 11 remaining attempts",
+    "G4-G12 conditional upon preceding acceptance"
   ],
   "last_verified_numerical_results": "Independent gradient relative L2 A 2.8943e-6 B 1.4317e-6; head exact; six residual tests pass; native B eight FD comparisons pass",
-  "active_blockers": [],
+  "active_blockers": [
+    "Thread affinity widened outside single-core mask during consecutive B-04 and B-05 units; actor not established. No bypass/elevated privileges authorized."
+  ],
   "scientific_seconds_at_start": 1301.6561053900514,
   "retained_reservation_seconds": 300,
-  "optimizer_attempts_consumed": 0,
+  "optimizer_attempts_consumed": 6,
   "optimizer_caps": {
     "A": 32,
     "B": 64,
     "incremental": 32
   },
   "optimizer_gate": "All updates forbidden until corresponding independent gates pass",
-  "next_action": "Execute stage-a-A-01: parent-supervised single Adam update, LR .005",
+  "next_action": "After single-core enforcement is reliable: resume B at token stage-a-B-06 from stage-a-B.pt, one update, LR .005. Never repeat attempts 04/05, completed G2 or thread diagnostics.",
   "artifact_directory": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission",
   "preserved_uncommitted_source_sha256": "da6d95ff35a960ebec87561c0371478cc157a07bc754afc79799f6b819b3e0a0",
-  "scientific_seconds": 2062.0887695709825,
+  "scientific_seconds": 2331.542354180885,
   "completion_matrix": {
     "G1": "PASS",
     "G2": "PASS",
-    "G3": "NOT RUN",
-    "G4": "NOT RUN",
+    "G3": "PARTIAL",
+    "G4": "BLOCKED",
     "G5": "NOT RUN",
     "G6": "NOT RUN",
     "G7": "NOT RUN",
     "G8": "NOT RUN",
     "G9": "NOT RUN",
-    "G10": "NOT RUN",
+    "G10": "PARTIAL",
     "G11": "NOT RUN",
     "G12": "NOT RUN"
   },
   "evidence_manifest": "MEMORILLA-LITE-MISSION-EVIDENCE.json",
   "thread_evidence": "MEMORILLA-LITE-THREAD-QUALIFICATION.json",
-  "current_source_base_commit": "f41b52a2b130ab9c9154f025ad679ccc48596706"
+  "current_source_base_commit": "f41b52a2b130ab9c9154f025ad679ccc48596706",
+  "last_work_unit": "stage-a-B-05",
+  "last_work_unit_status": "FAILED",
+  "reserved_seconds": 300.0,
+  "available_seconds": 8168.457645819115,
+  "optimizer_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/optimizer-ledger.json",
+  "last_receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-05/result.json",
+  "current_commit_before_publication": "8dfcb62cd136909a5a0bb64fc0a7f5d5423cb0bd",
+  "last_completed_action": "A one update; B three updates; two exact cross-process objective restart matches; seven regression tests pass",
+  "completed_optimizer_updates": 4,
+  "optimizer_remaining": {
+    "stage_a": 26,
+    "direction_A": 15,
+    "direction_B": 11,
+    "stage_b_conditional": 64,
+    "incremental_conditional": 32
+  },
+  "remaining_scientific_seconds": 8168.457645819115,
+  "artifact_manifest": "MEMORILLA-LITE-STANDALONE-R2-EVIDENCE.json"
 }

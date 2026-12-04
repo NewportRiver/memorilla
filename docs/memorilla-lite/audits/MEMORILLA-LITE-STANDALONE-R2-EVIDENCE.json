@@ -1,0 +1,771 @@
+{
+  "status": "RESOURCE_BLOCKED_NOT_COMPLETE",
+  "stop_condition": "D: recurrent single-core-affinity drift despite runtime affinity settings, parent enforcement and bounded retry",
+  "completion_matrix": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PARTIAL",
+    "G4": "BLOCKED",
+    "G5": "NOT RUN",
+    "G6": "NOT RUN",
+    "G7": "NOT RUN",
+    "G8": "NOT RUN",
+    "G9": "NOT RUN",
+    "G10": "PARTIAL",
+    "G11": "NOT RUN",
+    "G12": "NOT RUN"
+  },
+  "learning": {
+    "A": {
+      "completed_updates": 1,
+      "charged_attempts": 1,
+      "trajectory": {
+        "rows": [
+          {
+            "update": 1,
+            "token": "stage-a-A-01",
+            "pre_objective": 18.787330627441406,
+            "pre_a": -18.756248474121094,
+            "pre_b": -21.502975463867188,
+            "pre_margin": 2.7467269897460938,
+            "gradient_norm": 2.915853946103103,
+            "clipped": true,
+            "displacement": 0.11999976940098207,
+            "memory_norm": 3.3642086759899406,
+            "displacement_from_eos": 0.11999976940098207,
+            "post_objective": 18.55682945251465,
+            "post_margin": 2.7409744262695312,
+            "post_a": -18.52557373046875,
+            "post_b": -21.26654815673828,
+            "seconds": 27.687424414034467
+          }
+        ],
+        "checkpoint_sha256": "8c794f1fa7ab0e53fdc795eff596d5bffb3bbc74590406ae48ceb80d13f8b3a8",
+        "passed": true,
+        "reached_stop": true
+      },
+      "correct_probability": 9.004208746052026e-09,
+      "correct_margin": 2.7409744262695312,
+      "restart_objective_exact_matches": []
+    },
+    "B": {
+      "completed_updates": 3,
+      "charged_attempts": 5,
+      "trajectory": {
+        "rows": [
+          {
+            "update": 1,
+            "token": "stage-a-B-01",
+            "pre_objective": 22.907421112060547,
+            "pre_a": -18.756248474121094,
+            "pre_b": -21.502975463867188,
+            "pre_margin": -2.7467269897460938,
+            "gradient_norm": 3.149658069483824,
+            "clipped": true,
+            "displacement": 0.11999928194685597,
+            "memory_norm": 3.3639675466960415,
+            "displacement_from_eos": 0.11999928194685597,
+            "post_objective": 22.649335861206055,
+            "post_margin": -2.716207504272461,
+            "post_a": -18.54300880432129,
+            "post_b": -21.25921630859375,
+            "seconds": 28.438023475988302
+          },
+          {
+            "update": 2,
+            "token": "stage-a-B-02",
+            "pre_objective": 22.649335861206055,
+            "pre_a": -18.54300880432129,
+            "pre_b": -21.25921630859375,
+            "pre_margin": -2.716207504272461,
+            "gradient_norm": 3.0844083359497296,
+            "clipped": true,
+            "displacement": 0.11451042577886505,
+            "memory_norm": 3.3724375086158194,
+            "displacement_from_eos": 0.23233174942116178,
+            "post_objective": 22.422218322753906,
+            "post_margin": -2.7320213317871094,
+            "post_a": -18.29265785217285,
+            "post_b": -21.02467918395996,
+            "seconds": 29.111632538959384
+          },
+          {
+            "update": 3,
+            "token": "stage-a-B-03",
+            "pre_objective": 22.422218322753906,
+            "pre_a": -18.29265785217285,
+            "pre_b": -21.02467918395996,
+            "pre_margin": -2.7320213317871094,
+            "gradient_norm": 2.4522649199762863,
+            "clipped": true,
+            "displacement": 0.10819780449572904,
+            "memory_norm": 3.385709447981621,
+            "displacement_from_eos": 0.33630635271135906,
+            "post_objective": 22.225296020507812,
+            "post_margin": -2.7518253326416016,
+            "post_a": -18.06662940979004,
+            "post_b": -20.81845474243164,
+            "seconds": 27.073916719004046
+          }
+        ],
+        "checkpoint_sha256": "19d1eb1fb22f45db4598a6e17b4cf508b0490019e6753e4e14b9cc54ddc2dd6d",
+        "passed": false,
+        "reached_stop": false
+      },
+      "correct_probability": 9.092011651573845e-10,
+      "correct_margin": -2.7518253326416016,
+      "restart_objective_exact_matches": [
+        true,
+        true
+      ]
+    }
+  },
+  "scientific_seconds": 2331.542354180885,
+  "retained_reservation": 300.0,
+  "remaining_scientific_seconds": 8168.457645819115,
+  "charged_optimizer_attempts": 6,
+  "completed_optimizer_updates": 4,
+  "peak_observed_rss_bytes": 751013888,
+  "receipts": {
+    "synthetic-01": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 30.379322969005443,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 320999424,
+      "minimum_available_bytes": 1509240832,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 323055616,
+        "user_seconds": 18.19271,
+        "system_seconds": 4.607141
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "synthetic-thread-diagnostic": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 21.01453828200465,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 322297856,
+      "minimum_available_bytes": 1634537472,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 322859008,
+        "user_seconds": 15.770743,
+        "system_seconds": 2.94344
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "synthetic-isolated": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 9.38221206999151,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 223494144,
+      "minimum_available_bytes": 1704124416,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 223494144,
+        "user_seconds": 6.686284,
+        "system_seconds": 1.446313
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "thread-origin": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 7.75882281298982,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 221634560,
+      "minimum_available_bytes": 1585631232,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 223289344,
+        "user_seconds": 6.120896,
+        "system_seconds": 1.149493
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "thread-autograd-disabled": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 3.2537611719453707,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 223256576,
+      "minimum_available_bytes": 1534734336,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 224534528,
+        "user_seconds": 2.446164,
+        "system_seconds": 0.49902599999999997
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "thread-explicit-exit": {
+      "state": "TERMINATED_RESOURCE_LIMIT",
+      "reason": "threads",
+      "wall_seconds": 7.990532577969134,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 221786112,
+      "minimum_available_bytes": 1653399552,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 223961088,
+        "user_seconds": 6.430416,
+        "system_seconds": 0.970174
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "thread-phase-localization": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 7.933751172036864,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 219533312,
+      "minimum_available_bytes": 1684213760,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 223121408,
+        "user_seconds": 6.465138,
+        "system_seconds": 0.897219
+      },
+      "observed_max_threads": 1,
+      "affinity_corrections": 0
+    },
+    "authorized-thread-qualification-01": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 24.44200539099984,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 228294656,
+      "minimum_available_bytes": 1144340480,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 228294656,
+        "user_seconds": 14.187436,
+        "system_seconds": 3.871083
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "authorized-thread-symbols-02": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 22.042932657001074,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 228724736,
+      "minimum_available_bytes": 1007611904,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 228626432,
+        "user_seconds": 12.963996999999999,
+        "system_seconds": 3.282799
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "revised-policy-synthetic": {
+      "state": "FAILED",
+      "reason": "active_telemetry_loss: ValueError('CPU_AFFINITY_VIOLATION 3602')",
+      "wall_seconds": 11.446015860012267,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 205828096,
+      "minimum_available_bytes": 1193988096,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 223682560,
+        "user_seconds": 6.4989,
+        "system_seconds": 1.752126
+      },
+      "observed_max_threads": 1,
+      "affinity_corrections": 0
+    },
+    "revised-policy-synthetic-affinity": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 10.925580077979248,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 224460800,
+      "minimum_available_bytes": 1353895936,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 224460800,
+        "user_seconds": 8.65123,
+        "system_seconds": 1.245953
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 3
+    },
+    "revised-policy-instruct-confirmation": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 38.195850858988706,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 714240000,
+      "minimum_available_bytes": 1217978368,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 714240000,
+        "user_seconds": 28.70014,
+        "system_seconds": 5.388639
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-residual": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 51.0975849609822,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 620023808,
+      "minimum_available_bytes": 1201512448,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 620023808,
+        "user_seconds": 36.837755,
+        "system_seconds": 7.429927
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 8
+    },
+    "stage-a-native-b": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 197.63287968700752,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 708169728,
+      "minimum_available_bytes": 1213108224,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 708169728,
+        "user_seconds": 125.422164,
+        "system_seconds": 35.090133
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 12
+    },
+    "stage-a-controls": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 93.66625175799709,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 724725760,
+      "minimum_available_bytes": 1162461184,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 724725760,
+        "user_seconds": 61.427583,
+        "system_seconds": 17.139904
+      },
+      "observed_max_threads": 1,
+      "affinity_corrections": 0
+    },
+    "stage-a-residual-strict-affinity": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 51.06469831999857,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 731865088,
+      "minimum_available_bytes": 1152225280,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 731865088,
+        "user_seconds": 36.486827,
+        "system_seconds": 7.877631
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-native-b-strict-affinity": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 169.9261315620388,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 751013888,
+      "minimum_available_bytes": 1228955648,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 751013888,
+        "user_seconds": 124.404657,
+        "system_seconds": 32.528913
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-A-01": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 57.19114917900879,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 744087552,
+      "minimum_available_bytes": 1376976896,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 744087552,
+        "user_seconds": 41.55536,
+        "system_seconds": 8.895379
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-B-01": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 54.31171652302146,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 744325120,
+      "minimum_available_bytes": 1320865792,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 744325120,
+        "user_seconds": 41.770208,
+        "system_seconds": 7.946835
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-B-02": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 55.54107222700259,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 745619456,
+      "minimum_available_bytes": 1340837888,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 745619456,
+        "user_seconds": 41.757847,
+        "system_seconds": 8.470653
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-B-03": {
+      "state": "COMPLETED",
+      "reason": null,
+      "wall_seconds": 54.91172011801973,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 732078080,
+      "minimum_available_bytes": 1386258432,
+      "live_group_survivors": [],
+      "returncode": 0,
+      "wait4": {
+        "maxrss_bytes": 732078080,
+        "user_seconds": 41.079514,
+        "system_seconds": 8.672142
+      },
+      "observed_max_threads": 2,
+      "affinity_corrections": 0
+    },
+    "stage-a-B-04": {
+      "state": "FAILED",
+      "reason": "active_telemetry_loss: ValueError(\"CPU_AFFINITY_DRIFT 8631 observed=[{'tid': 8631, 'observed': [0, 1, 2, 3, 4, 5], 'enforced': [0]}]\")",
+      "wall_seconds": 25.736999374988955,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 536453120,
+      "minimum_available_bytes": 1531277312,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 731971584,
+        "user_seconds": 20.297318,
+        "system_seconds": 3.560605
+      },
+      "observed_max_threads": 1,
+      "affinity_corrections": 0
+    },
+    "stage-a-B-05": {
+      "state": "FAILED",
+      "reason": "active_telemetry_loss: ValueError(\"CPU_AFFINITY_DRIFT 9464 observed=[{'tid': 9464, 'observed': [0, 1, 2, 3, 4, 5], 'enforced': [0]}]\")",
+      "wall_seconds": 20.94502027297858,
+      "cpu_affinity": [
+        0
+      ],
+      "peak_vmhwm_bytes": 274493440,
+      "minimum_available_bytes": 1333784576,
+      "live_group_survivors": [],
+      "returncode": -9,
+      "wait4": {
+        "maxrss_bytes": 274493440,
+        "user_seconds": 13.781837,
+        "system_seconds": 3.098821
+      },
+      "observed_max_threads": 1,
+      "affinity_corrections": 0
+    }
+  },
+  "artifacts": {
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-01/result.json": {
+      "sha256": "5ed6949ddce632ca6bbca8bdee1e0122d2c7ab2f173b3b61ae520758e17a799e",
+      "bytes": 328628
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-thread-diagnostic/result.json": {
+      "sha256": "67fab34e4893c7643c178351778fdbc820c20dd297f30664074d48d588103c8d",
+      "bytes": 226357
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/synthetic-isolated/result.json": {
+      "sha256": "0b5b9b5887c97c2cc52ee73d4d7cd7146fac5e1ddd0d30821882bfb777281f38",
+      "bytes": 109129
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-origin/result.json": {
+      "sha256": "bfd3b5a92e80167dba2fa7aa04dcaf3d4912b6a3d711ae48c3ed7d2651b22afc",
+      "bytes": 89786
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-autograd-disabled/result.json": {
+      "sha256": "dd3b3e6e601034d8670fb3ca9aae24fbebe426f6640ab8f23eb6be541be82e67",
+      "bytes": 39943
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-explicit-exit/result.json": {
+      "sha256": "10ab2da365a6fa57e5fa02cbda35b4f7783ca786c8b77022d16f93cd3a3e597a",
+      "bytes": 90705
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-phase-localization/result.json": {
+      "sha256": "8bd3c146342719801e2b675b0b56a1dbe43c8c4120c7c20a044a147eb3b464c7",
+      "bytes": 90255
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/authorized-thread-qualification-01/result.json": {
+      "sha256": "9d1daab361befb1c2ac168c3109c484f57d0c487ec8596dc0a971bcb1ec4d27d",
+      "bytes": 292365
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/authorized-thread-symbols-02/result.json": {
+      "sha256": "a4ebb17ac5a2ac2bd2ee0abe0100bf683e9f0dba43e519c446a0fab46054c55a",
+      "bytes": 262786
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/revised-policy-synthetic/result.json": {
+      "sha256": "e4af2e1e84f2fef34b7e1829ed58140a7911d25d5aff8787fd2b9745ebeb134c",
+      "bytes": 200109
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/revised-policy-synthetic-affinity/result.json": {
+      "sha256": "bd9ace449cd75adf89e2ac11d58fbd44b014b9a10c2ae8c0b8c87f550ce04d5b",
+      "bytes": 249833
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/revised-policy-instruct-confirmation/result.json": {
+      "sha256": "b8eb62e6bdce0221188d4bed703265366c3e297766b16632b24ce9b9a9444de3",
+      "bytes": 941922
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-residual/result.json": {
+      "sha256": "e9ceacafbade58b7481c719977cbac2ec3c3b9afb396c105dac78ef193173072",
+      "bytes": 1071677
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-native-b/result.json": {
+      "sha256": "384f75f8510aeeee0313185af9c2caca4eacb2646193a73148c286fd9322b196",
+      "bytes": 3779680
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-controls/result.json": {
+      "sha256": "6f062fd0e627e97173d34d12e35075d9431adbbb116e209b8c1315acfc619eab",
+      "bytes": 1580905
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-residual-strict-affinity/result.json": {
+      "sha256": "93e6a8e6a5fd871b39e6e0225136e2dd9bee4cdf3d026b23e0a47c8105d6388d",
+      "bytes": 1065785
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-native-b-strict-affinity/result.json": {
+      "sha256": "12ed7185c97e8567df1eb34eb16f9c967fda7a355dd700bd218a73ca7f1292ad",
+      "bytes": 3672538
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-A-01/result.json": {
+      "sha256": "8a4eef11c901db540f372a4b0f0364e93e927663573b2d1360c8bd497ec4029c",
+      "bytes": 1199998
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-01/result.json": {
+      "sha256": "06ac18a227c7c3d36a3abd0ecdc26aadb17de00dc4c5995bd79570c3be28dbf8",
+      "bytes": 1099986
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-02/result.json": {
+      "sha256": "57e3d8d5aad3b5c35ae64fb43a552000e422311ded25808b149a048fc9fefddc",
+      "bytes": 1134769
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-03/result.json": {
+      "sha256": "48e86981d3904605b3954d1881da0cf6f801e9c73491c5da18e36d4c7d27e707",
+      "bytes": 1147641
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-04/result.json": {
+      "sha256": "65db33387b185b66c47f9286fb16b9e02a35d09a92345ad38dd199f591837077",
+      "bytes": 483953
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-05/result.json": {
+      "sha256": "fe51b027bddba40142d6a6a27ca4d55567591727e39c1d211ccdde9fb9b55b23",
+      "bytes": 429494
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-A.pt": {
+      "sha256": "8c794f1fa7ab0e53fdc795eff596d5bffb3bbc74590406ae48ceb80d13f8b3a8",
+      "bytes": 10063
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-A-update-1.pt": {
+      "sha256": "8c794f1fa7ab0e53fdc795eff596d5bffb3bbc74590406ae48ceb80d13f8b3a8",
+      "bytes": 10063
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B.pt": {
+      "sha256": "19d1eb1fb22f45db4598a6e17b4cf508b0490019e6753e4e14b9cc54ddc2dd6d",
+      "bytes": 10895
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-update-1.pt": {
+      "sha256": "1641734a9ae4a56702805725b2c64d4a0096d278246e437875c831c442ea366e",
+      "bytes": 10063
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-update-2.pt": {
+      "sha256": "a5b0328a4ee9da32e28df2715ebd2c0480fb14162df382c280c2f7f9ce5e4c0d",
+      "bytes": 10511
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-update-3.pt": {
+      "sha256": "19d1eb1fb22f45db4598a6e17b4cf508b0490019e6753e4e14b9cc54ddc2dd6d",
+      "bytes": 10895
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/instruct-parity.json": {
+      "sha256": "fc2644328fbc8d6f700c5a0563361b16775872405c4f1467f4f5bf30d18f870f",
+      "bytes": 37669
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/residual.json": {
+      "sha256": "9a67b16999e43e64da3579a3f2cca03ae68c0a11329ff1b6d84e302ad0d64d2a",
+      "bytes": 3778
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/native-b.json": {
+      "sha256": "a6c454afa95dcad30107746836e9b8f780431dd644bf39ecb009a83068506304",
+      "bytes": 17611
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-integrity.json": {
+      "sha256": "7c63db30633b7ff1260ad45be4e786fca1a6339f409b94a578a59bd2f74d5a0f",
+      "bytes": 5736
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-controls.json": {
+      "sha256": "4c0631ed6f833bfdce71e160261ea6d7281f2bc317e6a07de2df14d7eb04a1f3",
+      "bytes": 1351
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-gate.json": {
+      "sha256": "31e3efdbcf13c2f3de3f9ebd1b1f5f433a880018a85b791d812cf7498fee77a4",
+      "bytes": 2330
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/optimizer-ledger.json": {
+      "sha256": "cab13e1b1dccce7577ffa0346202b009c936aaf49744a85ce3358b289670bca4",
+      "bytes": 1957
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/persistence-integrity-verification.json": {
+      "sha256": "6f45b65f8397d13b0772350d03b9c17662adb600500376e21e5c2905e35e7ddb",
+      "bytes": 582
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-A-trajectory.json": {
+      "sha256": "3cd16f03960567cef8cbe1ad4516eda33e84761cc6ec11d26cbaa2ea1df6330e",
+      "bytes": 763
+    },
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-trajectory.json": {
+      "sha256": "4f8e3ad9c3c34e2ad00239776e4cc0342fb75cff20d4125ebb890cca9116adf8",
+      "bytes": 1991
+    }
+  },
+  "stage_a_numerical_gate": {
+    "passed": true,
+    "evidence": {
+      "instruct-parity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/instruct-parity.json",
+        "sha256": "fc2644328fbc8d6f700c5a0563361b16775872405c4f1467f4f5bf30d18f870f"
+      },
+      "residual": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/residual.json",
+        "sha256": "9a67b16999e43e64da3579a3f2cca03ae68c0a11329ff1b6d84e302ad0d64d2a"
+      },
+      "native-b": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/native-b.json",
+        "sha256": "a6c454afa95dcad30107746836e9b8f780431dd644bf39ecb009a83068506304"
+      },
+      "stage-a-integrity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-integrity.json",
+        "sha256": "7c63db30633b7ff1260ad45be4e786fca1a6339f409b94a578a59bd2f74d5a0f"
+      },
+      "stage-a-controls": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-controls/result.json",
+        "sha256": "6f062fd0e627e97173d34d12e35075d9431adbbb116e209b8c1315acfc619eab"
+      },
+      "native-a-retained": {
+        "path": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008Z-R3-PROJECTED-GRADIENT-RESULTS.json",
+        "sha256": "5e2f38f1a47e8ce3e945bfaaf27a95460f34c969694166e1c7ca881ee2420339"
+      },
+      "revised-policy-instruct-confirmation": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/revised-policy-instruct-confirmation/result.json",
+        "sha256": "b8eb62e6bdce0221188d4bed703265366c3e297766b16632b24ce9b9a9444de3"
+      },
+      "stage-a-residual-strict-affinity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-residual-strict-affinity/result.json",
+        "sha256": "93e6a8e6a5fd871b39e6e0225136e2dd9bee4cdf3d026b23e0a47c8105d6388d"
+      },
+      "stage-a-native-b-strict-affinity": {
+        "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-native-b-strict-affinity/result.json",
+        "sha256": "12ed7185c97e8567df1eb34eb16f9c967fda7a355dd700bd218a73ca7f1292ad"
+      }
+    },
+    "scope": "Stage A numerical eligibility; Stage B NOT qualified",
+    "learning_rate": 0.005
+  },
+  "regression_tests": "7 passed; stdlib supervisor/persistence tests, no model loading",
+  "production_ready": false
+}

@@ -20,7 +20,7 @@ def diagnostic_sample(pid):
                 r.setdefault('affinity_corrections',[]).append({'tid':tid,'observed':sorted(affinity),'enforced':sorted(expected)})
                 os.sched_setaffinity(tid,expected)
                 affinity=os.sched_getaffinity(tid)
-                raise ValueError('CPU_AFFINITY_DRIFT '+str(tid)+' observed='+str(r['affinity_corrections']))
+                raise RuntimeError('CPU_AFFINITY_DRIFT '+str(tid)+' observed='+str(r['affinity_corrections']))
             st=(p/'stat').read_text().rsplit(')',1)[1].split()
             tasks[str(tid)]={'affinity':sorted(affinity),'user_ticks':int(st[11]),'system_ticks':int(st[12]),'runtime_ns':int((p/'schedstat').read_text().split()[0])}
     r['task_telemetry']=tasks; r['process_tree_rss_bytes']=tree_rss

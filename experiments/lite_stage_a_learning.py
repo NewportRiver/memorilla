@@ -53,8 +53,9 @@ def main():
  state=None
  if ck.exists():
   meta=json.loads((OUT/('stage-a-'+c+'-trajectory.json')).read_text())
-  assert sha(ck)==meta['checkpoint_sha256'],'checkpoint integrity mismatch'
-  state=torch.load(ck,map_location='cpu',weights_only=True)
+  import io
+  from experiments.lite_checkpoint_integrity import verified_bytes
+  state=torch.load(io.BytesIO(verified_bytes(ck,meta['checkpoint_sha256'])),map_location='cpu',weights_only=True)
  z=(state['memory'] if state else native).clone().requires_grad_(True)
  opt=torch.optim.Adam([z],lr=.005)
  if state: opt.load_state_dict(state['optimizer']);trajectory=state['trajectory']

@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 from experiments.lite008x_r2_supervisor import atomic_json
 O=Path.home()/'.cache/memorilla-lite/standalone-mission';A=ROOT/'docs/memorilla-lite/audits'
 def main():
+ assert not (O/'optimizer-ledger.json').exists(), 'Gate already used for learning: preserve counters/checkpoints; do not reseal'
  e={}
  for n in ['instruct-parity','residual','native-b','stage-a-integrity','stage-a-controls']:
   p=O/(n+'.json');d=json.loads(p.read_text());passed=d['passed'] if 'passed' in d else all(r['passed'] for r in d['rows'].values());assert passed,n
