@@ -1,0 +1,66 @@
+{
+  "status": "BLOCKED_ROLE_NOT_ESTABLISHED",
+  "optimizer_updates": 0,
+  "model_based_confirmation": "NOT RUN",
+  "runs": [
+    {
+      "receipt_state": "COMPLETED",
+      "main_tid": 14732,
+      "backward_hook_tids": [
+        14732
+      ],
+      "iterations": 152,
+      "auxiliary_candidates": [
+        {
+          "tid": "14746",
+          "observed_seconds": 6.841653125011362,
+          "initial_runtime_ns": 611094,
+          "runtime_increase_ns": 0,
+          "states": [
+            "S"
+          ],
+          "wait_channels": [
+            "futex_wait_queue"
+          ],
+          "all_affinity_cpu0": true
+        }
+      ],
+      "peak_rss_bytes": 228294656,
+      "survivors": []
+    },
+    {
+      "receipt_state": "COMPLETED",
+      "main_tid": 15976,
+      "backward_hook_tids": [
+        15976
+      ],
+      "iterations": 173,
+      "auxiliary_candidates": [
+        {
+          "tid": "16046",
+          "observed_seconds": 6.879487031023018,
+          "initial_runtime_ns": 871877,
+          "runtime_increase_ns": 0,
+          "states": [
+            "S"
+          ],
+          "wait_channels": [
+            "futex_wait_queue"
+          ],
+          "all_affinity_cpu0": true
+        }
+      ],
+      "peak_rss_bytes": 228724736,
+      "survivors": []
+    }
+  ],
+  "cumulative_seconds": 1436.284542890964,
+  "new_diagnostic_seconds": 46.59449800796574,
+  "retained_reservation_seconds": 300.0,
+  "artifacts": {
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-qualification.json": "8ea929563797b4c9a60ae8daa5d0dc0f24941f2cb277faea16cf7d51428be978",
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/thread-qualification-symbols.json": "1f25f283dccf5306c23ebb26764dc2836345054cf47c809813aa345f2e3130d2",
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/authorized-thread-qualification-01/result.json": "9d1daab361befb1c2ac168c3109c484f57d0c487ec8596dc0a971bcb1ec4d27d",
+    "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/authorized-thread-symbols-02/result.json": "a4ebb17ac5a2ac2bd2ee0abe0100bf683e9f0dba43e519c446a0fab46054c55a"
+  }
+}
