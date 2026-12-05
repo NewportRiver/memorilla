@@ -27,6 +27,9 @@ def score(m,pre,z,target):
   return float(torch.log_softmax(logits,-1)[0,torch.arange(2),target].sum())
 def main():
  start=time.monotonic();mode=sys.argv[1]
+ torch.set_num_threads(1)
+ if torch.get_num_interop_threads()!=1:torch.set_num_interop_threads(1)
+ assert torch.get_num_threads()==torch.get_num_interop_threads()==1
  t=AutoTokenizer.from_pretrained(str(MODEL),local_files_only=True);m=AutoModelForCausalLM.from_pretrained(str(MODEL),local_files_only=True,torch_dtype=torch.bfloat16,low_cpu_mem_usage=True);m.requires_grad_(False);m.eval();m.config.use_cache=False
  assert sha(PROJ)==EXPECTED_PROJ
  e=m.get_input_embeddings();native=e(torch.tensor([t.eos_token_id])).detach().float().reshape(576)
@@ -46,6 +49,11 @@ def main():
    rows['text_'+c]={'a':sa,'b':sb,'correct_margin':margin,'passed':margin>0,'sequence_length':pp.shape[1]+2}
   out={'rows':rows,'passed':all(rows['text_'+c]['passed'] for c in ['A','B']),'optimizer_updates':0,'lr_frozen':.005,'stop_margin':.1}
   atomic_json(OUT/'stage-a-controls.json',out);print(json.dumps(out));assert out['passed'];return
+ if mode=='confirm':
+  with torch.autograd.set_multithreading_enabled(False):r=combined(m,pre,native,a,b,'B')
+  assert torch.isfinite(r['gradient']).all()
+  out={'objective':r['objective'],'margin':r['margin'],'optimizer_updates':0,'intraop':torch.get_num_threads(),'interop':torch.get_num_interop_threads(),'gradient_finite':True}
+  atomic_json(OUT/'cpu-policy-r3-confirmation.json',out);print(json.dumps(out));return
  assert mode=='train'
  assert json.loads((OUT/'stage-a-gate.json').read_text())['passed']
  assert json.loads((OUT/'stage-a-controls.json').read_text())['passed']
@@ -53,6 +61,7 @@ def main():
  state=None
  if ck.exists():
   meta=json.loads((OUT/('stage-a-'+c+'-trajectory.json')).read_text())
+  ck=Path(meta.get('checkpoint_path',str(ck)))
   import io
   from experiments.lite_checkpoint_integrity import verified_bytes
   state=torch.load(io.BytesIO(verified_bytes(ck,meta['checkpoint_sha256'])),map_location='cpu',weights_only=True)
@@ -62,6 +71,8 @@ def main():
  auth=json.loads((OUT/'optimizer-ledger.json').read_text());unit=next(u for u in auth['units'] if u['token']==token)
  assert unit['direction']==c and unit['attempts']==count and unit['status']=='reserved'
  assert unit['checkpoint_completed']==len(trajectory)
+ pending=Path(os.environ['MEMORILLA_WORK_OUTPUT']);pending.mkdir(parents=True,exist_ok=False)
+ ck=pending/('stage-a-'+c+'.pt')
  for j in range(count):
   assert len(trajectory)<16
   with torch.autograd.set_multithreading_enabled(False):r=combined(m,pre,z.detach(),a,b,c)
@@ -75,10 +86,10 @@ def main():
   trajectory.append(row)
   atomic_torch(ck,{'memory':z.detach(),'optimizer':opt.state_dict(),'trajectory':trajectory,'lr':.005,'direction':c})
   import shutil
-  archive=OUT/('stage-a-'+c+'-update-'+str(len(trajectory))+'.pt')
+  archive=pending/('stage-a-'+c+'-update-'+str(len(trajectory))+'.pt')
   assert not archive.exists()
   shutil.copyfile(ck,archive)
-  atomic_json(OUT/('stage-a-'+c+'-trajectory.json'),{'rows':trajectory,'checkpoint_sha256':sha(ck),'passed':post['margin']>0,'reached_stop':post['margin']>=.1})
+  atomic_json(pending/('stage-a-'+c+'-trajectory.json'),{'rows':trajectory,'checkpoint_sha256':sha(ck),'passed':post['margin']>0,'reached_stop':post['margin']>=.1})
   print(json.dumps(row),flush=True)
   if post['margin']>=.1:break
  assert all(p.grad is None and not p.requires_grad for p in m.parameters())

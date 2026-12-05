@@ -96,7 +96,7 @@ def exited(pid):
     return os.waitid(os.P_PID, pid, os.WEXITED | os.WNOHANG | os.WNOWAIT) is not None
 
 
-def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
+def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample, pin_cpu=True, cpu_budget=False):
     """Run one child, return durable result. Unique output_dir required.
 
     sampler injection is for qualification only. No scientific budget authorization
@@ -120,6 +120,11 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
             # Publication failure must not bypass process-group cleanup.
             record['reason'] = 'state_publication_failure: ' + repr(exc)
             record['publication_error'] = repr(exc)
+    from experiments.lite_cpu_budget import CPUWindow
+    cpu_window=CPUWindow() if cpu_budget else None
+    record['cpu_policy']='rolling_10s_max_1.05' if cpu_budget else 'legacy'
+    previous_affinity={};record['affinity_changes']=[]
+    if cpu_window is not None:cpu_window.observe(0.0,0.0)
     state('PRECHECK')
     proc = None
     terminal = 'FAILED'
@@ -142,11 +147,11 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
                    OPENBLAS_NUM_THREADS='1', NUMEXPR_NUM_THREADS='1',
                    VECLIB_MAXIMUM_THREADS='1', TOKENIZERS_PARALLELISM='false',
                    CUDA_VISIBLE_DEVICES='-1', PYTHONDONTWRITEBYTECODE='1')
-        record['cpu_affinity'] = [cpu]
+        record['cpu_affinity'] = [cpu] if pin_cpu else sorted(os.sched_getaffinity(0))
         with (out / 'stdout-stderr.txt').open('wb') as log:
             proc = subprocess.Popen(command, cwd=cwd, env=env, stdout=log,
                                     stderr=subprocess.STDOUT, start_new_session=True,
-                                    preexec_fn=lambda: os.sched_setaffinity(0, {cpu}))
+                                    preexec_fn=(lambda: os.sched_setaffinity(0, {cpu})) if pin_cpu else None)
             record['pid'] = proc.pid
             state('RUNNING')
             while True:
@@ -177,6 +182,15 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
                         break
                     record['reason'] = 'active_telemetry_loss: ' + repr(exc)
                     break
+                for tid,task in telemetry.get('task_telemetry',{}).items():
+                    mask=task['affinity']
+                    if tid in previous_affinity and previous_affinity[tid]!=mask:
+                        record['affinity_changes'].append({'seconds':elapsed,'tid':tid,'previous':previous_affinity[tid],'observed':mask})
+                    previous_affinity[tid]=mask
+                rolling=None
+                if cpu_window is not None:
+                    rolling=cpu_window.observe(time.monotonic()-start,telemetry['process_cpu_seconds'])
+                    telemetry['rolling_cpu_core_equivalents']=rolling
                 record['samples'].append(dict(seconds=elapsed, **telemetry))
                 for target, source in [('peak_sampled_rss_bytes', 'rss_bytes'),
                                        ('peak_vmhwm_bytes', 'vmhwm_bytes'),
@@ -188,7 +202,8 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
                 violation = ('rss' if telemetry['rss_bytes'] > limits.rss_bytes else
                              'memory_reserve' if telemetry['available_bytes'] < limits.available_bytes else
                              'threads' if telemetry['threads'] > limits.max_threads else
-                             'process_count' if len(telemetry['members']) > limits.max_processes else None)
+                             'process_count' if len(telemetry['members']) > limits.max_processes else
+                             'sustained_cpu' if cpu_window is not None and rolling is not None and rolling>cpu_window.maximum else None)
                 if violation:
                     terminal = 'TERMINATED_RESOURCE_LIMIT'
                     record['reason'] = violation
@@ -197,6 +212,7 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
     except BaseException as exc:
         record['reason'] = repr(exc)
     finally:
+        record['execution_wall_seconds']=time.monotonic()-start
         state('FINALIZING')
         if proc is not None:
             # Always kill the group, even when its leader exited normally.
@@ -210,6 +226,12 @@ def run(command, output_dir, *, limits=Limits(), cwd=None, sampler=sample):
             record['child_reaped'] = pid == proc.pid
             record['wait4'] = dict(maxrss_bytes=usage.ru_maxrss*1024,
                                    user_seconds=usage.ru_utime, system_seconds=usage.ru_stime)
+            record['final_cpu_seconds']=usage.ru_utime+usage.ru_stime
+            record['final_cpu_core_equivalents']=record['final_cpu_seconds']/record['execution_wall_seconds']
+            if record['reason'] is None and usage.ru_maxrss*1024>limits.rss_bytes:
+                record['reason']='final_rss';terminal='TERMINATED_RESOURCE_LIMIT'
+            if record['reason'] is None and cpu_budget and record['execution_wall_seconds']>=10 and record['final_cpu_core_equivalents']>1.05:
+                record['reason']='final_sustained_cpu';terminal='TERMINATED_RESOURCE_LIMIT'
             deadline = time.monotonic()+1
             survivors = members(proc.pid)
             while survivors and time.monotonic() < deadline:

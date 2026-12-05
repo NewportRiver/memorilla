@@ -1,66 +1,114 @@
 {
   "baseline_commit": "3fe547c11238e742e3a7dea5b192954691fe720a",
-  "phase": "G3 interrupted by resource blocker",
+  "phase": "G3 failed authorized schedule",
   "completed": [
     "G1 tensor/runtime",
     "G2 independent Instruct parity, head equivalence, residual decomposition, native EOS both directions",
     "ordinary-text calibration both directions"
   ],
   "outstanding": [
-    "Resolve resource enforcement blocker",
-    "Complete Stage A B learning within 11 remaining attempts",
-    "G4-G12 conditional upon preceding acceptance"
+    "Stage A failed authorized schedule; new scientific design/authorization needed",
+    "G4-G12 remain incomplete as described in gates"
   ],
   "last_verified_numerical_results": "Independent gradient relative L2 A 2.8943e-6 B 1.4317e-6; head exact; six residual tests pass; native B eight FD comparisons pass",
   "active_blockers": [
-    "Thread affinity widened outside single-core mask during consecutive B-04 and B-05 units; actor not established. No bypass/elevated privileges authorized."
+    "B margin remains below +0.1 after all 16 charged attempts"
   ],
   "scientific_seconds_at_start": 1301.6561053900514,
   "retained_reservation_seconds": 300,
-  "optimizer_attempts_consumed": 6,
+  "optimizer_attempts_consumed": 17,
   "optimizer_caps": {
-    "A": 32,
-    "B": 64,
-    "incremental": 32
+    "stage_a": 32,
+    "stage_b": 64,
+    "incremental": 32,
+    "combined": 128
   },
   "optimizer_gate": "All updates forbidden until corresponding independent gates pass",
-  "next_action": "After single-core enforcement is reliable: resume B at token stage-a-B-06 from stage-a-B.pt, one update, LR .005. Never repeat attempts 04/05, completed G2 or thread diagnostics.",
+  "next_action": "No further Stage A optimizer authorization remains for B. Preserve checkpoints; do not launch G4/shared learning. A new scientific design/authorization is required before further training.",
   "artifact_directory": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission",
   "preserved_uncommitted_source_sha256": "da6d95ff35a960ebec87561c0371478cc157a07bc754afc79799f6b819b3e0a0",
-  "scientific_seconds": 2331.542354180885,
+  "scientific_seconds": 2538.055762814998,
   "completion_matrix": {
     "G1": "PASS",
     "G2": "PASS",
-    "G3": "PARTIAL",
-    "G4": "BLOCKED",
+    "G3": "FAIL \u2014 authorized B attempts exhausted without reversal",
+    "G4": "BLOCKED \u2014 unmet Stage A prerequisite; historical Projected-A unresolved",
     "G5": "NOT RUN",
     "G6": "NOT RUN",
     "G7": "NOT RUN",
     "G8": "NOT RUN",
     "G9": "NOT RUN",
-    "G10": "PARTIAL",
-    "G11": "NOT RUN",
-    "G12": "NOT RUN"
+    "G10": "PARTIAL \u2014 individual memory only",
+    "G11": "PARTIAL \u2014 read-only status/integrity CLI, no inference interface",
+    "G12": "NOT RUN \u2014 production ceiling unchanged"
   },
-  "evidence_manifest": "MEMORILLA-LITE-MISSION-EVIDENCE.json",
+  "evidence_manifest": "MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json",
   "thread_evidence": "MEMORILLA-LITE-THREAD-QUALIFICATION.json",
-  "current_source_base_commit": "f41b52a2b130ab9c9154f025ad679ccc48596706",
-  "last_work_unit": "stage-a-B-05",
-  "last_work_unit_status": "FAILED",
+  "current_source_base_commit": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
+  "last_work_unit": "r3-final-checkpoint-audit",
+  "last_work_unit_status": "COMPLETED",
   "reserved_seconds": 300.0,
-  "available_seconds": 8168.457645819115,
+  "available_seconds": 7961.944237185002,
   "optimizer_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/optimizer-ledger.json",
-  "last_receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-B-05/result.json",
-  "current_commit_before_publication": "8dfcb62cd136909a5a0bb64fc0a7f5d5423cb0bd",
-  "last_completed_action": "A one update; B three updates; two exact cross-process objective restart matches; seven regression tests pass",
-  "completed_optimizer_updates": 4,
+  "last_receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/r3-final-checkpoint-audit/result.json",
+  "current_commit_before_publication": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
+  "last_completed_action": "Final supervised checkpoint/Adam audit; accepted B 14 updates; 13 exact restart reproductions",
+  "completed_optimizer_updates": 15,
   "optimizer_remaining": {
-    "stage_a": 26,
-    "direction_A": 15,
-    "direction_B": 11,
+    "stage_a_unused_not_transferable": 15,
+    "direction_A_unused_stopped": 15,
+    "direction_B": 0,
     "stage_b_conditional": 64,
     "incremental_conditional": 32
   },
-  "remaining_scientific_seconds": 8168.457645819115,
-  "artifact_manifest": "MEMORILLA-LITE-STANDALONE-R2-EVIDENCE.json"
+  "remaining_scientific_seconds": 7961.944237185002,
+  "artifact_manifest": "MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json",
+  "current_git_commit": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
+  "remote_head_verified": null,
+  "working_tree_clean": false,
+  "cpu_policy": "rolling_10s_max_1.05",
+  "active_blocker": "B margin remains below +0.1 after all 16 charged attempts",
+  "B_attempts_remaining": 0,
+  "learned_checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/pending/stage-a-B-16/stage-a-B.pt",
+  "learned_checkpoint_sha256": "4f5be141609fd54d34c61821bb70d0dcd160e097cafb039d1f6ac25e50f99dc3",
+  "completed_direction_updates": 14,
+  "last_margin": -2.2271194458007812,
+  "status": "STAGE_A_FAILED_AUTHORIZED_SCHEDULE_MISSION_INCOMPLETE",
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "FAIL \u2014 authorized B attempts exhausted without reversal",
+    "G4": "BLOCKED \u2014 unmet Stage A prerequisite; historical Projected-A unresolved",
+    "G5": "NOT RUN",
+    "G6": "NOT RUN",
+    "G7": "NOT RUN",
+    "G8": "NOT RUN",
+    "G9": "NOT RUN",
+    "G10": "PARTIAL \u2014 individual memory only",
+    "G11": "PARTIAL \u2014 read-only status/integrity CLI, no inference interface",
+    "G12": "NOT RUN \u2014 production ceiling unchanged"
+  },
+  "learned_checkpoints": {
+    "A": {
+      "updates": 1,
+      "attempts": 1,
+      "remaining_attempts": 15,
+      "reached_stop": true,
+      "last_margin": 2.7409744262695312,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/stage-a-A.pt",
+      "sha256": "8c794f1fa7ab0e53fdc795eff596d5bffb3bbc74590406ae48ceb80d13f8b3a8",
+      "integrity_verified": true
+    },
+    "B": {
+      "updates": 14,
+      "attempts": 16,
+      "remaining_attempts": 0,
+      "reached_stop": false,
+      "last_margin": -2.2271194458007812,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/pending/stage-a-B-16/stage-a-B.pt",
+      "sha256": "4f5be141609fd54d34c61821bb70d0dcd160e097cafb039d1f6ac25e50f99dc3",
+      "integrity_verified": true
+    }
+  },
+  "publication_status": "Awaiting commit and remote verification; see local publication-checkpoint.json for final state"
 }

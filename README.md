@@ -4,9 +4,9 @@
 
 An experimental, resource-constrained adaptation of Stanford's [Memorilla](https://github.com/snap-stanford/memorilla) research, investigating trainable query-conditioned memory on Android ARM64 / Termux.
 
-**Status (December 5, 2026):** Full-depth native-EOS gradient qualification passed on Android; individual latent-memory learning is in progress (Stage A PARTIAL). Shared learned memory, factual generalization and production readiness remain unqualified.
+**Status (December 5, 2026):** Full-depth native-EOS gradient qualification passed on Android; the authorized individual-memory schedule ended without factual-B reversal (Stage A FAIL). Shared learned memory, factual generalization and production readiness remain unqualified.
 
-**Latest verified experimental snapshot:** [`56560bbf`](https://github.com/NewportRiver/memorilla/commit/56560bbf99e75d6ec23af35ce65ab06b550767f9) (December 4 report). See the [standalone mission report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md) and [mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json).
+**Previous verified experimental snapshot:** [`56560bbf`](https://github.com/NewportRiver/memorilla/commit/56560bbf99e75d6ec23af35ce65ab06b550767f9) (December 4 report). See the [standalone mission report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md) and [mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json).
 
 ## Research objective
 
@@ -55,13 +55,15 @@ The Android scientific runtime uses frozen BF16 decoder weights with one tempora
 
 ## Current scientific progress — December 5, 2026
 
-The latest committed experiment demonstrates actual on-device individual-memory optimizer updates, not yet successful two-direction factual learning. All figures below are reported in the [R2 scientific completion report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md); this documentation update does not represent a new experimental run.
+Latest continuation: [R3 consolidated report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R3.md) and [measured evidence](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json). CPU-consumption policy qualified; B resumed and exhausted its unchanged authorized schedule without reversal.
+
+The latest experiment includes actual resumed learning. G1/G2 are retained; the updated learning and resource figures below come from R3. Historical R2 evidence remains available unchanged.
 
 | Gate | Status |
 |---|---|
 | G1 — Tensor and runtime correctness | PASS |
 | G2 — Independent Instruct gradient qualification | PASS |
-| G3 — Individual memory learning | PARTIAL |
+| G3 — Individual memory learning | FAIL — authorized B schedule exhausted |
 | G4 — Shared-memory numerical qualification | BLOCKED |
 | G5 — Shared residual learning | NOT RUN |
 | G6 — Independent-development generalization | NOT RUN |
@@ -69,7 +71,7 @@ The latest committed experiment demonstrates actual on-device individual-memory 
 | G8 — Incremental learning and retention | NOT RUN |
 | G9 — Query-conditioned memory behavior | NOT RUN |
 | G10 — Persistence and restart recovery | PARTIAL (individual embeddings only) |
-| G11 — Standalone experimental interface | NOT RUN |
+| G11 — Standalone experimental interface | PARTIAL — read-only status/integrity CLI only |
 | G12 — Production resource qualification | NOT RUN |
 
 ### Numerical qualification
@@ -91,35 +93,36 @@ Calibration question: "What color is the boat named Arven?" Candidates: `bright 
 
 | Measurement | A | B |
 |---|---:|---:|
-| Completed optimizer updates | 1 | 3 |
-| Charged attempts including resource failures | 1 | 5 |
+| Completed optimizer updates | 1 | 14 |
+| Charged attempts including resource failures | 1 | 16 |
 | Initial correct-answer margin | +2.746727 | -2.746727 |
-| Latest correct-answer margin | +2.740974 | -2.751825 |
-| Initial functional objective | 18.787331 | 22.907421 |
-| Latest functional objective | 18.556829 | 22.225296 |
-| Absolute correct-continuation probability | 9.00e-9 | 9.09e-10 |
+| Latest correct-answer margin | +2.740974 | -2.227119 |
+| Latest functional objective | 18.556829 | 20.553717 |
+| Absolute correct-continuation probability | 9.00e-9 | 3.797388e-09 |
 
-B's functional objective decreased by approximately 2.98%, but its preference margin remains negative. A was already favored before learning, as were all memory-independent controls. These observations do not demonstrate counterfactual reversal, successful free-form recall or reusable associative learning.
+B's objective decreased, but the correct margin remained negative after its authorized schedule. Correct-answer NLL and the contrastive penalty are analyzed separately in R3. A was already favored initially. These results do not establish successful factual reversal, unrestricted recall or reusable memory generalization.
 
-Two cross-process B checkpoint restarts exactly reproduced preceding objective, candidate scores and margin. The report records seven passing regression tests, corruption rejection for disposable checkpoint copies and 25 reverified immutable artifact inventory entries. Learned checkpoints and full raw receipts remain local, not remotely backed up.
+13 cross-process B restarts exactly reproduced the preceding objective, both scores and margin. Candidate checkpoints are accepted only after successful parent resource receipts; metadata points to immutable checkpoint generations. Original checkpoints and historical failures are preserved. Raw receipts/checkpoints remain local, not remotely backed up. The model-free operator CLI `python experiments/lite_mission_status.py --verify` validates accepted checkpoint hashes; it is not an inference interface.
 
 ### Android resource accounting
 
-| Measurement | Reported result |
+| Measurement | Result |
 |---|---:|
-| Scientific peak RSS (available mission receipts) | 751,013,888 bytes (716.2 MiB) |
+| Mission peak observed RSS | 751013888 bytes |
 | Scientific RSS ceiling | 1 GiB |
 | Production RSS ceiling (not qualified) | 256 MiB |
-| Cumulative scientific execution | 2,331.542354 s |
+| Cumulative scientific execution | 2538.055763 s |
 | Retained historical reservation | 300 s |
 | Cumulative scientific ceiling | 10,800 s |
-| Remaining scientific allowance | 8,168.457646 s |
-| Charged optimizer attempts | 6 / 128 (four completed updates) |
-| Remaining B attempts | 11 |
+| Remaining scientific allowance | 7961.944237 s |
+| Charged optimizer attempts | 17 / 128 |
+| Remaining B attempts | 0 |
 
-**Current blocker:** two subsequent B attempts were terminated after the observed main-thread affinity mask widened beyond the authorized single CPU. The actor changing the mask is unknown. The two-thread runtime policy has already been qualified; its thread-role investigation is not the current blocker.
+**Qualified CPU policy:** normal scheduler migration; affinity telemetry only; ten-second rolling process CPU consumption limited to 1.05 core-equivalents; final wait4 accounting; two OS threads maximum; one numerical worker. This is monitored consumption, not hard physical single-core isolation. 11 policy tests and 7 receipt/integrity tests passed, followed by a zero-update frozen-Instruct confirmation. The preserved first confirmation failed on a redundant thread-setting call; its repaired retry passed.
 
-**Next planned action:** qualify a revised resource policy that permits normal Android scheduler migration while monitoring aggregate single-core-equivalent CPU consumption, retaining the two-thread ceiling and single numerical worker settings. This is a proposed continuation policy, not implemented or experimentally qualified at the reported commit. After safe resource enforcement is established, resume the existing B checkpoint and Adam state at the next unused attempt (`stage-a-B-06`); do not restart G2 or refund failed attempts. Stage B and later learning remain conditional on their prerequisite gates.
+**Current blocker:** B exhausted its 16 charged attempts without the required +0.1 margin. Shared-memory qualification/training remains gated. The affinity blocker is resolved, but the mission is not complete.
+
+**Next action:** preserve the failed schedule and checkpoints; establish a new prospective scientific design and authorization before any additional B training. Do not retrain A, refund failures, increase caps or launch Stage B. Production, unrestricted recall and generalization remain unqualified.
 
 ## Development roadmap
 
@@ -132,8 +135,8 @@ Two cross-process B checkpoint restarts exactly reproduced preceding objective, 
 | LITE-005 Retrieval baseline | Complete, corrected audit retained |
 | LITE-006 Neural memory architecture | Complete |
 | LITE-007 Associative memory training | LITE-007L executed; engineering audit and scientific report recorded |
-| LITE-008 Latent token injection | Native-EOS gradients qualified; Stage A learning partial; shared-memory qualification pending |
-| LITE-009 Resource optimization | Scientific layerwise execution demonstrated; affinity enforcement blocker; production qualification pending |
+| LITE-008 Latent token injection | Native-EOS gradients qualified; Stage A failed authorized schedule; shared-memory qualification blocked |
+| LITE-009 Resource optimization | Scientific CPU-consumption monitoring qualified; production qualification pending |
 | LITE-010 Hierarchical scaling | Pending |
 | LITE-011 Cognitive evaluation | Pending |
 | LITE-012 Integration | Pending |
@@ -196,7 +199,7 @@ Use bounded sequential batches if needed. Do not launch training automatically. 
 - [Encoder audit](docs/memorilla-lite/audits/LITE-003-ENCODER.md)
 - [Final training acceptance](docs/memorilla-lite/audits/LITE-007-FINAL-ACCEPTANCE.md)
 - [Latent conditioning readiness (historical)](docs/memorilla-lite/audits/LITE-008-READINESS.md)
-- [Latest standalone mission scientific report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md)
+- [Latest standalone mission scientific report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R3.md)
 - [Current mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json)
 - [R2 evidence manifest](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-R2-EVIDENCE.json)
 
