@@ -4,13 +4,17 @@
 
 An experimental, resource-constrained adaptation of Stanford's [Memorilla](https://github.com/snap-stanford/memorilla) research, investigating trainable query-conditioned memory on Android ARM64 / Termux.
 
-**Status:** Native training demonstrated; scientific effectiveness inconclusive. Not production-ready.
+**Status (December 5, 2026):** Full-depth native-EOS gradient qualification passed on Android; individual latent-memory learning is in progress (Stage A PARTIAL). Shared learned memory, factual generalization and production readiness remain unqualified.
+
+**Latest verified experimental snapshot:** [`56560bbf`](https://github.com/NewportRiver/memorilla/commit/56560bbf99e75d6ec23af35ce65ab06b550767f9) (December 4 report). See the [standalone mission report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md) and [mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json).
 
 ## Research objective
 
 Investigate whether a compact learned memory can compress evidence into a fixed number of query-conditioned latent slots, eventually providing useful conditioning to a local language model. This fork is not an official Stanford release or a reproduction of the original model's published results.
 
 ## Architecture
+
+### Earlier associative-ranking research (LITE-001–007)
 
 ```mermaid
 flowchart TD
@@ -24,6 +28,99 @@ flowchart TD
 
 The experimental associative model contains 429,312 parameters, uses 384-dimensional input embeddings and eight memory slots. Native NumPy reverse-mode differentiation covers all 27 tensors connected to the ranking objective. The output projections remain frozen because the current objective does not consume them.
 
+### Current latent-conditioning research (LITE-008)
+
+The current decoder experiment is a separate, one-slot research pathway. It does not yet implement the full upstream query-conditioned memory mechanism.
+
+```mermaid
+flowchart TD
+ E[Authoritative evidence] --> M[Frozen MiniLM encoder]
+ M --> R[SQLite retrieval and evidence references]
+ R -. Proposed shared-memory pathway .-> P[Immutable projection plus compact residual]
+ P -. Stage B pending .-> Z[External 576-dimensional memory slot]
+ N[Native Instruct EOS] --> Z
+ Q[Query without factual text] --> L[Frozen SmolLM Instruct decoder]
+ Z --> L
+ L --> S[Complete causal candidate scores]
+ S --> F[Functional answer loss]
+ F --> V[Layerwise memory gradient]
+ V --> U[Stage A embedding update]
+ U --> Z
+ U --> C[Experimental checkpoint and Adam state]
+```
+
+In Stage A, separately optimized memory embeddings are initialized from the same native Instruct EOS; evidence text is excluded from the latent decoder prompt. The proposed Stage B representation uses the frozen 384-dimensional MiniLM feature, immutable 576 × 384 projection and a trainable compact residual of rank at most eight. Shared residual training has not started.
+
+The Android scientific runtime uses frozen BF16 decoder weights with one temporary FP32 layer at a time, detached hidden-state checkpoints and backward recomputation. Only external memory parameters are trainable. Full-vocabulary probabilities are calculated at the required causal prediction positions.
+
+## Current scientific progress — December 5, 2026
+
+The latest committed experiment demonstrates actual on-device individual-memory optimizer updates, not yet successful two-direction factual learning. All figures below are reported in the [R2 scientific completion report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md); this documentation update does not represent a new experimental run.
+
+| Gate | Status |
+|---|---|
+| G1 — Tensor and runtime correctness | PASS |
+| G2 — Independent Instruct gradient qualification | PASS |
+| G3 — Individual memory learning | PARTIAL |
+| G4 — Shared-memory numerical qualification | BLOCKED |
+| G5 — Shared residual learning | NOT RUN |
+| G6 — Independent-development generalization | NOT RUN |
+| G7 — Unrestricted factual answer validation | NOT RUN |
+| G8 — Incremental learning and retention | NOT RUN |
+| G9 — Query-conditioned memory behavior | NOT RUN |
+| G10 — Persistence and restart recovery | PARTIAL (individual embeddings only) |
+| G11 — Standalone experimental interface | NOT RUN |
+| G12 — Production resource qualification | NOT RUN |
+
+### Numerical qualification
+
+| Measured check | Reported result |
+|---|---:|
+| Independent reduced-depth Instruct gradient relative L2 error, A | 2.8943e-6 |
+| Independent reduced-depth Instruct gradient relative L2 error, B | 1.4317e-6 |
+| Output-head equivalence: score, loss, selected logits and memory gradient | Zero observed difference |
+| Representative attention/MLP residual VJP checks | 6/6 passed |
+| Full-depth native EOS factual-B primary finite differences | 8/8 passed; max error 2.1711% |
+| Full-depth native EOS factual-A primary finite differences | Passed (retained R3 evidence) |
+
+The independent conventional-autograd comparison is reduced-depth. The native-EOS finite-difference checks use the full 30-layer decoder. These are separate forms of evidence, not a full-depth conventional-autograd claim. Projected-A's earlier numerical failure remains unresolved and the original R3 NO-GO remains preserved.
+
+### Individual memory learning (Stage A)
+
+Calibration question: "What color is the boat named Arven?" Candidates: `bright blue` and `bright green`. Ordinary-text controls favored the correct candidate in both directions. Latent learning uses the identical query without factual text.
+
+| Measurement | A | B |
+|---|---:|---:|
+| Completed optimizer updates | 1 | 3 |
+| Charged attempts including resource failures | 1 | 5 |
+| Initial correct-answer margin | +2.746727 | -2.746727 |
+| Latest correct-answer margin | +2.740974 | -2.751825 |
+| Initial functional objective | 18.787331 | 22.907421 |
+| Latest functional objective | 18.556829 | 22.225296 |
+| Absolute correct-continuation probability | 9.00e-9 | 9.09e-10 |
+
+B's functional objective decreased by approximately 2.98%, but its preference margin remains negative. A was already favored before learning, as were all memory-independent controls. These observations do not demonstrate counterfactual reversal, successful free-form recall or reusable associative learning.
+
+Two cross-process B checkpoint restarts exactly reproduced preceding objective, candidate scores and margin. The report records seven passing regression tests, corruption rejection for disposable checkpoint copies and 25 reverified immutable artifact inventory entries. Learned checkpoints and full raw receipts remain local, not remotely backed up.
+
+### Android resource accounting
+
+| Measurement | Reported result |
+|---|---:|
+| Scientific peak RSS (available mission receipts) | 751,013,888 bytes (716.2 MiB) |
+| Scientific RSS ceiling | 1 GiB |
+| Production RSS ceiling (not qualified) | 256 MiB |
+| Cumulative scientific execution | 2,331.542354 s |
+| Retained historical reservation | 300 s |
+| Cumulative scientific ceiling | 10,800 s |
+| Remaining scientific allowance | 8,168.457646 s |
+| Charged optimizer attempts | 6 / 128 (four completed updates) |
+| Remaining B attempts | 11 |
+
+**Current blocker:** two subsequent B attempts were terminated after the observed main-thread affinity mask widened beyond the authorized single CPU. The actor changing the mask is unknown. The two-thread runtime policy has already been qualified; its thread-role investigation is not the current blocker.
+
+**Next planned action:** qualify a revised resource policy that permits normal Android scheduler migration while monitoring aggregate single-core-equivalent CPU consumption, retaining the two-thread ceiling and single numerical worker settings. This is a proposed continuation policy, not implemented or experimentally qualified at the reported commit. After safe resource enforcement is established, resume the existing B checkpoint and Adam state at the next unused attempt (`stage-a-B-06`); do not restart G2 or refund failed attempts. Stage B and later learning remain conditional on their prerequisite gates.
+
 ## Development roadmap
 
 | Milestone | Status |
@@ -35,13 +132,13 @@ The experimental associative model contains 429,312 parameters, uses 384-dimensi
 | LITE-005 Retrieval baseline | Complete, corrected audit retained |
 | LITE-006 Neural memory architecture | Complete |
 | LITE-007 Associative memory training | LITE-007L executed; engineering audit and scientific report recorded |
-| LITE-008 Latent token injection | Blocked pending review |
-| LITE-009 Resource optimization | Pending; preliminary optimization demonstrated |
+| LITE-008 Latent token injection | Native-EOS gradients qualified; Stage A learning partial; shared-memory qualification pending |
+| LITE-009 Resource optimization | Scientific layerwise execution demonstrated; affinity enforcement blocker; production qualification pending |
 | LITE-010 Hierarchical scaling | Pending |
 | LITE-011 Cognitive evaluation | Pending |
 | LITE-012 Integration | Pending |
 
-## Measured engineering results
+## Historical measured engineering results (LITE-007)
 
 | Measurement | Reported result |
 |---|---:|
@@ -60,7 +157,7 @@ Measured in the Android/Termux research environment; not a general device compat
 
 The [scientific comparison](docs/memorilla-lite/audits/LITE-007J-SCIENTIFIC-COMPARISON.md) reports higher complete-required-evidence top-5 retrieval for the trained associative model than the trained direct bilinear control (75% versus 25% at both 64 and 128 records), while the direct model has higher reported R@1. These are synthetic development results, not independent holdout results. Metric definitions and denominators must be considered when interpreting them.
 
-The [final acceptance audit](docs/memorilla-lite/audits/LITE-007-FINAL-ACCEPTANCE.md) discovered that training repeated only eight unique examples. The experiment therefore does not establish broad generalization or associative superiority. Conventional retrieval remains the operational baseline. Decoder conditioning, final holdout evaluation and production acceptance remain outstanding.
+The [final acceptance audit](docs/memorilla-lite/audits/LITE-007-FINAL-ACCEPTANCE.md) discovered that training repeated only eight unique examples. The experiment therefore does not establish broad generalization or associative superiority. Conventional retrieval remains the operational baseline. Decoder conditioning has subsequently progressed to the LITE-008 scientific experiments above. Final holdout evaluation and production acceptance remain outstanding.
 
 ### LITE-007L corrected comparative experiment
 
@@ -75,7 +172,7 @@ git clone --branch feature/memorilla-lite-android --single-branch https://github
 cd memorilla
 ```
 
-The tested mobile runtime uses native Termux Python, NumPy, SQLite/FTS5 and a pinned MiniLM ONNX encoder. PyTorch is used separately for reference verification, not native training. Consult the runtime and encoder audits before provisioning dependencies or downloading models; the upstream GPU installation instructions below are not the Android installation procedure.
+The tested mobile runtime uses native Termux Python, NumPy, SQLite/FTS5 and a pinned MiniLM ONNX encoder. The earlier ranking experiments use NumPy; the later isolated LITE-008 scientific runtime uses PyTorch for frozen-decoder gradient verification and actual external-embedding learning on Android. Consult the runtime and encoder audits before provisioning dependencies or downloading models; the upstream GPU installation instructions below are not the Android installation procedure.
 
 In an already provisioned environment, run the isolated LITE tests:
 
@@ -83,7 +180,7 @@ In an already provisioned environment, run the isolated LITE tests:
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -m pytest tests/lite --confcutdir=tests/lite -q
 ```
 
-Use bounded sequential batches if needed. Do not launch training automatically. Existing training policy requires explicit optimizer authorization, one numerical thread and computational subprocess, eight updates per episode, 30-second subprocess time limit, 1,280 MiB available RAM preflight, 1,024 MiB abort threshold, 256 MiB observed RSS ceiling and 5 GiB free storage.
+Use bounded sequential batches if needed. Do not launch training automatically. The earlier LITE-007 protocol used eight updates per episode and a 30-second subprocess limit, with its original memory and storage thresholds. The separately authorized LITE-008 scientific mission uses its own cumulative time and update ledger, one scientific subprocess, two total OS threads maximum, one intra-op and inter-op numerical thread, batch size one, one external slot, 64-token total sequence limit, 240-second soft / 300-second hard subprocess deadlines, 512 MiB available-memory reserve and 1 GiB scientific RSS ceiling. The 256 MiB production limit is unchanged. Consult the current mission report and checkpoint before executing any scientific work; resource-policy changes require qualification.
 
 ## Documentation
 
@@ -98,7 +195,10 @@ Use bounded sequential batches if needed. Do not launch training automatically. 
 - [Android runtime audit](docs/memorilla-lite/audits/LITE-002-RUNTIME.md)
 - [Encoder audit](docs/memorilla-lite/audits/LITE-003-ENCODER.md)
 - [Final training acceptance](docs/memorilla-lite/audits/LITE-007-FINAL-ACCEPTANCE.md)
-- [Latent conditioning readiness](docs/memorilla-lite/audits/LITE-008-READINESS.md)
+- [Latent conditioning readiness (historical)](docs/memorilla-lite/audits/LITE-008-READINESS.md)
+- [Latest standalone mission scientific report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md)
+- [Current mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json)
+- [R2 evidence manifest](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-R2-EVIDENCE.json)
 
 ## Contributions and reproducibility
 
