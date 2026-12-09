@@ -3,6 +3,8 @@ import hashlib,json,sys,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
+import torch
+from experiments.lite_contrastive_worker import scalars,gradient
 from experiments import lite_contrastive_supervise as parent
 class ParentTests(unittest.TestCase):
  def exercise(self,resource='COMPLETED',accepted=True,bad_hash=False,bad_margin=False,cap=False,direction='B',qualified=True):
@@ -34,4 +36,21 @@ class ParentTests(unittest.TestCase):
  def test_cap_enforced(self):self.assertFalse(self.exercise(cap=True)[0])
  def test_A_blocked_until_B_success(self):self.assertFalse(self.exercise(direction='A')[0])
  def test_qualification_required(self):self.assertFalse(self.exercise(qualified=False)[0])
+ def test_authoritative_gradient_matches_synthetic_autograd(self):
+  ga=torch.tensor([2.,-1.,.5]);gb=torch.tensor([-.25,3.,1.]);z=torch.tensor([.4,-.2,.7],requires_grad=True);a=z@ga;b=z@gb
+  loss=torch.nn.functional.softplus(b-a);ref=torch.autograd.grad(loss,z)[0]
+  self.assertTrue(torch.allclose(gradient(float(a),float(b),ga,gb,'A'),ref))
+  z2=torch.tensor([.4,-.2,.7],requires_grad=True);a2=z2@ga;b2=z2@gb;loss_b=torch.nn.functional.softplus(a2-b2);ref_b=torch.autograd.grad(loss_b,z2)[0]
+  self.assertTrue(torch.allclose(gradient(float(a2),float(b2),ga,gb,'B'),ref_b))
+ def test_rejects_historical_nll_contamination_and_half_coefficient(self):
+  ga=torch.tensor([2.,1.]);gb=torch.tensor([-.5,3.]);a,b=2.,-1.
+  got=gradient(a,b,ga,gb,'A');correct=-torch.sigmoid(torch.tensor(-(a-b)))*(ga-gb)
+  historical=-ga-.5*torch.sigmoid(torch.tensor(-(a-b)))*(ga-gb)
+  self.assertTrue(torch.allclose(got,correct));self.assertFalse(torch.allclose(got,historical))
+ def test_orientation_and_shared_token_cancellation(self):
+  ga=torch.tensor([4.,2.]);gb=torch.tensor([4.,-1.]);a,b=-3.,-5.
+  self.assertTrue(torch.allclose(gradient(a,b,ga,gb,'A'),-torch.sigmoid(torch.tensor(-(a-b)))*(ga-gb)))
+  self.assertTrue(torch.allclose(gradient(a,b,ga,gb,'B'),-torch.sigmoid(torch.tensor(-(b-a)))*(gb-ga)))
+  self.assertEqual(float((ga-gb)[0]),0.)
+
 if __name__=='__main__':unittest.main()

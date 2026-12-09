@@ -1,0 +1,109 @@
+{
+  "schema": "LITE-008-G4-CORRECTED-PARAMETER",
+  "rows": {
+    "projected_A": {
+      "orientation": "A",
+      "autograd": {
+        "relative_l2": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999999999999973,
+        "norm_ratio": 1.0,
+        "norm_ratio_error": 0.0,
+        "passed": true
+      },
+      "gradient_connected": false,
+      "parameter_fd": [
+        {
+          "epsilon": 0.003,
+          "analytic": 0.023234887048602104,
+          "numeric": 0.023046056497025753,
+          "relative_error": 0.008127026879078899,
+          "absolute_error": 0.0001888305515763515,
+          "primary": true,
+          "passed": true
+        },
+        {
+          "epsilon": 0.01,
+          "analytic": 0.023234887048602104,
+          "numeric": 0.02314980931827984,
+          "relative_error": 0.0036616373535322366,
+          "absolute_error": 8.507773032226384e-05,
+          "primary": true,
+          "passed": true
+        },
+        {
+          "epsilon": 0.0003,
+          "analytic": 0.023234887048602104,
+          "numeric": 0.021478243941511214,
+          "relative_error": 0.07560368610427898,
+          "absolute_error": 0.0017566431070908904,
+          "primary": false,
+          "passed": false
+        },
+        {
+          "epsilon": 0.001,
+          "analytic": 0.023234887048602104,
+          "numeric": 0.023454409587425618,
+          "relative_error": 0.009447970991394194,
+          "absolute_error": 0.00021952253882351336,
+          "primary": false,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    "projected_B": {
+      "orientation": "B",
+      "autograd": {
+        "relative_l2": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999999999999996,
+        "norm_ratio": 1.0,
+        "norm_ratio_error": 0.0,
+        "passed": true
+      },
+      "gradient_connected": false,
+      "parameter_fd": [
+        {
+          "epsilon": 0.003,
+          "analytic": 0.6732351779937744,
+          "numeric": 0.6754595173705061,
+          "relative_error": 0.0033039559569067707,
+          "absolute_error": 0.002224339376731721,
+          "primary": true,
+          "passed": true
+        },
+        {
+          "epsilon": 0.01,
+          "analytic": 0.6732351779937744,
+          "numeric": 0.6714193211370123,
+          "relative_error": 0.002697210300527258,
+          "absolute_error": 0.0018158568567621103,
+          "primary": true,
+          "passed": true
+        },
+        {
+          "epsilon": 0.0003,
+          "analytic": 0.6732351779937744,
+          "numeric": 0.6646810078692057,
+          "relative_error": 0.012706065286219816,
+          "absolute_error": 0.008554170124568716,
+          "primary": false,
+          "passed": true
+        },
+        {
+          "epsilon": 0.001,
+          "analytic": 0.6732351779937744,
+          "numeric": 0.6754596160911674,
+          "relative_error": 0.0033041025931262362,
+          "absolute_error": 0.0022244380973930333,
+          "primary": false,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "passed": true,
+  "optimizer_updates": 0
+}

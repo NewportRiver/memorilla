@@ -1,0 +1,14 @@
+{
+  "schema": "LITE-008-G4-CORRECTED-DECISION",
+  "baseline": "9d650236077df6fd66c0506062a348ab199d1f44",
+  "original_g4": "FAIL_PRESERVED",
+  "corrected_memory_fd": "PASS",
+  "corrected_parameter_autograd": "PASS",
+  "corrected_parameter_fd_primary": "PASS",
+  "independent_full_depth_jvp": "BLOCKED_RESOURCE_RSS",
+  "jvp_peak_sampled_rss_bytes": 1119834112,
+  "rss_ceiling_bytes": 1073741824,
+  "optimizer_updates": 0,
+  "stage_b_started": false,
+  "decision": "G4_BLOCKED"
+}
