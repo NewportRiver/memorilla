@@ -1,3 +1,19 @@
+<!-- G4-CONTRASTIVE-STATUS -->
+## December 9 contrastive continuation
+
+The new contrastive Stage A calibration-pair demonstration passed: fresh native-EOS A and B embeddings achieved their required margins and absolute-probability baselines. Original Stage A G3 remains FAIL and closed. G4 projected-memory numerical qualification then failed its frozen full-depth finite-difference gate at both projected operating points; shared Stage B learning was not launched. The mission remains incomplete.
+
+[Contrastive protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Contrastive decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [G4 decision](docs/memorilla-lite/audits/LITE-008-G4-CONTRASTIVE-DECISION.md)
+<!-- /G4-CONTRASTIVE-STATUS -->
+
+<!-- CONTRASTIVE-V1-STATUS -->
+## December 9 contrastive continuation
+
+Original Stage A remains **FAIL**. New contrastive gate: **PASS**. Targeted numerical qualification passed; B 17/24 and A 3/8 attempts charged. Absolute-probability acceptance remains mandatory. Mission incomplete; no generalization or production-readiness claim.
+
+[Protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Measured decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [All trajectories](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-TRAJECTORIES.json)
+<!-- /CONTRASTIVE-V1-STATUS -->
+
 # Memorilla-Lite — Android Associative Memory Research
 
 **Newport River Company** · Open Research. Innovation. Imagination.

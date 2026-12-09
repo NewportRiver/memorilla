@@ -1,0 +1,167 @@
+{
+  "synthetic": {
+    "passed": true,
+    "cases": [
+      {
+        "orientation": "A",
+        "offset": -5.0,
+        "max_error": 0.0
+      },
+      {
+        "orientation": "A",
+        "offset": 0.0,
+        "max_error": 5.960464477539063e-08
+      },
+      {
+        "orientation": "A",
+        "offset": 5.0,
+        "max_error": 4.656612873077393e-10
+      },
+      {
+        "orientation": "B",
+        "offset": -5.0,
+        "max_error": 1.862645149230957e-09
+      },
+      {
+        "orientation": "B",
+        "offset": 0.0,
+        "max_error": 2.384185791015625e-07
+      },
+      {
+        "orientation": "B",
+        "offset": 5.0,
+        "max_error": 0.0
+      }
+    ],
+    "optimizer_updates": 0,
+    "mode": "synthetic",
+    "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-synthetic-01/result.json",
+    "resource_pass": true,
+    "label": "cv1-synthetic-01"
+  },
+  "qualify-reduced": {
+    "passed": true,
+    "depth": 2,
+    "rows": {
+      "A": {
+        "gradient_comparison": {
+          "max_abs": 7.227063179016113e-07,
+          "relative_l2": 8.63807655809166e-06,
+          "cosine": 0.9999999999817244,
+          "norm_ratio": 1.0000061695966047,
+          "passed": true
+        },
+        "loss_error": 1.2351604938842797e-07,
+        "passed": true
+      },
+      "B": {
+        "gradient_comparison": {
+          "max_abs": 7.636845111846924e-08,
+          "relative_l2": 6.933747368295394e-06,
+          "cosine": 0.9999999999860472,
+          "norm_ratio": 1.000004491073498,
+          "passed": true
+        },
+        "loss_error": 3.1438206621325904e-09,
+        "passed": true
+      }
+    },
+    "optimizer_updates": 0,
+    "mode": "qualify-reduced",
+    "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-qualify-reduced-01/result.json",
+    "resource_pass": true,
+    "label": "cv1-qualify-reduced-01"
+  },
+  "qualify-fd": {
+    "passed": true,
+    "rows": [
+      {
+        "direction": "B_gradient",
+        "epsilon": 0.003,
+        "orientation": "A",
+        "analytic": -0.04715004010812957,
+        "numeric": -0.04726808982976246,
+        "absolute_error": 0.0001180497216328874,
+        "relative_error": 0.002503703525217858,
+        "passed": true
+      },
+      {
+        "direction": "B_gradient",
+        "epsilon": 0.003,
+        "orientation": "B",
+        "analytic": 0.7351406926477517,
+        "numeric": 0.7369700896950141,
+        "absolute_error": 0.001829397047262371,
+        "relative_error": 0.0024884992295467184,
+        "passed": true
+      },
+      {
+        "direction": "B_gradient",
+        "epsilon": 0.01,
+        "orientation": "A",
+        "analytic": -0.04715004010812957,
+        "numeric": -0.04712245342613948,
+        "absolute_error": 2.7586681990092454e-05,
+        "relative_error": 0.0005850828955145678,
+        "passed": true
+      },
+      {
+        "direction": "B_gradient",
+        "epsilon": 0.01,
+        "orientation": "B",
+        "analytic": 0.7351406926477517,
+        "numeric": 0.7346997511637143,
+        "absolute_error": 0.00044094148403739375,
+        "relative_error": 0.0005998055725214414,
+        "passed": true
+      },
+      {
+        "direction": "random17",
+        "epsilon": 0.003,
+        "orientation": "A",
+        "analytic": -0.002337742631708421,
+        "numeric": -0.0023375218470890933,
+        "absolute_error": 2.207846193278372e-07,
+        "relative_error": 9.44435098770851e-05,
+        "passed": true
+      },
+      {
+        "direction": "random17",
+        "epsilon": 0.003,
+        "orientation": "B",
+        "analytic": 0.03644895529866908,
+        "numeric": 0.03644523368680671,
+        "absolute_error": 3.7216118623714656e-06,
+        "relative_error": 0.00010210476080523928,
+        "passed": true
+      },
+      {
+        "direction": "random17",
+        "epsilon": 0.01,
+        "orientation": "A",
+        "analytic": -0.002337742631708421,
+        "numeric": -0.0023739323046594735,
+        "absolute_error": 3.618967295105236e-05,
+        "relative_error": 0.015480606145512676,
+        "passed": true
+      },
+      {
+        "direction": "random17",
+        "epsilon": 0.01,
+        "orientation": "B",
+        "analytic": 0.03644895529866908,
+        "numeric": 0.037012816962911366,
+        "absolute_error": 0.000563861664242285,
+        "relative_error": 0.015469899195241795,
+        "passed": true
+      }
+    ],
+    "optimizer_updates": 0,
+    "mode": "qualify-fd",
+    "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-qualify-fd-01/result.json",
+    "resource_pass": true,
+    "label": "cv1-qualify-fd-01"
+  },
+  "passed": true,
+  "scope": "New contrastive native-EOS objective only; original G2 preserved; projected operating points not qualified."
+}

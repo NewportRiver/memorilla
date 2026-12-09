@@ -1,0 +1,1934 @@
+{
+  "status": "PASS",
+  "attempt_counts": {
+    "A": 3,
+    "B": 17
+  },
+  "optimizer_ledger": {
+    "namespace": "contrastive-v1",
+    "caps": {
+      "A": 8,
+      "B": 24,
+      "combined": 32,
+      "mission": 160
+    },
+    "units": [
+      {
+        "token": "cv1-B-01",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-01/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647629.807235303,
+            "result": {
+              "a": -18.749940872192383,
+              "b": -21.404787063598633,
+              "correct": -21.404787063598633,
+              "incorrect": -18.749940872192383,
+              "margin": -2.65484619140625,
+              "contrastive_loss": 2.7227941924643355,
+              "historical_combined_loss": 22.7661841598308,
+              "absolute_correct_probability": 5.058468989861295e-10
+            },
+            "distance_from_eos": 0.11999999563524834,
+            "elapsed_seconds": 2.217913944972679
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-02",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-02/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647689.034791319,
+            "result": {
+              "a": -18.764690399169922,
+              "b": -21.31793975830078,
+              "correct": -21.31793975830078,
+              "incorrect": -18.764690399169922,
+              "margin": -2.5532493591308594,
+              "contrastive_loss": 2.628197600375976,
+              "historical_combined_loss": 22.63203855848877,
+              "absolute_correct_probability": 5.517424479685501e-10
+            },
+            "distance_from_eos": 0.23586030589899726,
+            "elapsed_seconds": 2.746430507977493
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-03",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-03/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647712.608520264,
+            "result": {
+              "a": -18.823715209960938,
+              "b": -21.259220123291016,
+              "correct": -21.259220123291016,
+              "incorrect": -18.823715209960938,
+              "margin": -2.435504913330078,
+              "contrastive_loss": 2.5194356181150335,
+              "historical_combined_loss": 22.518937932348532,
+              "absolute_correct_probability": 5.851106605274558e-10
+            },
+            "distance_from_eos": 0.34643048498968654,
+            "elapsed_seconds": 2.4157680859789252
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-04",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-04/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647731.766488467,
+            "result": {
+              "a": -18.95488739013672,
+              "b": -21.248573303222656,
+              "correct": -21.248573303222656,
+              "incorrect": -18.95488739013672,
+              "margin": -2.2936859130859375,
+              "contrastive_loss": 2.3898083897363573,
+              "historical_combined_loss": 22.443477498090836,
+              "absolute_correct_probability": 5.913735090003692e-10
+            },
+            "distance_from_eos": 0.4536090855947755,
+            "elapsed_seconds": 1.8831988669699058
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-05",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-05/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647747.838856866,
+            "result": {
+              "a": -19.239055633544922,
+              "b": -21.314922332763672,
+              "correct": -21.314922332763672,
+              "incorrect": -19.239055633544922,
+              "margin": -2.07586669921875,
+              "contrastive_loss": 2.194047571264555,
+              "historical_combined_loss": 22.41194611839595,
+              "absolute_correct_probability": 5.534098040172317e-10
+            },
+            "distance_from_eos": 0.5563458996565477,
+            "elapsed_seconds": 1.8329980069538578
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-06",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-06/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647764.300424405,
+            "result": {
+              "a": -19.54491424560547,
+              "b": -21.399673461914062,
+              "correct": -21.399673461914062,
+              "incorrect": -19.54491424560547,
+              "margin": -1.8547592163085938,
+              "contrastive_loss": 2.000149307013217,
+              "historical_combined_loss": 22.39974811542067,
+              "absolute_correct_probability": 5.084402235041808e-10
+            },
+            "distance_from_eos": 0.657416393437767,
+            "elapsed_seconds": 1.8865513670025393
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-07",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-07/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647779.666439366,
+            "result": {
+              "a": -19.581830978393555,
+              "b": -21.208194732666016,
+              "correct": -21.208194732666016,
+              "incorrect": -19.581830978393555,
+              "margin": -1.626363754272461,
+              "contrastive_loss": 1.805884157407235,
+              "historical_combined_loss": 22.111136811369633,
+              "absolute_correct_probability": 6.157409770268662e-10
+            },
+            "distance_from_eos": 0.7044339051952933,
+            "elapsed_seconds": 1.8599908590549603
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-08",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-08/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647795.232750381,
+            "result": {
+              "a": -19.74228286743164,
+              "b": -21.18344497680664,
+              "correct": -21.18344497680664,
+              "incorrect": -19.74228286743164,
+              "margin": -1.441162109375,
+              "contrastive_loss": 1.6535703085572258,
+              "historical_combined_loss": 22.010230131085255,
+              "absolute_correct_probability": 6.311705675715899e-10
+            },
+            "distance_from_eos": 0.7946987701972007,
+            "elapsed_seconds": 1.8938973830081522
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-09",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-09/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647810.948984913,
+            "result": {
+              "a": -19.785648345947266,
+              "b": -21.055007934570312,
+              "correct": -21.055007934570312,
+              "incorrect": -19.785648345947266,
+              "margin": -1.2693595886230469,
+              "contrastive_loss": 1.517009610048717,
+              "historical_combined_loss": 21.81351273959467,
+              "absolute_correct_probability": 7.176723884032247e-10
+            },
+            "distance_from_eos": 0.7950628095018336,
+            "elapsed_seconds": 1.8359474600292742
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-10",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-10/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647826.585028311,
+            "result": {
+              "a": -19.882333755493164,
+              "b": -20.944990158081055,
+              "correct": -20.944990158081055,
+              "incorrect": -19.882333755493164,
+              "margin": -1.0626564025878906,
+              "contrastive_loss": 1.3594493736054325,
+              "historical_combined_loss": 21.62471484488377,
+              "absolute_correct_probability": 8.011361902106604e-10
+            },
+            "distance_from_eos": 0.875919700909741,
+            "elapsed_seconds": 2.07739675801713
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-11",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-11/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647843.618277334,
+            "result": {
+              "a": -20.105031967163086,
+              "b": -20.989803314208984,
+              "correct": -20.989803314208984,
+              "incorrect": -20.105031967163086,
+              "margin": -0.8847713470458984,
+              "contrastive_loss": 1.2303509513942774,
+              "historical_combined_loss": 21.604978789906124,
+              "absolute_correct_probability": 7.6602729458217e-10
+            },
+            "distance_from_eos": 0.8724735821530696,
+            "elapsed_seconds": 1.8268047659657896
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-12",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-12/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647858.667057061,
+            "result": {
+              "a": -19.964641571044922,
+              "b": -20.67377471923828,
+              "correct": -20.67377471923828,
+              "incorrect": -19.964641571044922,
+              "margin": -0.7091331481933594,
+              "contrastive_loss": 1.1092979443617255,
+              "historical_combined_loss": 21.228423691419145,
+              "absolute_correct_probability": 1.0507362592272422e-09
+            },
+            "distance_from_eos": 0.945116900830285,
+            "elapsed_seconds": 1.847768008010462
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-13",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-13/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647873.664796827,
+            "result": {
+              "a": -20.520483016967773,
+              "b": -21.04281234741211,
+              "correct": -21.04281234741211,
+              "incorrect": -20.520483016967773,
+              "margin": -0.5223293304443359,
+              "contrastive_loss": 0.9880345627888736,
+              "historical_combined_loss": 21.536829628806547,
+              "absolute_correct_probability": 7.264784127409114e-10
+            },
+            "distance_from_eos": 0.9287387332828887,
+            "elapsed_seconds": 1.8174657810013741
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-14",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-14/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647888.777032217,
+            "result": {
+              "a": -20.0377197265625,
+              "b": -20.43946075439453,
+              "correct": -20.43946075439453,
+              "incorrect": -20.0377197265625,
+              "margin": -0.40174102783203125,
+              "contrastive_loss": 0.9140579483736841,
+              "historical_combined_loss": 20.896489728581372,
+              "absolute_correct_probability": 1.3281740212297451e-09
+            },
+            "distance_from_eos": 0.9984700924827347,
+            "elapsed_seconds": 1.901250469032675
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-15",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-15/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647905.027446748,
+            "result": {
+              "a": -20.971208572387695,
+              "b": -21.159265518188477,
+              "correct": -21.159265518188477,
+              "incorrect": -20.971208572387695,
+              "margin": -0.18805694580078125,
+              "contrastive_loss": 0.7915898315075837,
+              "historical_combined_loss": 21.55506043394227,
+              "absolute_correct_probability": 6.466179320500032e-10
+            },
+            "distance_from_eos": 0.9714957714656437,
+            "elapsed_seconds": 2.0766954299760982
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-16",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-16/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647925.489507569,
+            "result": {
+              "a": -20.167808532714844,
+              "b": -20.29387664794922,
+              "correct": -20.29387664794922,
+              "incorrect": -20.167808532714844,
+              "margin": -0.126068115234375,
+              "contrastive_loss": 0.7581665701914999,
+              "historical_combined_loss": 20.672959933044968,
+              "absolute_correct_probability": 1.5363188364481385e-09
+            },
+            "distance_from_eos": 1.0415228582475862,
+            "elapsed_seconds": 2.143795117037371
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-B-17",
+        "direction": "B",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-17/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647945.93239835,
+            "result": {
+              "a": -21.44503402709961,
+              "b": -21.30596160888672,
+              "correct": -21.30596160888672,
+              "incorrect": -21.44503402709961,
+              "margin": 0.13907241821289062,
+              "contrastive_loss": 0.6260266678192116,
+              "historical_combined_loss": 21.618974942796324,
+              "absolute_correct_probability": 5.583910408753756e-10
+            },
+            "distance_from_eos": 1.0094994129692216,
+            "elapsed_seconds": 2.143160430015996
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-A-01",
+        "direction": "A",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-01/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647964.169343663,
+            "result": {
+              "a": -18.76183319091797,
+              "b": -21.600582122802734,
+              "correct": -18.76183319091797,
+              "incorrect": -21.600582122802734,
+              "margin": 2.8387489318847656,
+              "contrastive_loss": 0.05685168376452792,
+              "historical_combined_loss": 18.790259032800233,
+              "absolute_correct_probability": 7.109505176956006e-09
+            },
+            "distance_from_eos": 0.12000000211309582,
+            "elapsed_seconds": 1.900756131974049
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-A-02",
+        "direction": "A",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-02/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647980.261131202,
+            "result": {
+              "a": -18.78473472595215,
+              "b": -21.725067138671875,
+              "correct": -18.78473472595215,
+              "incorrect": -21.725067138671875,
+              "margin": 2.9403324127197266,
+              "contrastive_loss": 0.05149902372105372,
+              "historical_combined_loss": 18.810484237812677,
+              "absolute_correct_probability": 6.9485368413904464e-09
+            },
+            "distance_from_eos": 0.23417981724285525,
+            "elapsed_seconds": 1.9439728510333225
+          }
+        ],
+        "accepted": true
+      },
+      {
+        "token": "cv1-A-03",
+        "direction": "A",
+        "attempts": 1,
+        "status": "COMPLETED",
+        "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-03/result.json",
+        "trials": [
+          {
+            "alpha": 0.12,
+            "status": "accepted",
+            "started_monotonic": 647996.004409483,
+            "result": {
+              "a": -18.723758697509766,
+              "b": -21.797086715698242,
+              "correct": -18.723758697509766,
+              "incorrect": -21.797086715698242,
+              "margin": 3.0733280181884766,
+              "contrastive_loss": 0.04522851587910361,
+              "historical_combined_loss": 18.746372955449317,
+              "absolute_correct_probability": 7.3854152218751326e-09
+            },
+            "distance_from_eos": 0.3436971178167403,
+            "elapsed_seconds": 2.0749520309036598
+          }
+        ],
+        "accepted": true
+      }
+    ]
+  },
+  "accepted": {
+    "A": {
+      "token": "cv1-A-03",
+      "orientation": "A",
+      "pre": {
+        "a": -18.78473472595215,
+        "b": -21.725067138671875,
+        "correct": -18.78473472595215,
+        "incorrect": -21.725067138671875,
+        "margin": 2.9403324127197266,
+        "contrastive_loss": 0.05149902372105372,
+        "historical_combined_loss": 18.810484237812677,
+        "absolute_correct_probability": 6.9485368413904464e-09
+      },
+      "gradient_norm": 0.04933924882280614,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647996.004409483,
+          "result": {
+            "a": -18.723758697509766,
+            "b": -21.797086715698242,
+            "correct": -18.723758697509766,
+            "incorrect": -21.797086715698242,
+            "margin": 3.0733280181884766,
+            "contrastive_loss": 0.04522851587910361,
+            "historical_combined_loss": 18.746372955449317,
+            "absolute_correct_probability": 7.3854152218751326e-09
+          },
+          "distance_from_eos": 0.3436971178167403,
+          "elapsed_seconds": 2.0749520309036598
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.723758697509766,
+        "b": -21.797086715698242,
+        "correct": -18.723758697509766,
+        "incorrect": -21.797086715698242,
+        "margin": 3.0733280181884766,
+        "contrastive_loss": 0.04522851587910361,
+        "historical_combined_loss": 18.746372955449317,
+        "absolute_correct_probability": 7.3854152218751326e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -18.756248474121094,
+        "incorrect": -21.502975463867188,
+        "margin": 2.7467269897460938,
+        "contrastive_loss": 0.062164556019490676,
+        "historical_combined_loss": 18.78733075213084,
+        "absolute_correct_probability": 7.149320826012915e-09
+      },
+      "displacement": 0.11999999582173818,
+      "displacement_from_eos": 0.3436971178167403,
+      "memory_norm": 3.36423635657994,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-03/payload/memory.pt",
+      "sha256": "46093547c8178a326b326c12ce472feb9a73a50bf6b8d13411922d07b88f12e7",
+      "functional_pass": true,
+      "mode": "train",
+      "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-03/result.json",
+      "resource_pass": true,
+      "label": "cv1-A-03"
+    },
+    "B": {
+      "token": "cv1-B-17",
+      "orientation": "B",
+      "pre": {
+        "a": -20.167808532714844,
+        "b": -20.29387664794922,
+        "correct": -20.29387664794922,
+        "incorrect": -20.167808532714844,
+        "margin": -0.126068115234375,
+        "contrastive_loss": 0.7581665701914999,
+        "historical_combined_loss": 20.672959933044968,
+        "absolute_correct_probability": 1.5363188364481385e-09
+      },
+      "gradient_norm": 5.22723102085819,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647945.93239835,
+          "result": {
+            "a": -21.44503402709961,
+            "b": -21.30596160888672,
+            "correct": -21.30596160888672,
+            "incorrect": -21.44503402709961,
+            "margin": 0.13907241821289062,
+            "contrastive_loss": 0.6260266678192116,
+            "historical_combined_loss": 21.618974942796324,
+            "absolute_correct_probability": 5.583910408753756e-10
+          },
+          "distance_from_eos": 1.0094994129692216,
+          "elapsed_seconds": 2.143160430015996
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -21.44503402709961,
+        "b": -21.30596160888672,
+        "correct": -21.30596160888672,
+        "incorrect": -21.44503402709961,
+        "margin": 0.13907241821289062,
+        "contrastive_loss": 0.6260266678192116,
+        "historical_combined_loss": 21.618974942796324,
+        "absolute_correct_probability": 5.583910408753756e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000000711956282,
+      "displacement_from_eos": 1.0094994129692216,
+      "memory_norm": 3.521618463870756,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-17/payload/memory.pt",
+      "sha256": "ff1a8a754a44996b69837935d89668df42a5f81642bf877e0bb162b2f41af5b1",
+      "functional_pass": true,
+      "mode": "train",
+      "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-17/result.json",
+      "resource_pass": true,
+      "label": "cv1-B-17"
+    }
+  },
+  "all_attempt_outputs": [
+    {
+      "token": "cv1-B-01",
+      "orientation": "B",
+      "pre": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "gradient_norm": 0.7351406875105513,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647629.807235303,
+          "result": {
+            "a": -18.749940872192383,
+            "b": -21.404787063598633,
+            "correct": -21.404787063598633,
+            "incorrect": -18.749940872192383,
+            "margin": -2.65484619140625,
+            "contrastive_loss": 2.7227941924643355,
+            "historical_combined_loss": 22.7661841598308,
+            "absolute_correct_probability": 5.058468989861295e-10
+          },
+          "distance_from_eos": 0.11999999563524834,
+          "elapsed_seconds": 2.217913944972679
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.749940872192383,
+        "b": -21.404787063598633,
+        "correct": -21.404787063598633,
+        "incorrect": -18.749940872192383,
+        "margin": -2.65484619140625,
+        "contrastive_loss": 2.7227941924643355,
+        "historical_combined_loss": 22.7661841598308,
+        "absolute_correct_probability": 5.058468989861295e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999563524834,
+      "displacement_from_eos": 0.11999999563524834,
+      "memory_norm": 3.3681105996474043,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-01/payload/memory.pt",
+      "sha256": "7497d8499c1ddec85d25f1279a8be2d95d29e75f080b216bbb80c9dbfc3ae39f",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-02",
+      "orientation": "B",
+      "pre": {
+        "a": -18.749940872192383,
+        "b": -21.404787063598633,
+        "correct": -21.404787063598633,
+        "incorrect": -18.749940872192383,
+        "margin": -2.65484619140625,
+        "contrastive_loss": 2.7227941924643355,
+        "historical_combined_loss": 22.7661841598308,
+        "absolute_correct_probability": 5.058468989861295e-10
+      },
+      "gradient_norm": 0.7394515672862257,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647689.034791319,
+          "result": {
+            "a": -18.764690399169922,
+            "b": -21.31793975830078,
+            "correct": -21.31793975830078,
+            "incorrect": -18.764690399169922,
+            "margin": -2.5532493591308594,
+            "contrastive_loss": 2.628197600375976,
+            "historical_combined_loss": 22.63203855848877,
+            "absolute_correct_probability": 5.517424479685501e-10
+          },
+          "distance_from_eos": 0.23586030589899726,
+          "elapsed_seconds": 2.746430507977493
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.764690399169922,
+        "b": -21.31793975830078,
+        "correct": -21.31793975830078,
+        "incorrect": -18.764690399169922,
+        "margin": -2.5532493591308594,
+        "contrastive_loss": 2.628197600375976,
+        "historical_combined_loss": 22.63203855848877,
+        "absolute_correct_probability": 5.517424479685501e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999448052916,
+      "displacement_from_eos": 0.23586030589899726,
+      "memory_norm": 3.3814452943626696,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-02/payload/memory.pt",
+      "sha256": "c2ecd5f7754467f16cc4ace67fdd05c318124cd35f88ce5d290783aa848886f6",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-03",
+      "orientation": "B",
+      "pre": {
+        "a": -18.764690399169922,
+        "b": -21.31793975830078,
+        "correct": -21.31793975830078,
+        "incorrect": -18.764690399169922,
+        "margin": -2.5532493591308594,
+        "contrastive_loss": 2.628197600375976,
+        "historical_combined_loss": 22.63203855848877,
+        "absolute_correct_probability": 5.517424479685501e-10
+      },
+      "gradient_norm": 0.8596562824761567,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647712.608520264,
+          "result": {
+            "a": -18.823715209960938,
+            "b": -21.259220123291016,
+            "correct": -21.259220123291016,
+            "incorrect": -18.823715209960938,
+            "margin": -2.435504913330078,
+            "contrastive_loss": 2.5194356181150335,
+            "historical_combined_loss": 22.518937932348532,
+            "absolute_correct_probability": 5.851106605274558e-10
+          },
+          "distance_from_eos": 0.34643048498968654,
+          "elapsed_seconds": 2.4157680859789252
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.823715209960938,
+        "b": -21.259220123291016,
+        "correct": -21.259220123291016,
+        "incorrect": -18.823715209960938,
+        "margin": -2.435504913330078,
+        "contrastive_loss": 2.5194356181150335,
+        "historical_combined_loss": 22.518937932348532,
+        "absolute_correct_probability": 5.851106605274558e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999529181467,
+      "displacement_from_eos": 0.34643048498968654,
+      "memory_norm": 3.397320410490976,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-03/payload/memory.pt",
+      "sha256": "ca36c47d76ca93cdc2cb7a0f1d26328699a30013c0c540b0fe09991fe87e983a",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-04",
+      "orientation": "B",
+      "pre": {
+        "a": -18.823715209960938,
+        "b": -21.259220123291016,
+        "correct": -21.259220123291016,
+        "incorrect": -18.823715209960938,
+        "margin": -2.435504913330078,
+        "contrastive_loss": 2.5194356181150335,
+        "historical_combined_loss": 22.518937932348532,
+        "absolute_correct_probability": 5.851106605274558e-10
+      },
+      "gradient_norm": 0.9634258374857694,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647731.766488467,
+          "result": {
+            "a": -18.95488739013672,
+            "b": -21.248573303222656,
+            "correct": -21.248573303222656,
+            "incorrect": -18.95488739013672,
+            "margin": -2.2936859130859375,
+            "contrastive_loss": 2.3898083897363573,
+            "historical_combined_loss": 22.443477498090836,
+            "absolute_correct_probability": 5.913735090003692e-10
+          },
+          "distance_from_eos": 0.4536090855947755,
+          "elapsed_seconds": 1.8831988669699058
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.95488739013672,
+        "b": -21.248573303222656,
+        "correct": -21.248573303222656,
+        "incorrect": -18.95488739013672,
+        "margin": -2.2936859130859375,
+        "contrastive_loss": 2.3898083897363573,
+        "historical_combined_loss": 22.443477498090836,
+        "absolute_correct_probability": 5.913735090003692e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999589250696,
+      "displacement_from_eos": 0.4536090855947755,
+      "memory_norm": 3.413433604164539,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-04/payload/memory.pt",
+      "sha256": "380db80e601b57ca375d07a557b5cdcf7a1387c5c28445e5e619d6fdda4c43b5",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-05",
+      "orientation": "B",
+      "pre": {
+        "a": -18.95488739013672,
+        "b": -21.248573303222656,
+        "correct": -21.248573303222656,
+        "incorrect": -18.95488739013672,
+        "margin": -2.2936859130859375,
+        "contrastive_loss": 2.3898083897363573,
+        "historical_combined_loss": 22.443477498090836,
+        "absolute_correct_probability": 5.913735090003692e-10
+      },
+      "gradient_norm": 1.2874193135454473,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647747.838856866,
+          "result": {
+            "a": -19.239055633544922,
+            "b": -21.314922332763672,
+            "correct": -21.314922332763672,
+            "incorrect": -19.239055633544922,
+            "margin": -2.07586669921875,
+            "contrastive_loss": 2.194047571264555,
+            "historical_combined_loss": 22.41194611839595,
+            "absolute_correct_probability": 5.534098040172317e-10
+          },
+          "distance_from_eos": 0.5563458996565477,
+          "elapsed_seconds": 1.8329980069538578
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.239055633544922,
+        "b": -21.314922332763672,
+        "correct": -21.314922332763672,
+        "incorrect": -19.239055633544922,
+        "margin": -2.07586669921875,
+        "contrastive_loss": 2.194047571264555,
+        "historical_combined_loss": 22.41194611839595,
+        "absolute_correct_probability": 5.534098040172317e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999998198348147,
+      "displacement_from_eos": 0.5563458996565477,
+      "memory_norm": 3.429599157796313,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-05/payload/memory.pt",
+      "sha256": "8f93c6f537f84e087dfde397c60ab4aa802dac9e36cf84b3759a205303f46a62",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-06",
+      "orientation": "B",
+      "pre": {
+        "a": -19.239055633544922,
+        "b": -21.314922332763672,
+        "correct": -21.314922332763672,
+        "incorrect": -19.239055633544922,
+        "margin": -2.07586669921875,
+        "contrastive_loss": 2.194047571264555,
+        "historical_combined_loss": 22.41194611839595,
+        "absolute_correct_probability": 5.534098040172317e-10
+      },
+      "gradient_norm": 1.961302801538082,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647764.300424405,
+          "result": {
+            "a": -19.54491424560547,
+            "b": -21.399673461914062,
+            "correct": -21.399673461914062,
+            "incorrect": -19.54491424560547,
+            "margin": -1.8547592163085938,
+            "contrastive_loss": 2.000149307013217,
+            "historical_combined_loss": 22.39974811542067,
+            "absolute_correct_probability": 5.084402235041808e-10
+          },
+          "distance_from_eos": 0.657416393437767,
+          "elapsed_seconds": 1.8865513670025393
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.54491424560547,
+        "b": -21.399673461914062,
+        "correct": -21.399673461914062,
+        "incorrect": -19.54491424560547,
+        "margin": -1.8547592163085938,
+        "contrastive_loss": 2.000149307013217,
+        "historical_combined_loss": 22.39974811542067,
+        "absolute_correct_probability": 5.084402235041808e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000000906901838,
+      "displacement_from_eos": 0.657416393437767,
+      "memory_norm": 3.4467899960752253,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-06/payload/memory.pt",
+      "sha256": "22388ace26462eec2d69e48f96a0d131336330eeda08a3fecd7c2e5672183757",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-07",
+      "orientation": "B",
+      "pre": {
+        "a": -19.54491424560547,
+        "b": -21.399673461914062,
+        "correct": -21.399673461914062,
+        "incorrect": -19.54491424560547,
+        "margin": -1.8547592163085938,
+        "contrastive_loss": 2.000149307013217,
+        "historical_combined_loss": 22.39974811542067,
+        "absolute_correct_probability": 5.084402235041808e-10
+      },
+      "gradient_norm": 2.027169615489304,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647779.666439366,
+          "result": {
+            "a": -19.581830978393555,
+            "b": -21.208194732666016,
+            "correct": -21.208194732666016,
+            "incorrect": -19.581830978393555,
+            "margin": -1.626363754272461,
+            "contrastive_loss": 1.805884157407235,
+            "historical_combined_loss": 22.111136811369633,
+            "absolute_correct_probability": 6.157409770268662e-10
+          },
+          "distance_from_eos": 0.7044339051952933,
+          "elapsed_seconds": 1.8599908590549603
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.581830978393555,
+        "b": -21.208194732666016,
+        "correct": -21.208194732666016,
+        "incorrect": -19.581830978393555,
+        "margin": -1.626363754272461,
+        "contrastive_loss": 1.805884157407235,
+        "historical_combined_loss": 22.111136811369633,
+        "absolute_correct_probability": 6.157409770268662e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000003719986717,
+      "displacement_from_eos": 0.7044339051952933,
+      "memory_norm": 3.4611827131983994,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-07/payload/memory.pt",
+      "sha256": "4527e7d5093e94d6c597f28a7fd1881796c09cfe4ff6695a9a0ef82c38cbe889",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-08",
+      "orientation": "B",
+      "pre": {
+        "a": -19.581830978393555,
+        "b": -21.208194732666016,
+        "correct": -21.208194732666016,
+        "incorrect": -19.581830978393555,
+        "margin": -1.626363754272461,
+        "contrastive_loss": 1.805884157407235,
+        "historical_combined_loss": 22.111136811369633,
+        "absolute_correct_probability": 6.157409770268662e-10
+      },
+      "gradient_norm": 2.70619334665666,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647795.232750381,
+          "result": {
+            "a": -19.74228286743164,
+            "b": -21.18344497680664,
+            "correct": -21.18344497680664,
+            "incorrect": -19.74228286743164,
+            "margin": -1.441162109375,
+            "contrastive_loss": 1.6535703085572258,
+            "historical_combined_loss": 22.010230131085255,
+            "absolute_correct_probability": 6.311705675715899e-10
+          },
+          "distance_from_eos": 0.7946987701972007,
+          "elapsed_seconds": 1.8938973830081522
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.74228286743164,
+        "b": -21.18344497680664,
+        "correct": -21.18344497680664,
+        "incorrect": -19.74228286743164,
+        "margin": -1.441162109375,
+        "contrastive_loss": 1.6535703085572258,
+        "historical_combined_loss": 22.010230131085255,
+        "absolute_correct_probability": 6.311705675715899e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.1199999966588895,
+      "displacement_from_eos": 0.7946987701972007,
+      "memory_norm": 3.4759647924903434,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-08/payload/memory.pt",
+      "sha256": "d3b292806f0906e9617ff01b2d10616910e2a839024b3dc801345e56ea238ff1",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-09",
+      "orientation": "B",
+      "pre": {
+        "a": -19.74228286743164,
+        "b": -21.18344497680664,
+        "correct": -21.18344497680664,
+        "incorrect": -19.74228286743164,
+        "margin": -1.441162109375,
+        "contrastive_loss": 1.6535703085572258,
+        "historical_combined_loss": 22.010230131085255,
+        "absolute_correct_probability": 6.311705675715899e-10
+      },
+      "gradient_norm": 3.9770357956484395,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647810.948984913,
+          "result": {
+            "a": -19.785648345947266,
+            "b": -21.055007934570312,
+            "correct": -21.055007934570312,
+            "incorrect": -19.785648345947266,
+            "margin": -1.2693595886230469,
+            "contrastive_loss": 1.517009610048717,
+            "historical_combined_loss": 21.81351273959467,
+            "absolute_correct_probability": 7.176723884032247e-10
+          },
+          "distance_from_eos": 0.7950628095018336,
+          "elapsed_seconds": 1.8359474600292742
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.785648345947266,
+        "b": -21.055007934570312,
+        "correct": -21.055007934570312,
+        "incorrect": -19.785648345947266,
+        "margin": -1.2693595886230469,
+        "contrastive_loss": 1.517009610048717,
+        "historical_combined_loss": 21.81351273959467,
+        "absolute_correct_probability": 7.176723884032247e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000001081022725,
+      "displacement_from_eos": 0.7950628095018336,
+      "memory_norm": 3.4831992876941498,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-09/payload/memory.pt",
+      "sha256": "cc2b1332bb1f219205a6029e0ca3ecb1c6c8ce37ba858935bf903d3ba519087d",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-10",
+      "orientation": "B",
+      "pre": {
+        "a": -19.785648345947266,
+        "b": -21.055007934570312,
+        "correct": -21.055007934570312,
+        "incorrect": -19.785648345947266,
+        "margin": -1.2693595886230469,
+        "contrastive_loss": 1.517009610048717,
+        "historical_combined_loss": 21.81351273959467,
+        "absolute_correct_probability": 7.176723884032247e-10
+      },
+      "gradient_norm": 4.360003741492782,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647826.585028311,
+          "result": {
+            "a": -19.882333755493164,
+            "b": -20.944990158081055,
+            "correct": -20.944990158081055,
+            "incorrect": -19.882333755493164,
+            "margin": -1.0626564025878906,
+            "contrastive_loss": 1.3594493736054325,
+            "historical_combined_loss": 21.62471484488377,
+            "absolute_correct_probability": 8.011361902106604e-10
+          },
+          "distance_from_eos": 0.875919700909741,
+          "elapsed_seconds": 2.07739675801713
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.882333755493164,
+        "b": -20.944990158081055,
+        "correct": -20.944990158081055,
+        "incorrect": -19.882333755493164,
+        "margin": -1.0626564025878906,
+        "contrastive_loss": 1.3594493736054325,
+        "historical_combined_loss": 21.62471484488377,
+        "absolute_correct_probability": 8.011361902106604e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000000561500541,
+      "displacement_from_eos": 0.875919700909741,
+      "memory_norm": 3.492799187735595,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-10/payload/memory.pt",
+      "sha256": "5ac821264b14e4e2bd81d510af9f89bdf33f33c42c2bbbe319d5c38d5d0fd947",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-11",
+      "orientation": "B",
+      "pre": {
+        "a": -19.882333755493164,
+        "b": -20.944990158081055,
+        "correct": -20.944990158081055,
+        "incorrect": -19.882333755493164,
+        "margin": -1.0626564025878906,
+        "contrastive_loss": 1.3594493736054325,
+        "historical_combined_loss": 21.62471484488377,
+        "absolute_correct_probability": 8.011361902106604e-10
+      },
+      "gradient_norm": 4.676894577740095,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647843.618277334,
+          "result": {
+            "a": -20.105031967163086,
+            "b": -20.989803314208984,
+            "correct": -20.989803314208984,
+            "incorrect": -20.105031967163086,
+            "margin": -0.8847713470458984,
+            "contrastive_loss": 1.2303509513942774,
+            "historical_combined_loss": 21.604978789906124,
+            "absolute_correct_probability": 7.6602729458217e-10
+          },
+          "distance_from_eos": 0.8724735821530696,
+          "elapsed_seconds": 1.8268047659657896
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -20.105031967163086,
+        "b": -20.989803314208984,
+        "correct": -20.989803314208984,
+        "incorrect": -20.105031967163086,
+        "margin": -0.8847713470458984,
+        "contrastive_loss": 1.2303509513942774,
+        "historical_combined_loss": 21.604978789906124,
+        "absolute_correct_probability": 7.6602729458217e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000001093996775,
+      "displacement_from_eos": 0.8724735821530696,
+      "memory_norm": 3.4986758015053048,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-11/payload/memory.pt",
+      "sha256": "992dc24842b01887fc28392a4ee1a1d4d29e409574d99d98cae2dd38c15da03a",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-12",
+      "orientation": "B",
+      "pre": {
+        "a": -20.105031967163086,
+        "b": -20.989803314208984,
+        "correct": -20.989803314208984,
+        "incorrect": -20.105031967163086,
+        "margin": -0.8847713470458984,
+        "contrastive_loss": 1.2303509513942774,
+        "historical_combined_loss": 21.604978789906124,
+        "absolute_correct_probability": 7.6602729458217e-10
+      },
+      "gradient_norm": 5.1695035630336585,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647858.667057061,
+          "result": {
+            "a": -19.964641571044922,
+            "b": -20.67377471923828,
+            "correct": -20.67377471923828,
+            "incorrect": -19.964641571044922,
+            "margin": -0.7091331481933594,
+            "contrastive_loss": 1.1092979443617255,
+            "historical_combined_loss": 21.228423691419145,
+            "absolute_correct_probability": 1.0507362592272422e-09
+          },
+          "distance_from_eos": 0.945116900830285,
+          "elapsed_seconds": 1.847768008010462
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -19.964641571044922,
+        "b": -20.67377471923828,
+        "correct": -20.67377471923828,
+        "incorrect": -19.964641571044922,
+        "margin": -0.7091331481933594,
+        "contrastive_loss": 1.1092979443617255,
+        "historical_combined_loss": 21.228423691419145,
+        "absolute_correct_probability": 1.0507362592272422e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999546972095,
+      "displacement_from_eos": 0.945116900830285,
+      "memory_norm": 3.5058619967533917,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-12/payload/memory.pt",
+      "sha256": "f66a6b0cca77327828a04d7265e6140442ec26b9e091c2f7d401390f5bf9e98d",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-13",
+      "orientation": "B",
+      "pre": {
+        "a": -19.964641571044922,
+        "b": -20.67377471923828,
+        "correct": -20.67377471923828,
+        "incorrect": -19.964641571044922,
+        "margin": -0.7091331481933594,
+        "contrastive_loss": 1.1092979443617255,
+        "historical_combined_loss": 21.228423691419145,
+        "absolute_correct_probability": 1.0507362592272422e-09
+      },
+      "gradient_norm": 5.0208096410107155,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647873.664796827,
+          "result": {
+            "a": -20.520483016967773,
+            "b": -21.04281234741211,
+            "correct": -21.04281234741211,
+            "incorrect": -20.520483016967773,
+            "margin": -0.5223293304443359,
+            "contrastive_loss": 0.9880345627888736,
+            "historical_combined_loss": 21.536829628806547,
+            "absolute_correct_probability": 7.264784127409114e-10
+          },
+          "distance_from_eos": 0.9287387332828887,
+          "elapsed_seconds": 1.8174657810013741
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -20.520483016967773,
+        "b": -21.04281234741211,
+        "correct": -21.04281234741211,
+        "incorrect": -20.520483016967773,
+        "margin": -0.5223293304443359,
+        "contrastive_loss": 0.9880345627888736,
+        "historical_combined_loss": 21.536829628806547,
+        "absolute_correct_probability": 7.264784127409114e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000002137006145,
+      "displacement_from_eos": 0.9287387332828887,
+      "memory_norm": 3.508636616052254,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-13/payload/memory.pt",
+      "sha256": "d241bce0a80cd74e081f992aad35e4b54095a14c02bbaa8c639f674e6cee4924",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-14",
+      "orientation": "B",
+      "pre": {
+        "a": -20.520483016967773,
+        "b": -21.04281234741211,
+        "correct": -21.04281234741211,
+        "incorrect": -20.520483016967773,
+        "margin": -0.5223293304443359,
+        "contrastive_loss": 0.9880345627888736,
+        "historical_combined_loss": 21.536829628806547,
+        "absolute_correct_probability": 7.264784127409114e-10
+      },
+      "gradient_norm": 5.65620486052208,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647888.777032217,
+          "result": {
+            "a": -20.0377197265625,
+            "b": -20.43946075439453,
+            "correct": -20.43946075439453,
+            "incorrect": -20.0377197265625,
+            "margin": -0.40174102783203125,
+            "contrastive_loss": 0.9140579483736841,
+            "historical_combined_loss": 20.896489728581372,
+            "absolute_correct_probability": 1.3281740212297451e-09
+          },
+          "distance_from_eos": 0.9984700924827347,
+          "elapsed_seconds": 1.901250469032675
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -20.0377197265625,
+        "b": -20.43946075439453,
+        "correct": -20.43946075439453,
+        "incorrect": -20.0377197265625,
+        "margin": -0.40174102783203125,
+        "contrastive_loss": 0.9140579483736841,
+        "historical_combined_loss": 20.896489728581372,
+        "absolute_correct_probability": 1.3281740212297451e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.1200000107218175,
+      "displacement_from_eos": 0.9984700924827347,
+      "memory_norm": 3.5152214857425843,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-14/payload/memory.pt",
+      "sha256": "b5961456e5f8031f75273efa6e9cddc8aadebc079ff14bee45a2241308993998",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-15",
+      "orientation": "B",
+      "pre": {
+        "a": -20.0377197265625,
+        "b": -20.43946075439453,
+        "correct": -20.43946075439453,
+        "incorrect": -20.0377197265625,
+        "margin": -0.40174102783203125,
+        "contrastive_loss": 0.9140579483736841,
+        "historical_combined_loss": 20.896489728581372,
+        "absolute_correct_probability": 1.3281740212297451e-09
+      },
+      "gradient_norm": 5.123366682823702,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647905.027446748,
+          "result": {
+            "a": -20.971208572387695,
+            "b": -21.159265518188477,
+            "correct": -21.159265518188477,
+            "incorrect": -20.971208572387695,
+            "margin": -0.18805694580078125,
+            "contrastive_loss": 0.7915898315075837,
+            "historical_combined_loss": 21.55506043394227,
+            "absolute_correct_probability": 6.466179320500032e-10
+          },
+          "distance_from_eos": 0.9714957714656437,
+          "elapsed_seconds": 2.0766954299760982
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -20.971208572387695,
+        "b": -21.159265518188477,
+        "correct": -21.159265518188477,
+        "incorrect": -20.971208572387695,
+        "margin": -0.18805694580078125,
+        "contrastive_loss": 0.7915898315075837,
+        "historical_combined_loss": 21.55506043394227,
+        "absolute_correct_probability": 6.466179320500032e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999999240131001,
+      "displacement_from_eos": 0.9714957714656437,
+      "memory_norm": 3.515535045105503,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-15/payload/memory.pt",
+      "sha256": "9fcc4f5be148269123457817c24e2cbcc78c697b2f0f74a91db397109c6df6fc",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-16",
+      "orientation": "B",
+      "pre": {
+        "a": -20.971208572387695,
+        "b": -21.159265518188477,
+        "correct": -21.159265518188477,
+        "incorrect": -20.971208572387695,
+        "margin": -0.18805694580078125,
+        "contrastive_loss": 0.7915898315075837,
+        "historical_combined_loss": 21.55506043394227,
+        "absolute_correct_probability": 6.466179320500032e-10
+      },
+      "gradient_norm": 5.9411432896056775,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647925.489507569,
+          "result": {
+            "a": -20.167808532714844,
+            "b": -20.29387664794922,
+            "correct": -20.29387664794922,
+            "incorrect": -20.167808532714844,
+            "margin": -0.126068115234375,
+            "contrastive_loss": 0.7581665701914999,
+            "historical_combined_loss": 20.672959933044968,
+            "absolute_correct_probability": 1.5363188364481385e-09
+          },
+          "distance_from_eos": 1.0415228582475862,
+          "elapsed_seconds": 2.143795117037371
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -20.167808532714844,
+        "b": -20.29387664794922,
+        "correct": -20.29387664794922,
+        "incorrect": -20.167808532714844,
+        "margin": -0.126068115234375,
+        "contrastive_loss": 0.7581665701914999,
+        "historical_combined_loss": 20.672959933044968,
+        "absolute_correct_probability": 1.5363188364481385e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.11999998544868262,
+      "displacement_from_eos": 1.0415228582475862,
+      "memory_norm": 3.522431615963029,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-16/payload/memory.pt",
+      "sha256": "d2f310143438b3d4322c33396504abee4ceafa30d765ab0971793f2fea4fcee8",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-B-17",
+      "orientation": "B",
+      "pre": {
+        "a": -20.167808532714844,
+        "b": -20.29387664794922,
+        "correct": -20.29387664794922,
+        "incorrect": -20.167808532714844,
+        "margin": -0.126068115234375,
+        "contrastive_loss": 0.7581665701914999,
+        "historical_combined_loss": 20.672959933044968,
+        "absolute_correct_probability": 1.5363188364481385e-09
+      },
+      "gradient_norm": 5.22723102085819,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647945.93239835,
+          "result": {
+            "a": -21.44503402709961,
+            "b": -21.30596160888672,
+            "correct": -21.30596160888672,
+            "incorrect": -21.44503402709961,
+            "margin": 0.13907241821289062,
+            "contrastive_loss": 0.6260266678192116,
+            "historical_combined_loss": 21.618974942796324,
+            "absolute_correct_probability": 5.583910408753756e-10
+          },
+          "distance_from_eos": 1.0094994129692216,
+          "elapsed_seconds": 2.143160430015996
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -21.44503402709961,
+        "b": -21.30596160888672,
+        "correct": -21.30596160888672,
+        "incorrect": -21.44503402709961,
+        "margin": 0.13907241821289062,
+        "contrastive_loss": 0.6260266678192116,
+        "historical_combined_loss": 21.618974942796324,
+        "absolute_correct_probability": 5.583910408753756e-10
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -21.502975463867188,
+        "incorrect": -18.756248474121094,
+        "margin": -2.7467269897460938,
+        "contrastive_loss": 2.8088915457655843,
+        "historical_combined_loss": 22.90742123674998,
+        "absolute_correct_probability": 4.5853913939773253e-10
+      },
+      "displacement": 0.12000000711956282,
+      "displacement_from_eos": 1.0094994129692216,
+      "memory_norm": 3.521618463870756,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-17/payload/memory.pt",
+      "sha256": "ff1a8a754a44996b69837935d89668df42a5f81642bf877e0bb162b2f41af5b1",
+      "functional_pass": true,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-A-01",
+      "orientation": "A",
+      "pre": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -18.756248474121094,
+        "incorrect": -21.502975463867188,
+        "margin": 2.7467269897460938,
+        "contrastive_loss": 0.062164556019490676,
+        "historical_combined_loss": 18.78733075213084,
+        "absolute_correct_probability": 7.149320826012915e-09
+      },
+      "gradient_norm": 0.04715003977864272,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647964.169343663,
+          "result": {
+            "a": -18.76183319091797,
+            "b": -21.600582122802734,
+            "correct": -18.76183319091797,
+            "incorrect": -21.600582122802734,
+            "margin": 2.8387489318847656,
+            "contrastive_loss": 0.05685168376452792,
+            "historical_combined_loss": 18.790259032800233,
+            "absolute_correct_probability": 7.109505176956006e-09
+          },
+          "distance_from_eos": 0.12000000211309582,
+          "elapsed_seconds": 1.900756131974049
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.76183319091797,
+        "b": -21.600582122802734,
+        "correct": -18.76183319091797,
+        "incorrect": -21.600582122802734,
+        "margin": 2.8387489318847656,
+        "contrastive_loss": 0.05685168376452792,
+        "historical_combined_loss": 18.790259032800233,
+        "absolute_correct_probability": 7.109505176956006e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -18.756248474121094,
+        "incorrect": -21.502975463867188,
+        "margin": 2.7467269897460938,
+        "contrastive_loss": 0.062164556019490676,
+        "historical_combined_loss": 18.78733075213084,
+        "absolute_correct_probability": 7.149320826012915e-09
+      },
+      "displacement": 0.12000000211309582,
+      "displacement_from_eos": 0.12000000211309582,
+      "memory_norm": 3.3555574068761342,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-01/payload/memory.pt",
+      "sha256": "952d830f32641787c8c6d7d984108b036a0072fb497494a0080033ee61d24da0",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-A-02",
+      "orientation": "A",
+      "pre": {
+        "a": -18.76183319091797,
+        "b": -21.600582122802734,
+        "correct": -18.76183319091797,
+        "incorrect": -21.600582122802734,
+        "margin": 2.8387489318847656,
+        "contrastive_loss": 0.05685168376452792,
+        "historical_combined_loss": 18.790259032800233,
+        "absolute_correct_probability": 7.109505176956006e-09
+      },
+      "gradient_norm": 0.04503518968618526,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647980.261131202,
+          "result": {
+            "a": -18.78473472595215,
+            "b": -21.725067138671875,
+            "correct": -18.78473472595215,
+            "incorrect": -21.725067138671875,
+            "margin": 2.9403324127197266,
+            "contrastive_loss": 0.05149902372105372,
+            "historical_combined_loss": 18.810484237812677,
+            "absolute_correct_probability": 6.9485368413904464e-09
+          },
+          "distance_from_eos": 0.23417981724285525,
+          "elapsed_seconds": 1.9439728510333225
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.78473472595215,
+        "b": -21.725067138671875,
+        "correct": -18.78473472595215,
+        "incorrect": -21.725067138671875,
+        "margin": 2.9403324127197266,
+        "contrastive_loss": 0.05149902372105372,
+        "historical_combined_loss": 18.810484237812677,
+        "absolute_correct_probability": 6.9485368413904464e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -18.756248474121094,
+        "incorrect": -21.502975463867188,
+        "margin": 2.7467269897460938,
+        "contrastive_loss": 0.062164556019490676,
+        "historical_combined_loss": 18.78733075213084,
+        "absolute_correct_probability": 7.149320826012915e-09
+      },
+      "displacement": 0.11999999630546691,
+      "displacement_from_eos": 0.23417981724285525,
+      "memory_norm": 3.3560632683944593,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-02/payload/memory.pt",
+      "sha256": "429913c22bddecaf1b4432ffb56a5de962ccd3f0a14ead79ad8c6cb843bc0bdd",
+      "functional_pass": false,
+      "mode": "train"
+    },
+    {
+      "token": "cv1-A-03",
+      "orientation": "A",
+      "pre": {
+        "a": -18.78473472595215,
+        "b": -21.725067138671875,
+        "correct": -18.78473472595215,
+        "incorrect": -21.725067138671875,
+        "margin": 2.9403324127197266,
+        "contrastive_loss": 0.05149902372105372,
+        "historical_combined_loss": 18.810484237812677,
+        "absolute_correct_probability": 6.9485368413904464e-09
+      },
+      "gradient_norm": 0.04933924882280614,
+      "trials": [
+        {
+          "alpha": 0.12,
+          "status": "accepted",
+          "started_monotonic": 647996.004409483,
+          "result": {
+            "a": -18.723758697509766,
+            "b": -21.797086715698242,
+            "correct": -18.723758697509766,
+            "incorrect": -21.797086715698242,
+            "margin": 3.0733280181884766,
+            "contrastive_loss": 0.04522851587910361,
+            "historical_combined_loss": 18.746372955449317,
+            "absolute_correct_probability": 7.3854152218751326e-09
+          },
+          "distance_from_eos": 0.3436971178167403,
+          "elapsed_seconds": 2.0749520309036598
+        }
+      ],
+      "accepted": true,
+      "post": {
+        "a": -18.723758697509766,
+        "b": -21.797086715698242,
+        "correct": -18.723758697509766,
+        "incorrect": -21.797086715698242,
+        "margin": 3.0733280181884766,
+        "contrastive_loss": 0.04522851587910361,
+        "historical_combined_loss": 18.746372955449317,
+        "absolute_correct_probability": 7.3854152218751326e-09
+      },
+      "baseline": {
+        "a": -18.756248474121094,
+        "b": -21.502975463867188,
+        "correct": -18.756248474121094,
+        "incorrect": -21.502975463867188,
+        "margin": 2.7467269897460938,
+        "contrastive_loss": 0.062164556019490676,
+        "historical_combined_loss": 18.78733075213084,
+        "absolute_correct_probability": 7.149320826012915e-09
+      },
+      "displacement": 0.11999999582173818,
+      "displacement_from_eos": 0.3436971178167403,
+      "memory_norm": 3.36423635657994,
+      "checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-03/payload/memory.pt",
+      "sha256": "46093547c8178a326b326c12ce472feb9a73a50bf6b8d13411922d07b88f12e7",
+      "functional_pass": true,
+      "mode": "train"
+    }
+  ],
+  "original_G3": "FAIL (closed; never reclassified)",
+  "qualification_gate": true
+}

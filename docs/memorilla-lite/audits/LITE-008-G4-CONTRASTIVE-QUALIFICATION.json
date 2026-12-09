@@ -1,0 +1,265 @@
+{
+  "schema": "LITE-008-G4-contrastive-qualification-v1",
+  "status": "FAIL",
+  "optimizer_updates": 0,
+  "original_G3": "FAIL preserved",
+  "functional_stage_a": "PASS",
+  "resource_policy": "R3 qualified; no resource violation in either run",
+  "runs": {
+    "cv1-g4-projected": {
+      "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-g4-projected/result.json",
+      "receipt_state": "FAILED",
+      "output": {
+        "passed": false,
+        "rows": {
+          "projected_A": {
+            "scores": {
+              "a": -20.046606063842773,
+              "b": -22.46380615234375,
+              "margin": 2.4172000885009766,
+              "loss": 0.08541680127382278
+            },
+            "memory_gradient_norm": 6.039164304397489,
+            "memory_finite": true,
+            "D_gradient_norm": 6.039164304397491,
+            "D_finite": true,
+            "D_shape": [
+              576,
+              8
+            ],
+            "fd": [
+              {
+                "epsilon": 0.003,
+                "analytic": 6.039164554148242,
+                "numeric": 0.09686375657717387,
+                "absolute_error": 5.942300797571068,
+                "relative_error": 0.983960735676487,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.01,
+                "analytic": 6.039164554148242,
+                "numeric": 0.09697563946247101,
+                "absolute_error": 5.942188914685771,
+                "relative_error": 0.9839422094574556,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.0003,
+                "analytic": 6.039164554148242,
+                "numeric": 0.09628633658091228,
+                "absolute_error": 5.94287821756733,
+                "relative_error": 0.984056348238636,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              },
+              {
+                "epsilon": 0.001,
+                "analytic": 6.039164554148242,
+                "numeric": 0.09736046195030212,
+                "absolute_error": 5.94180409219794,
+                "relative_error": 0.9838784883111976,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              }
+            ],
+            "passed": false
+          },
+          "projected_B": {
+            "scores": {
+              "a": -18.335283279418945,
+              "b": -21.241802215576172,
+              "margin": -2.9065189361572266,
+              "loss": 2.959742784500122
+            },
+            "memory_gradient_norm": 9.981488030723256,
+            "memory_finite": true,
+            "D_gradient_norm": 9.981487585791262,
+            "D_finite": true,
+            "D_shape": [
+              576,
+              8
+            ],
+            "fd": [
+              {
+                "epsilon": 0.003,
+                "analytic": 9.981487914504296,
+                "numeric": 1.1224746704101562,
+                "absolute_error": 8.85901324409414,
+                "relative_error": 0.8875443541058576,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.01,
+                "analytic": 9.981487914504296,
+                "numeric": 1.1243939399719238,
+                "absolute_error": 8.857093974532372,
+                "relative_error": 0.8873520711939104,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.0003,
+                "analytic": 9.981487914504296,
+                "numeric": 1.1181831359863281,
+                "absolute_error": 8.863304778517968,
+                "relative_error": 0.887974303474187,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              },
+              {
+                "epsilon": 0.001,
+                "analytic": 9.981487914504296,
+                "numeric": 1.1212825775146484,
+                "absolute_error": 8.860205336989647,
+                "relative_error": 0.8876637844859492,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              }
+            ],
+            "passed": false
+          }
+        }
+      }
+    },
+    "cv1-g4-projected-r2": {
+      "receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-g4-projected-r2/result.json",
+      "receipt_state": "FAILED",
+      "output": {
+        "passed": false,
+        "rows": {
+          "projected_A": {
+            "scores": {
+              "a": -20.046606063842773,
+              "b": -22.46380615234375,
+              "margin": 2.4172000885009766,
+              "loss": 0.08541680127382278
+            },
+            "memory_gradient_norm": 6.087521208302429,
+            "memory_finite": true,
+            "D_gradient_norm": 6.08752120830243,
+            "D_finite": true,
+            "D_shape": [
+              576,
+              8
+            ],
+            "fd": [
+              {
+                "epsilon": 0.003,
+                "analytic": 6.087520413736087,
+                "numeric": 0.09712576866149902,
+                "absolute_error": 5.990394645074588,
+                "relative_error": 0.9840451017720875,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.01,
+                "analytic": 6.087520413736087,
+                "numeric": 0.09733401238918304,
+                "absolute_error": 5.990186401346904,
+                "relative_error": 0.9840108934715759,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.0003,
+                "analytic": 6.087520413736087,
+                "numeric": 0.09837249914805095,
+                "absolute_error": 5.9891479145880355,
+                "relative_error": 0.9838403007362275,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              },
+              {
+                "epsilon": 0.001,
+                "analytic": 6.087520413736087,
+                "numeric": 0.09728595614433289,
+                "absolute_error": 5.990234457591754,
+                "relative_error": 0.9840187876947708,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              }
+            ],
+            "passed": false
+          },
+          "projected_B": {
+            "scores": {
+              "a": -18.335283279418945,
+              "b": -21.241802215576172,
+              "margin": -2.9065189361572266,
+              "loss": 2.959742784500122
+            },
+            "memory_gradient_norm": 10.551988016662367,
+            "memory_finite": true,
+            "D_gradient_norm": 10.551987715457674,
+            "D_finite": true,
+            "D_shape": [
+              576,
+              8
+            ],
+            "fd": [
+              {
+                "epsilon": 0.003,
+                "analytic": 10.551986520508802,
+                "numeric": 1.1634429295857747,
+                "absolute_error": 9.388543590923026,
+                "relative_error": 0.889741810480471,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.01,
+                "analytic": 10.551986520508802,
+                "numeric": 1.1639118194580078,
+                "absolute_error": 9.388074701050794,
+                "relative_error": 0.8896973743099621,
+                "sign_agreement": true,
+                "primary": true,
+                "passed": false
+              },
+              {
+                "epsilon": 0.0003,
+                "analytic": 10.551986520508802,
+                "numeric": 1.142422358194987,
+                "absolute_error": 9.409564162313815,
+                "relative_error": 0.8917339065990486,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              },
+              {
+                "epsilon": 0.001,
+                "analytic": 10.551986520508802,
+                "numeric": 1.1665821075439453,
+                "absolute_error": 9.385404412964856,
+                "relative_error": 0.889444314084691,
+                "sign_agreement": true,
+                "primary": false,
+                "passed": false
+              }
+            ],
+            "passed": false
+          }
+        }
+      }
+    }
+  },
+  "failure_reason": "Corrected projected operating-point analytic directional derivatives materially disagree with centered finite differences at both primary epsilons and both orientations. No Stage B authorization."
+}

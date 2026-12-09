@@ -1,6 +1,6 @@
 {
   "baseline_commit": "3fe547c11238e742e3a7dea5b192954691fe720a",
-  "phase": "G3 failed authorized schedule",
+  "phase": "G4 contrastive projected qualification failed",
   "completed": [
     "G1 tensor/runtime",
     "G2 independent Instruct parity, head equivalence, residual decomposition, native EOS both directions",
@@ -12,22 +12,23 @@
   ],
   "last_verified_numerical_results": "Independent gradient relative L2 A 2.8943e-6 B 1.4317e-6; head exact; six residual tests pass; native B eight FD comparisons pass",
   "active_blockers": [
-    "B margin remains below +0.1 after all 16 charged attempts"
+    "G4 projected contrastive derivative qualification failed"
   ],
   "scientific_seconds_at_start": 1301.6561053900514,
   "retained_reservation_seconds": 300,
-  "optimizer_attempts_consumed": 17,
+  "optimizer_attempts_consumed": 37,
   "optimizer_caps": {
     "stage_a": 32,
     "stage_b": 64,
     "incremental": 32,
-    "combined": 128
+    "combined": 160,
+    "contrastive_stage_a": 32
   },
   "optimizer_gate": "All updates forbidden until corresponding independent gates pass",
-  "next_action": "No further Stage A optimizer authorization remains for B. Preserve checkpoints; do not launch G4/shared learning. A new scientific design/authorization is required before further training.",
+  "next_action": "Stop: preserve contrastive Stage A result and G4 numerical failure",
   "artifact_directory": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission",
   "preserved_uncommitted_source_sha256": "da6d95ff35a960ebec87561c0371478cc157a07bc754afc79799f6b819b3e0a0",
-  "scientific_seconds": 2538.055762814998,
+  "scientific_seconds": 3299.6688971461845,
   "completion_matrix": {
     "G1": "PASS",
     "G2": "PASS",
@@ -45,12 +46,12 @@
   "evidence_manifest": "MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json",
   "thread_evidence": "MEMORILLA-LITE-THREAD-QUALIFICATION.json",
   "current_source_base_commit": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
-  "last_work_unit": "r3-final-checkpoint-audit",
-  "last_work_unit_status": "COMPLETED",
+  "last_work_unit": "cv1-g4-projected-r2",
+  "last_work_unit_status": "FAILED",
   "reserved_seconds": 300.0,
-  "available_seconds": 7961.944237185002,
+  "available_seconds": 7200.3311028538155,
   "optimizer_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/optimizer-ledger.json",
-  "last_receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/r3-final-checkpoint-audit/result.json",
+  "last_receipt": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-g4-projected-r2/result.json",
   "current_commit_before_publication": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
   "last_completed_action": "Final supervised checkpoint/Adam audit; accepted B 14 updates; 13 exact restart reproductions",
   "completed_optimizer_updates": 15,
@@ -61,13 +62,13 @@
     "stage_b_conditional": 64,
     "incremental_conditional": 32
   },
-  "remaining_scientific_seconds": 7961.944237185002,
+  "remaining_scientific_seconds": 7507.115932110639,
   "artifact_manifest": "MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json",
-  "current_git_commit": "7c0359b68987c71ef4a9ec01a88645d755ebbad4",
-  "remote_head_verified": null,
+  "current_git_commit": "d006d0afdc43323db5c7575a1adbcc12ef6d8580",
+  "remote_head_verified": "d006d0afdc43323db5c7575a1adbcc12ef6d8580",
   "working_tree_clean": false,
   "cpu_policy": "rolling_10s_max_1.05",
-  "active_blocker": "B margin remains below +0.1 after all 16 charged attempts",
+  "active_blocker": "G4 projected contrastive derivative qualification failed; do not launch Stage B",
   "B_attempts_remaining": 0,
   "learned_checkpoint": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/pending/stage-a-B-16/stage-a-B.pt",
   "learned_checkpoint_sha256": "4f5be141609fd54d34c61821bb70d0dcd160e097cafb039d1f6ac25e50f99dc3",
@@ -110,5 +111,30 @@
       "integrity_verified": true
     }
   },
-  "publication_status": "Awaiting commit and remote verification; see local publication-checkpoint.json for final state"
+  "publication_status": "Published and remote verified",
+  "experimental_processes": [],
+  "contrastive_namespace": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1",
+  "contrastive_last_unit": "cv1-A-03",
+  "contrastive_last_resource_state": "COMPLETED",
+  "contrastive_attempts": 20,
+  "contrastive_gate": "PASS",
+  "contrastive_attempt_counts": {
+    "A": 3,
+    "B": 17
+  },
+  "contrastive_checkpoints": {
+    "A": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-A-03/payload/memory.pt",
+      "sha256": "46093547c8178a326b326c12ce472feb9a73a50bf6b8d13411922d07b88f12e7"
+    },
+    "B": {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/cv1-B-17/payload/memory.pt",
+      "sha256": "ff1a8a754a44996b69837935d89668df42a5f81642bf877e0bb162b2f41af5b1"
+    }
+  },
+  "contrastive_g4": "FAIL",
+  "contrastive_g4_runs": [
+    "cv1-g4-projected",
+    "cv1-g4-projected-r2"
+  ]
 }
