@@ -5,6 +5,12 @@ one primal/tangent pair through one temporary FP32 decoder layer at a time.
 """
 from __future__ import annotations
 import copy
+import argparse
+import hashlib
+import json
+import os
+import time
+from pathlib import Path
 import torch
 from torch.autograd import forward_ad
 
@@ -65,3 +71,83 @@ def synthetic_forward_ad_regression():
     expected = (2 * x + torch.cos(x)) @ d
     assert torch.allclose(tangent, expected, rtol=1e-10, atol=1e-10)
     return {"passed": True, "tangent": float(tangent), "expected": float(expected)}
+
+
+def _sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def qualify_model(mode="reduced", point="projected_A"):
+    """Run one bounded model-backed native forward-AD qualification.
+
+    Reverse-mode is used only to create the comparison direction; the reported
+    independent derivative is produced by ``forward_ad`` in ``layerwise_dual``.
+    """
+    import sys
+    root = Path(__file__).resolve().parents[1]
+    sys.path.insert(0, str(root))
+    from experiments.lite_contrastive_worker import load_model, gradient
+    from experiments.lite008z_r3_qualification import objective_and_grad
+    from experiments.lite008n.layerwise_reference import masks, layer_call
+    from experiments.lite_g4_contrastive_projected import causal_prediction_slice, EXPECTED
+    from experiments.lite008z_gradient_gate import PROJ
+
+    outdir = Path.home()/'.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected'
+    cal = json.loads((outdir/'calibration.json').read_text())
+    vectors = [torch.tensor(v, dtype=torch.float32) for v in cal['vectors']]
+    m, prefix, _native, (a, b) = load_model()
+    proj = torch.load(PROJ, map_location='cpu', weights_only=True)
+    x = vectors[0 if point.endswith('A') else 1]
+    z = proj['eos'].float() + proj['W'].float() @ x
+    latent_hash = hashlib.sha256(z.numpy().tobytes()).hexdigest()
+    expected = EXPECTED[point]
+    if latent_hash != expected:
+        raise RuntimeError(f'{point} latent hash mismatch: {latent_hash} != {expected}')
+    correct = 'A' if point.endswith('A') else 'B'
+    ra = objective_and_grad(m, prefix, z, a)
+    rb = objective_and_grad(m, prefix, z, b)
+    reverse = gradient(ra['score'], rb['score'], ra['grad'][0, 0], rb['grad'][0, 0], correct)
+    direction = (reverse/reverse.norm()).detach()
+    depth = 2 if mode == 'reduced' else len(m.model.layers)
+    rows = []
+    start = time.monotonic()
+    for name, target in [('A', a), ('B', b)]:
+        hidden = torch.cat([z.view(1, 1, -1), prefix,
+                            m.get_input_embeddings()(target[None]).detach().float()], 1)
+        tangent = torch.zeros_like(hidden); tangent[:, 0, :] = direction
+        primal, tangent_out = layerwise_dual(m, hidden, tangent, masks, layer_call, depth)
+        norm = copy.deepcopy(m.model.norm).float()
+        weight = m.lm_head.weight.detach().float()
+        score, score_t = causal_score_tangent(primal, tangent_out, norm, weight, target, causal_prediction_slice)
+        rows.append({'candidate': name, 'score': float(score), 'forward_tangent': float(score_t),
+                     'prediction_length': len(target), 'depth': depth})
+        del hidden, tangent, primal, tangent_out, norm, weight
+    sa, sb = rows[0]['score'], rows[1]['score']
+    ta, tb = rows[0]['forward_tangent'], rows[1]['forward_tangent']
+    margin = sa-sb if correct == 'A' else sb-sa
+    margin_t = ta-tb if correct == 'A' else tb-ta
+    loss = float(torch.nn.functional.softplus(torch.tensor(-margin)))
+    loss_t = float(-torch.sigmoid(torch.tensor(-margin))*margin_t)
+    result = {'schema':'LITE-008-G4-NATIVE-FORWARD-AD-v1','status':'COMPLETED',
+              'mode':mode,'point':point,'latent_sha256':latent_hash,'projection_sha256':_sha(PROJ),
+              'direction':'reverse_mode_contrastive_gradient_normalized','reverse_gradient_norm':float(reverse.norm()),
+              'candidates':rows,'margin':margin,'margin_tangent':margin_t,'loss':loss,
+              'loss_tangent':loss_t,'elapsed_seconds':time.monotonic()-start,'optimizer_updates':0}
+    output = os.environ.get('MEMORILLA_WORK_OUTPUT')
+    if output:
+        p=Path(output); p.mkdir(parents=True, exist_ok=True); (p/'result.json').write_text(json.dumps(result,indent=2)+'\n')
+    print(json.dumps(result), flush=True)
+    return result
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--synthetic', action='store_true')
+    ap.add_argument('--mode', choices=['reduced', 'full'], default='reduced')
+    ap.add_argument('--point', choices=['projected_A', 'projected_B'], default='projected_A')
+    args = ap.parse_args()
+    torch.set_num_threads(1)
+    if args.synthetic:
+        print(json.dumps(synthetic_forward_ad_regression()))
+    else:
+        qualify_model(args.mode, args.point)
