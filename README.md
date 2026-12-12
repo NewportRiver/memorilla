@@ -151,7 +151,7 @@ B's objective decreased, but the correct margin remained negative after its auth
 | LITE-005 Retrieval baseline | Complete, corrected audit retained |
 | LITE-006 Neural memory architecture | Complete |
 | LITE-007 Associative memory training | LITE-007L executed; engineering audit and scientific report recorded |
-| LITE-008 Latent token injection | Native-EOS gradients qualified; Stage A failed authorized schedule; shared-memory qualification blocked |
+| LITE-008 Latent token injection | G4 PASS: exact operating points, full-depth native forward AD, backend equivalence, finite differences; Stage B blocked pending frozen manifest and parent-enforced worker |
 | LITE-009 Resource optimization | Scientific CPU-consumption monitoring qualified; production qualification pending |
 | LITE-010 Hierarchical scaling | Pending |
 | LITE-011 Cognitive evaluation | Pending |

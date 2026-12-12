@@ -1,0 +1,47 @@
+{
+  "schema": "LITE-008-G4-FINAL-DECISION-v1",
+  "status": "PASS",
+  "baseline": "a5a9d7801212a9da8a35241669a5b487e3882773",
+  "historical_failures_preserved": [
+    "original_stage_a_failure",
+    "historical_projected_gradient_failures",
+    "previous_jvp_rss_violation",
+    "batched_operating_point_discrepancy",
+    "reduced_forward_ad_parent_telemetry_rejection"
+  ],
+  "evidence": {
+    "operating_points": "PASS_EXACT_HISTORICAL",
+    "causal_objective": "PASS",
+    "reduced_depth_reference": "PASS_PARAMETER_AUTOGRAD_WORK_UNIT_PARENT_COMPLETED",
+    "full_depth_forward_ad_A": "PASS",
+    "full_depth_forward_ad_B": "PASS",
+    "attention_backend_equivalence": "PASS",
+    "memory_fd_seed_17": "PASS_PRIMARY_SCALES",
+    "parameter_autograd": "PASS",
+    "parameter_fd_seed_23": "PASS_PRIMARY_SCALES",
+    "training_basis": "PASS_CANONICAL_INDIVIDUAL_ENCODING",
+    "resource_compliance": "PASS_FOR_ACCEPTED_WORK_UNITS",
+    "accounting": "PASS_ACTIVE_LEDGER"
+  },
+  "receipts": [
+    "cv1-g4-calibration-individual-recovery-r2",
+    "cv1-g4-forward-ad-full-A-r1",
+    "cv1-g4-forward-ad-full-B-r1",
+    "cv1-g4-attention-backend-equivalence-r1",
+    "cv1-g4-memory-fd-individual-r2",
+    "cv1-g4-parameter-autograd-fd-individual-canonical-r2",
+    "cv1-g4-canonical-training-basis-r2"
+  ],
+  "rejected_receipts": [
+    "cv1-g4-forward-ad-reduced-A-r3: nonmonotonic CPU telemetry"
+  ],
+  "active_ledger": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008Z-update-ledger.json",
+  "active_ledger_sha256": "3a5342d314d405c540b186e7d0bd3d633f890f2478ca1fbcd90bbd7c3ccaf9af",
+  "scientific_ceiling_seconds": 10800.0,
+  "scientific_actual_seconds": 4092.707454999938,
+  "retained_reservation_seconds": 300.0,
+  "remaining_seconds": 6407.292545000062,
+  "optimizer_updates": 0,
+  "stage_b_started": false,
+  "next_action": "Recover or implement the already-authorized Stage B parent-enforced worker and frozen train/development manifest before any optimizer update"
+}

@@ -12,10 +12,10 @@ OUT=Path.home()/'.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corr
 def main():
  torch.set_num_threads(1)
  if torch.get_num_interop_threads()!=1:torch.set_num_interop_threads(1)
- m,pre,native,(a,b)=load_model();cal=json.loads((OUT/'calibration.json').read_text());p=torch.load(PROJ,map_location='cpu',weights_only=True);rows={}
- for name,x in [('projected_A',torch.tensor(cal['vectors'][0])),('projected_B',torch.tensor(cal['vectors'][1]))]:
-  c='A' if name.endswith('A') else 'B';W=p['W'].float();eos=p['eos'].float();z=eos+W@x;ra=objective_and_grad(m,pre,z,a);rb=objective_and_grad(m,pre,z,b);g=gradient(ra['score'],rb['score'],ra['grad'][0,0],rb['grad'][0,0],c);Q=torch.linalg.qr(torch.tensor([r['feature'] for r in json.loads((Path.home()/'.cache/memorilla-lite/LITE-008W-R2/features.json').read_text())['features'] if r['partition']=='teacher_training'][:8],dtype=torch.float64).T,mode='reduced').Q.float();u=Q.T@x
-  # Independent reduced-depth conventional autograd comparison.
+ m,pre,native,(a,b)=load_model();m.config._attn_implementation='eager';m.model.config._attn_implementation='eager';cal=json.loads((OUT/'recovered-individual.json').read_text());basis=json.loads((OUT/'training-basis-individual.json').read_text());Q=torch.tensor(basis['basis'],dtype=torch.float32);p=torch.load(PROJ,map_location='cpu',weights_only=True);rows={}
+ for name,x in [('projected_A',torch.tensor(cal['features']['individual'][0])),('projected_B',torch.tensor(cal['features']['individual'][1]))]:
+  c='A' if name.endswith('A') else 'B';W=p['W'].float();eos=p['eos'].float();z=eos+W@x;ra=objective_and_grad(m,pre,z,a);rb=objective_and_grad(m,pre,z,b);g=gradient(ra['score'],rb['score'],ra['grad'][0,0],rb['grad'][0,0],c);u=Q.T@x
+
   zleaf=z.detach().clone().requires_grad_(True);loss_z=full_objective(m,pre,zleaf,a,b,c,depth=2);gz=torch.autograd.grad(loss_z,zleaf)[0];D=torch.zeros((576,8),requires_grad=True);loss_d=full_objective(m,pre,eos+W@x+D@u,a,b,c,depth=2);gd2=torch.autograd.grad(loss_d,D)[0];auto=compare(torch.outer(gz,u),gd2)
   # Full-depth parameter direction uses the qualified full-depth memory gradient.
   gd=torch.outer(g,u);H=gd/gd.norm();fd=[]
