@@ -41,7 +41,11 @@ def layerwise_dual(m, hidden, tangent, masks_fn, layer_fn, depth=None):
 def causal_score_tangent(hidden, tangent, norm, output_weight, target, prediction_slice):
     """Score a complete candidate and its forward tangent with full vocab norm."""
     h = norm(hidden)
-    ht = torch.func.jvp(norm, (hidden,), (tangent,))[1]
+    with torch.no_grad(), forward_ad.dual_level():
+        dual = forward_ad.make_dual(hidden, tangent)
+        dual_norm = norm(dual)
+        _, ht = forward_ad.unpack_dual(dual_norm)
+        assert ht is not None
     sl = prediction_slice(h.shape[1], len(target))
     logits = torch.nn.functional.linear(h[:, sl, :], output_weight).float()
     logits_t = torch.nn.functional.linear(ht[:, sl, :], output_weight).float()
@@ -93,9 +97,16 @@ def qualify_model(mode="reduced", point="projected_A"):
     from experiments.lite008z_gradient_gate import PROJ
 
     outdir = Path.home()/'.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected'
-    cal = json.loads((outdir/'calibration.json').read_text())
-    vectors = [torch.tensor(v, dtype=torch.float32) for v in cal['vectors']]
+    sealed = outdir/'recovered-individual.json'
+    if not sealed.exists():
+        raise FileNotFoundError(f'sealed operating points missing: {sealed}')
+    cal = json.loads(sealed.read_text())
+    vectors = [torch.tensor(v, dtype=torch.float32) for v in cal['features']['individual']]
     m, prefix, _native, (a, b) = load_model()
+    # Native forward AD is unsupported by CPU flash SDPA; eager math attention is
+    # the authorized mathematically equivalent reference backend.
+    m.config._attn_implementation = 'eager'
+    m.model.config._attn_implementation = 'eager'
     proj = torch.load(PROJ, map_location='cpu', weights_only=True)
     x = vectors[0 if point.endswith('A') else 1]
     z = proj['eos'].float() + proj['W'].float() @ x
@@ -104,11 +115,17 @@ def qualify_model(mode="reduced", point="projected_A"):
     if latent_hash != expected:
         raise RuntimeError(f'{point} latent hash mismatch: {latent_hash} != {expected}')
     correct = 'A' if point.endswith('A') else 'B'
+    depth = 2 if mode == 'reduced' else len(m.model.layers)
+    if mode == 'reduced':
+        original_layers = m.model.layers
+        m.model.layers = torch.nn.ModuleList(list(original_layers[:depth]))
     ra = objective_and_grad(m, prefix, z, a)
     rb = objective_and_grad(m, prefix, z, b)
     reverse = gradient(ra['score'], rb['score'], ra['grad'][0, 0], rb['grad'][0, 0], correct)
+    reference_scores = {'A': float(ra['score']), 'B': float(rb['score'])}
+    if mode == 'reduced':
+        m.model.layers = original_layers
     direction = (reverse/reverse.norm()).detach()
-    depth = 2 if mode == 'reduced' else len(m.model.layers)
     rows = []
     start = time.monotonic()
     for name, target in [('A', a), ('B', b)]:
@@ -119,8 +136,10 @@ def qualify_model(mode="reduced", point="projected_A"):
         norm = copy.deepcopy(m.model.norm).float()
         weight = m.lm_head.weight.detach().float()
         score, score_t = causal_score_tangent(primal, tangent_out, norm, weight, target, causal_prediction_slice)
-        rows.append({'candidate': name, 'score': float(score), 'forward_tangent': float(score_t),
-                     'prediction_length': len(target), 'depth': depth})
+        score_error = abs(float(score)-reference_scores[name])
+        rows.append({'candidate': name, 'score': float(score), 'reference_score': reference_scores[name],
+                     'score_absolute_error': score_error, 'primal_passed': score_error <= 2e-5,
+                     'forward_tangent': float(score_t), 'prediction_length': len(target), 'depth': depth})
         del hidden, tangent, primal, tangent_out, norm, weight
     sa, sb = rows[0]['score'], rows[1]['score']
     ta, tb = rows[0]['forward_tangent'], rows[1]['forward_tangent']
@@ -128,15 +147,25 @@ def qualify_model(mode="reduced", point="projected_A"):
     margin_t = ta-tb if correct == 'A' else tb-ta
     loss = float(torch.nn.functional.softplus(torch.tensor(-margin)))
     loss_t = float(-torch.sigmoid(torch.tensor(-margin))*margin_t)
-    result = {'schema':'LITE-008-G4-NATIVE-FORWARD-AD-v1','status':'COMPLETED',
+    reverse_directional = float(reverse.double() @ direction.double())
+    forward_directional = loss_t
+    absolute_error = abs(forward_directional-reverse_directional)
+    relative_error = absolute_error/max(abs(reverse_directional),1e-30)
+    sign_agreement = abs(reverse_directional) <= 1e-4 or reverse_directional*forward_directional > 0
+    numerical_passed = (relative_error <= 0.001 or absolute_error <= 0.0001) and sign_agreement and all(r['primal_passed'] for r in rows)
+    result = {'schema':'LITE-008-G4-NATIVE-FORWARD-AD-v1','status':'COMPLETED' if numerical_passed else 'FAILED_NUMERICAL_ACCEPTANCE',
               'mode':mode,'point':point,'latent_sha256':latent_hash,'projection_sha256':_sha(PROJ),
-              'direction':'reverse_mode_contrastive_gradient_normalized','reverse_gradient_norm':float(reverse.norm()),
+              'direction':'reverse_mode_contrastive_gradient_normalized','reference_depth':depth,'forward_depth':depth,'reverse_gradient_norm':float(reverse.norm()),
               'candidates':rows,'margin':margin,'margin_tangent':margin_t,'loss':loss,
-              'loss_tangent':loss_t,'elapsed_seconds':time.monotonic()-start,'optimizer_updates':0}
+              'loss_tangent':loss_t,'reverse_directional':reverse_directional,'forward_directional':forward_directional,
+              'absolute_error':absolute_error,'relative_error':relative_error,'sign_agreement':sign_agreement,
+              'numerical_passed':numerical_passed,'elapsed_seconds':time.monotonic()-start,'optimizer_updates':0}
     output = os.environ.get('MEMORILLA_WORK_OUTPUT')
     if output:
         p=Path(output); p.mkdir(parents=True, exist_ok=True); (p/'result.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result), flush=True)
+    if not numerical_passed:
+        raise RuntimeError('forward/reverse numerical acceptance failed')
     return result
 
 

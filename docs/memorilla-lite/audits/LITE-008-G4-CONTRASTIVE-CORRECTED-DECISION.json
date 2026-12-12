@@ -19,5 +19,13 @@
   "native_forward_ad_synthetic": "PASS",
   "native_forward_ad_reduced_projected_A": "BLOCKED_OPERATING_POINT_HASH_MISMATCH",
   "observed_projected_A_hash": "89dc8cb208fbf465326ac78ad86954c63e8ac81c0b28cbf10ce9e1e511fc10ef",
-  "required_projected_A_hash": "1d977706c4db069697070d1137f45d06e0071700c544ec99230f5b6b527f0dc3"
+  "required_projected_A_hash": "1d977706c4db069697070d1137f45d06e0071700c544ec99230f5b6b527f0dc3",
+  "operating_point_recovery": "PASS_EXACT_HISTORICAL",
+  "projected_A_hash": "1d977706c4db069697070d1137f45d06e0071700c544ec99230f5b6b527f0dc3",
+  "projected_B_hash": "7341fbdd4a76a351e5e5186ceed605a62305641f850e129c46f721a2cacb4a27",
+  "full_depth_forward_ad_projected_A": "PASS_WORKER_NUMERICAL_PARENT_COMPLETED",
+  "full_depth_forward_ad_projected_B": "PASS_WORKER_NUMERICAL_PARENT_COMPLETED",
+  "parameter_verification": "INCOMPLETE_FOR_RECOVERED_OPERATING_POINTS",
+  "memory_space_fd_seed_17": "NOT_ESTABLISHED",
+  "g4_release": "BLOCKED_INCOMPLETE_MANDATORY_EVIDENCE"
 }

@@ -1,0 +1,75 @@
+{
+  "schema": "LITE-008-G4-OPERATING-POINT-RECOVERY-v1",
+  "status": "EXACT_HISTORICAL_RECOVERY",
+  "sealed_artifact": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/recovered-individual.json",
+  "texts": [
+    "The boat named Arven is painted bright blue.",
+    "The boat named Arven is painted bright green."
+  ],
+  "encoder_identity": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "artifact": "onnx/model_qint8_arm64.onnx",
+    "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+    "license": "Apache-2.0",
+    "dimension": 384,
+    "max_input_tokens": 128,
+    "runtime": "1.27.0",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "threads": 1,
+    "pooling": "attention-mask mean then L2 normalization"
+  },
+  "projection_sha256": "1d9d006799b8f80cfc52a15b489b7caa4d68525b2677fe5aadcd37af6ed6ed85",
+  "W_sha256": "94586e2b53279e03bdb8afdce9d51c53d432cc55a1eb4c443e1a861d778286fb",
+  "EOS_sha256": "ff9d038786de6f336822a5c4dd672356d0a63de46957e6d326413dfb4c736543",
+  "individual_feature_hashes": [
+    "ebead4d320369bffceef4c0628032c7a9bf27a9e6e79e910665d8bfe62c3b55b",
+    "a3cbb868a112b414f85e55fbf9ba043eccf541df3f3cf83f2419c4c03a09e59d"
+  ],
+  "batched_feature_hashes": [
+    "c5802a58b7107bd5ef535bdfa09f7e0cd8d5c865369d738466bb581170996baf",
+    "fcd42e86b6397ac1b26c50202f70996defb163146b24875ec8290937c46c232b"
+  ],
+  "individual_vs_batched": [
+    {
+      "max_abs": 0.017359696328639984,
+      "relative_l2": 0.11016692966222763,
+      "cosine": 0.9939318895339966,
+      "different_elements": 384
+    },
+    {
+      "max_abs": 0.017972072586417198,
+      "relative_l2": 0.10281137377023697,
+      "cosine": 0.9947150945663452,
+      "different_elements": 384
+    }
+  ],
+  "repeat_vs_individual": [
+    {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "different_elements": 0
+    },
+    {
+      "max_abs": 0.0,
+      "relative_l2": 0.0,
+      "cosine": 1.0,
+      "different_elements": 0
+    }
+  ],
+  "latent_hashes": {
+    "A": "1d977706c4db069697070d1137f45d06e0071700c544ec99230f5b6b527f0dc3",
+    "B": "7341fbdd4a76a351e5e5186ceed605a62305641f850e129c46f721a2cacb4a27"
+  },
+  "latent_norms_fp64": {
+    "A": 3.4454344900712477,
+    "B": 3.278347603685321
+  },
+  "historical_recovered": true,
+  "parent_work_units": [
+    "cv1-g4-calibration-individual-recovery-r2"
+  ]
+}
