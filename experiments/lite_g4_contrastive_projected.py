@@ -14,6 +14,15 @@ EXPECTED={'projected_A':'1d977706c4db069697070d1137f45d06e0071700c544ec99230f5b6
 def objective_forward(m,pre,z,a,b,c):
     ra=objective_and_grad(m,pre,z,a,need_grad=False);rb=objective_and_grad(m,pre,z,b,need_grad=False)
     return scalars(ra['score'],rb['score'],c)['contrastive_loss']
+def causal_prediction_slice(sequence_length, candidate_length):
+    """Return hidden positions that causally predict a T-token continuation.
+
+    The final hidden position is the prediction context for the token after the
+    sequence, not the hidden state for the final candidate token itself.
+    """
+    if candidate_length < 1 or sequence_length <= candidate_length:
+        raise ValueError('candidate must have a preceding prediction position')
+    return slice(sequence_length - candidate_length - 1, sequence_length - 1)
 def full_objective(m,pre,z,a,b,c,depth=None):
     # Differentiable forward path used only by official JVP/autograd checks.
     ea=m.get_input_embeddings();h=torch.cat([z.reshape(1,1,-1),pre,ea(a[None]).detach().float()],1);hb=torch.cat([z.reshape(1,1,-1),pre,ea(b[None]).detach().float()],1)
@@ -23,7 +32,10 @@ def full_objective(m,pre,z,a,b,c,depth=None):
         for original in m.model.layers[:depth]:
             x=layer_call(copy.deepcopy(original).float(),x,mask,pi,p,pe)
         norm=copy.deepcopy(m.model.norm).float();w=m.lm_head.weight.detach().float();return norm(x)
-    ha,hb=run(h),run(hb);w=m.lm_head.weight.detach().float();lga=torch.log_softmax(torch.nn.functional.linear(ha,w),-1)[0,-len(a):];lgb=torch.log_softmax(torch.nn.functional.linear(hb,w),-1)[0,-len(b):];la=lga[torch.arange(len(a)),a].sum();lb=lgb[torch.arange(len(b)),b].sum();return torch.nn.functional.softplus((lb-la) if c=='A' else (la-lb))
+    ha,hb=run(h),run(hb);w=m.lm_head.weight.detach().float();
+    sa=causal_prediction_slice(ha.shape[1],len(a)); sb=causal_prediction_slice(hb.shape[1],len(b))
+    lga=torch.log_softmax(torch.nn.functional.linear(ha[:,sa,:],w),-1);lgb=torch.log_softmax(torch.nn.functional.linear(hb[:,sb,:],w),-1)
+    la=lga[0,torch.arange(len(a)),a].sum();lb=lgb[0,torch.arange(len(b)),b].sum();return torch.nn.functional.softplus((lb-la) if c=='A' else (la-lb))
 def fd_rows(m,pre,z,a,b,c,d,gradient_value,space):
  rows=[]
  for eps in [.003,.01,.0003,.001]:

@@ -1,0 +1,93 @@
+{
+  "authorization_history": {
+    "reported_g4_pre_correction_actual_seconds": 3299.668897,
+    "reported_g4_pre_correction_reservation_seconds": 300,
+    "reported_pre_correction_conservative_remaining_seconds": 7200.331103,
+    "reported_prior_ceiling_seconds": 10800
+  },
+  "baseline": "2f7ab1bbed65a3936efa1ea70ca2b5fa7592c23d",
+  "conservative_policy": {
+    "no_budget_increase": true,
+    "no_refund": true,
+    "reservation_remains_outstanding": true,
+    "scientific_execution_authorized": false
+  },
+  "historical_ledger": {
+    "actual_seconds": 1301.6561053900514,
+    "computed_remaining_seconds": 1998.3438946099486,
+    "limit_seconds": 3600,
+    "reserved_seconds": 300.0
+  },
+  "optimizer_attempts": {
+    "checkpoint_reported": 37,
+    "contrastive_optimizer_ledger": 20,
+    "historical_optimizer_ledger": 17
+  },
+  "schema": "LITE-008-G4-SCIENTIFIC-LEDGER-RECONCILIATION-v1",
+  "source_correction": {
+    "causal_reference_updated": true,
+    "forward_mode_native_ad": "NOT_IMPLEMENTED_OR_QUALIFIED",
+    "stage_b_started": false
+  },
+  "sources": [
+    {
+      "bytes": 478,
+      "path": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008-G4-CONTRASTIVE-CORRECTED-DECISION.json",
+      "sha256": "790b04807e2252971c126d8df7a16a1e802467e2f39c570683f769947793db92",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 2417,
+      "path": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008-G4-CONTRASTIVE-SOURCE-CORRECTION.md",
+      "sha256": "3efcd3ab5a09dbb253b01d5574d36f131efd8f16d9021a2ab9530bc7410281c9",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 6320,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/historical-ledger.json",
+      "sha256": "a3e8b6f8c04f7dbcc1995cc7a5011fb947459bbd3bf9ab4774e3412c4952ff29",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 6132,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/mission-checkpoint.json",
+      "sha256": "660316d9655fba29f61e56b03aa5a44f31b735dfd92c8e47c7932b6057f1ae71",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 5382,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/optimizer-ledger.json",
+      "sha256": "16a05203e1094e911e21060610955646a1e672b4c2dab1c99aa6781b5335fa03",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 18597,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/optimizer-ledger.json",
+      "sha256": "7538a1e4a3929b26f337bec6f07a71ed45aeecae965b86da62e1c8569193e17e",
+      "status": "PRESENT"
+    },
+    {
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/corrected-result.json",
+      "status": "MISSING"
+    },
+    {
+      "bytes": 2677,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/memory-fd.json",
+      "sha256": "1a7293bc85183e2e09d1829068496251a0c8592e20a37ad5bdd62ff53038f369",
+      "status": "PRESENT"
+    },
+    {
+      "bytes": 3099,
+      "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/parameter-autograd-fd.json",
+      "sha256": "5611a5c07c26325d862000a77796f88c7f842c358917c1cef2484bb1f5a17af7",
+      "status": "PRESENT"
+    }
+  ],
+  "status": "UNRESOLVED_BLOCKED",
+  "unresolved_discrepancies": [
+    "Historical cache ledger has a 3600-second ceiling and 1301.6561053900514 actual seconds, while mission checkpoint/reporting records a later 10800-second ceiling and incompatible cumulative totals.",
+    "Corrected G4 receipt and parent-supervisor cumulative accounting do not yet provide a single hash-linked chronological ledger sufficient to derive current allowance without double-counting risk.",
+    "Effective available allowance is therefore not increased or used for model execution.",
+    "The corrected-result raw receipt is absent from the current cache path if reported only through repository summaries."
+  ]
+}
