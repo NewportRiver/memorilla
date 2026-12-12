@@ -26,7 +26,7 @@
   "schema": "LITE-008-G4-SCIENTIFIC-LEDGER-RECONCILIATION-v1",
   "source_correction": {
     "causal_reference_updated": true,
-    "forward_mode_native_ad": "NOT_IMPLEMENTED_OR_QUALIFIED",
+    "forward_mode_native_ad": "IMPLEMENTED_SOURCE_ONLY_NOT_SCIENTIFICALLY_QUALIFIED",
     "stage_b_started": false
   },
   "sources": [
@@ -81,6 +81,12 @@
       "path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/parameter-autograd-fd.json",
       "sha256": "5611a5c07c26325d862000a77796f88c7f842c358917c1cef2484bb1f5a17af7",
       "status": "PRESENT"
+    },
+    {
+      "bytes": 2930,
+      "path": "/data/data/com.termux/files/home/memorilla-lite-workspace/experiments/lite_g4_forward_ad.py",
+      "sha256": "11fa110a5d28d8daa9ad618dfdb05b9f1f28e1f51c95f0e234c0eeeb0b0138d1",
+      "status": "PRESENT"
     }
   ],
   "status": "UNRESOLVED_BLOCKED",
@@ -88,6 +94,7 @@
     "Historical cache ledger has a 3600-second ceiling and 1301.6561053900514 actual seconds, while mission checkpoint/reporting records a later 10800-second ceiling and incompatible cumulative totals.",
     "Corrected G4 receipt and parent-supervisor cumulative accounting do not yet provide a single hash-linked chronological ledger sufficient to derive current allowance without double-counting risk.",
     "Effective available allowance is therefore not increased or used for model execution.",
-    "The corrected-result raw receipt is absent from the current cache path if reported only through repository summaries."
+    "The corrected-result raw receipt is absent from the current cache path if reported only through repository summaries.",
+    "Native forward-AD worker is now implemented and synthetic-qualified, but actual decoder reduced/full-depth execution remains unexecuted pending ledger reconciliation and resource-supervised qualification."
   ]
 }
