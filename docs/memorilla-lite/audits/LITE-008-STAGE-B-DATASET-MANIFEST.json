@@ -1,0 +1,2030 @@
+{
+  "schema": "LITE-008-STAGE-B-DATASET-MANIFEST-v1",
+  "status": "FROZEN_STAGE_B_AUTHORIZED",
+  "historical_manifest": "LITE-008Z-DATASET-MANIFEST.json",
+  "historical_manifest_sha256": "6ad0ea68fdd737f38ccc92c2e22fa80a9dccdbb4c978dd6ad52e0c1b19180da0",
+  "g4_final_decision": "LITE-008-G4-FINAL-DECISION.json",
+  "owner_authorization": "user authorization received in current mission instruction",
+  "basis_provenance": "LITE-008-STAGE-B-BASIS-PROVENANCE.json",
+  "required_counts": {
+    "training_pairs": 4,
+    "independent_development_pairs": 4,
+    "orientations_per_pair": 2
+  },
+  "calibration_pair": {
+    "id": "z_calibration_arven",
+    "evidence_a": "The boat named Arven is painted blue.",
+    "evidence_b": "The boat named Arven is painted green.",
+    "query": "What color is the boat named Arven?",
+    "candidates": [
+      "blue",
+      "green"
+    ],
+    "query_entity": "Arven",
+    "relationship": "painted_color"
+  },
+  "partitions": {
+    "training": [
+      "stageb_train_00",
+      "stageb_train_01",
+      "stageb_train_02",
+      "stageb_train_03"
+    ],
+    "independent_development": [
+      "stageb_dev_00",
+      "stageb_dev_01",
+      "stageb_dev_02",
+      "stageb_dev_03"
+    ]
+  },
+  "rows": [
+    {
+      "id": "stageb_train_00",
+      "source_id": "stageb_train_luma",
+      "entity": "stageb_train_luma",
+      "partition": "training",
+      "query": "What material is the statue named Luma made from?",
+      "evidence_a": "The statue named Luma is made from bronze.",
+      "evidence_b": "The statue named Luma is made from marble.",
+      "answer_a": "bronze",
+      "answer_b": "marble",
+      "relation": "material",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              17974
+            ],
+            "incorrect": [
+              18540
+            ],
+            "correct_positions": [
+              29
+            ],
+            "incorrect_positions": [
+              29
+            ]
+          },
+          "b": {
+            "correct": [
+              18540
+            ],
+            "incorrect": [
+              17974
+            ],
+            "correct_positions": [
+              29
+            ],
+            "incorrect_positions": [
+              29
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "596e059ff1c1d97183adbb71cdd218c591dd031802f08a7d1cf856fb97ed1c20",
+        "b": "9fe84d2ee5de0caa2eaa0d0af21f7eb644695ac77cd729867cc41031e0a12824"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: The statue named Luma is made from bronze.\nQuestion: What material is the statue named Luma made from?\nAnswer:",
+            "prompt_sha256": "ee9f89c207c5e714010d41926ed7593fb5e7ae84d33f878e7441aa2a4494ec5f",
+            "correct_answer": "bronze",
+            "incorrect_answer": "marble",
+            "correct": {
+              "logprob": -2.913665771484375,
+              "token_ids": [
+                17974
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                15311,
+                3365,
+                450,
+                13613,
+                314,
+                1135,
+                429,
+                17974,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                15311,
+                3365,
+                450,
+                13613,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -8.288665771484375,
+              "token_ids": [
+                18540
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                15311,
+                3365,
+                450,
+                13613,
+                314,
+                1135,
+                429,
+                17974,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                15311,
+                3365,
+                450,
+                13613,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "margin": 5.375,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: The statue named Luma is made from marble.\nQuestion: What material is the statue named Luma made from?\nAnswer:",
+            "prompt_sha256": "cbf74270d3269785475bbaacffc54515f9cbf18ffbc8ee685d83d84260cff757",
+            "correct_answer": "marble",
+            "incorrect_answer": "bronze",
+            "correct": {
+              "logprob": -1.814778447151184,
+              "token_ids": [
+                18540
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                15311,
+                3365,
+                450,
+                13613,
+                314,
+                1135,
+                429,
+                18540,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                15311,
+                3365,
+                450,
+                13613,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -7.0022783279418945,
+              "token_ids": [
+                17974
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                15311,
+                3365,
+                450,
+                13613,
+                314,
+                1135,
+                429,
+                18540,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                15311,
+                3365,
+                450,
+                13613,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "margin": 5.1874998807907104,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.36180776357650757,
+          "u_finite": true,
+          "feature_hash": "596e059ff1c1d97183adbb71cdd218c591dd031802f08a7d1cf856fb97ed1c20"
+        },
+        "b": {
+          "u_norm": 0.5434456467628479,
+          "u_finite": true,
+          "feature_hash": "9fe84d2ee5de0caa2eaa0d0af21f7eb644695ac77cd729867cc41031e0a12824"
+        }
+      }
+    },
+    {
+      "id": "stageb_train_01",
+      "source_id": "stageb_train_orin",
+      "entity": "stageb_train_orin",
+      "partition": "training",
+      "query": "Where is the observatory named Orin located?",
+      "evidence_a": "The observatory named Orin is located in Helsinki.",
+      "evidence_b": "The observatory named Orin is located in Nairobi.",
+      "answer_a": "Helsinki",
+      "answer_b": "Nairobi",
+      "relation": "location",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              42398
+            ],
+            "incorrect": [
+              44710
+            ],
+            "correct_positions": [
+              27
+            ],
+            "incorrect_positions": [
+              27
+            ]
+          },
+          "b": {
+            "correct": [
+              44710
+            ],
+            "incorrect": [
+              42398
+            ],
+            "correct_positions": [
+              27
+            ],
+            "incorrect_positions": [
+              27
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "3ed682cc1377605b76f2fcb437fff8b75d01f29b5642fb5854bb0903baa1bc6b",
+        "b": "380d0250092a7500e5019b1f8f1ad435779a3e2971f245c6c274c10ee64a2327"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: The observatory named Orin is located in Helsinki.\nQuestion: Where is the observatory named Orin located?\nAnswer:",
+            "prompt_sha256": "9b0149544bef58c7d4d6975c9f0c82a4b38fceda95d9ae6ba4f0716c66e68eb3",
+            "correct_answer": "Helsinki",
+            "incorrect_answer": "Nairobi",
+            "correct": {
+              "logprob": -5.099375247955322,
+              "token_ids": [
+                42398
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                32987,
+                3365,
+                1816,
+                254,
+                314,
+                3807,
+                281,
+                42398,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                314,
+                260,
+                32987,
+                3365,
+                1816,
+                254,
+                3807,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -14.374765396118164,
+              "token_ids": [
+                44710
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                32987,
+                3365,
+                1816,
+                254,
+                314,
+                3807,
+                281,
+                42398,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                314,
+                260,
+                32987,
+                3365,
+                1816,
+                254,
+                3807,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "margin": 9.275390148162842,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: The observatory named Orin is located in Nairobi.\nQuestion: Where is the observatory named Orin located?\nAnswer:",
+            "prompt_sha256": "8862c89979dc7bc8ccf84b2f6703bb0334948ebec9f7bdba650bcbdef017edc6",
+            "correct_answer": "Nairobi",
+            "incorrect_answer": "Helsinki",
+            "correct": {
+              "logprob": -4.237523555755615,
+              "token_ids": [
+                44710
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                32987,
+                3365,
+                1816,
+                254,
+                314,
+                3807,
+                281,
+                44710,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                314,
+                260,
+                32987,
+                3365,
+                1816,
+                254,
+                3807,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -13.557835578918457,
+              "token_ids": [
+                42398
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                32987,
+                3365,
+                1816,
+                254,
+                314,
+                3807,
+                281,
+                44710,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                314,
+                260,
+                32987,
+                3365,
+                1816,
+                254,
+                3807,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "margin": 9.320312023162842,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.24651794135570526,
+          "u_finite": true,
+          "feature_hash": "3ed682cc1377605b76f2fcb437fff8b75d01f29b5642fb5854bb0903baa1bc6b"
+        },
+        "b": {
+          "u_norm": 0.23842544853687286,
+          "u_finite": true,
+          "feature_hash": "380d0250092a7500e5019b1f8f1ad435779a3e2971f245c6c274c10ee64a2327"
+        }
+      }
+    },
+    {
+      "id": "stageb_train_02",
+      "source_id": "stageb_train_sela",
+      "entity": "stageb_train_sela",
+      "partition": "training",
+      "query": "What is the occupation of Sela?",
+      "evidence_a": "Sela works as a sculptor.",
+      "evidence_b": "Sela works as a pilot.",
+      "answer_a": "sculptor",
+      "answer_b": "pilot",
+      "relation": "occupation",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              36099
+            ],
+            "incorrect": [
+              10657
+            ],
+            "correct_positions": [
+              23
+            ],
+            "incorrect_positions": [
+              23
+            ]
+          },
+          "b": {
+            "correct": [
+              10657
+            ],
+            "incorrect": [
+              36099
+            ],
+            "correct_positions": [
+              23
+            ],
+            "incorrect_positions": [
+              23
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "e5e09b9c0e01aa902639c81e0570fba8fa8b274a389c5b9f1e81f0775f86e8c5",
+        "b": "8b16400950151302f55e40a29e3a9a5986cba84e482519309f2d1912efd6b2b1"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: Sela works as a sculptor.\nQuestion: What is the occupation of Sela?\nAnswer:",
+            "prompt_sha256": "934425d4cc0c9e6be71613a9cf205b7b195029f6ba4016fc5f85baa0aa689785",
+            "correct_answer": "sculptor",
+            "incorrect_answer": "pilot",
+            "correct": {
+              "logprob": -5.161721706390381,
+              "token_ids": [
+                36099
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                334,
+                10945,
+                1806,
+                347,
+                253,
+                36099,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                334,
+                10945,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -17.41172218322754,
+              "token_ids": [
+                10657
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                334,
+                10945,
+                1806,
+                347,
+                253,
+                36099,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                334,
+                10945,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "margin": 12.250000476837158,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: Sela works as a pilot.\nQuestion: What is the occupation of Sela?\nAnswer:",
+            "prompt_sha256": "f71f3a47504ad5e33234ae3749096eb6b7c476fc5324114297c52378ecc0c8a8",
+            "correct_answer": "pilot",
+            "incorrect_answer": "sculptor",
+            "correct": {
+              "logprob": -5.844473361968994,
+              "token_ids": [
+                10657
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                334,
+                10945,
+                1806,
+                347,
+                253,
+                10657,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                334,
+                10945,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -15.360098838806152,
+              "token_ids": [
+                36099
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                334,
+                10945,
+                1806,
+                347,
+                253,
+                10657,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                334,
+                10945,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "margin": 9.515625476837158,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.2080763578414917,
+          "u_finite": true,
+          "feature_hash": "e5e09b9c0e01aa902639c81e0570fba8fa8b274a389c5b9f1e81f0775f86e8c5"
+        },
+        "b": {
+          "u_norm": 0.09999196231365204,
+          "u_finite": true,
+          "feature_hash": "8b16400950151302f55e40a29e3a9a5986cba84e482519309f2d1912efd6b2b1"
+        }
+      }
+    },
+    {
+      "id": "stageb_train_03",
+      "source_id": "stageb_train_varo",
+      "entity": "stageb_train_varo",
+      "partition": "training",
+      "query": "Who owns the vessel named Varo?",
+      "evidence_a": "The vessel named Varo is owned by Meridian.",
+      "evidence_b": "The vessel named Varo is owned by Northstar.",
+      "answer_a": "Meridian",
+      "answer_b": "Northstar",
+      "relation": "ownership",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              8700,
+              22812
+            ],
+            "incorrect": [
+              2601,
+              16079
+            ],
+            "correct_positions": [
+              27,
+              28
+            ],
+            "incorrect_positions": [
+              27,
+              28
+            ]
+          },
+          "b": {
+            "correct": [
+              2601,
+              16079
+            ],
+            "incorrect": [
+              8700,
+              22812
+            ],
+            "correct_positions": [
+              27,
+              28
+            ],
+            "incorrect_positions": [
+              27,
+              28
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "3ca213df22e7794b2dcd1e6f6ea655684b7bd458c80e1f52529fe1692fb6b9f0",
+        "b": "d54c238665dd98870a0da1e88b6d22eeedc8ec60ccaa01ceb481a7f0f6ba5786"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: The vessel named Varo is owned by Meridian.\nQuestion: Who owns the vessel named Varo?\nAnswer:",
+            "prompt_sha256": "5639b922617740a76ca7db98aa691c21e6d9b08525d74eb8f386c51c87a51a7e",
+            "correct_answer": "Meridian",
+            "incorrect_answer": "Northstar",
+            "correct": {
+              "logprob": -1.0793130352394655,
+              "token_ids": [
+                8700,
+                22812
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                10364,
+                3365,
+                18379,
+                95,
+                314,
+                9394,
+                411,
+                8700,
+                22812,
+                30,
+                198,
+                17872,
+                42,
+                6244,
+                22247,
+                260,
+                10364,
+                3365,
+                18379,
+                95,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27,
+                28
+              ],
+              "sequence_length": 29,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -13.24219036102295,
+              "token_ids": [
+                2601,
+                16079
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                10364,
+                3365,
+                18379,
+                95,
+                314,
+                9394,
+                411,
+                8700,
+                22812,
+                30,
+                198,
+                17872,
+                42,
+                6244,
+                22247,
+                260,
+                10364,
+                3365,
+                18379,
+                95,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27,
+                28
+              ],
+              "sequence_length": 29,
+              "finite": true
+            },
+            "margin": 12.162877325783484,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: The vessel named Varo is owned by Northstar.\nQuestion: Who owns the vessel named Varo?\nAnswer:",
+            "prompt_sha256": "4daa68f7cb5c37522187ef2d2903a8aa9499f43c936b4a908af1e3de7515b195",
+            "correct_answer": "Northstar",
+            "incorrect_answer": "Meridian",
+            "correct": {
+              "logprob": -1.4271932616829872,
+              "token_ids": [
+                2601,
+                16079
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                10364,
+                3365,
+                18379,
+                95,
+                314,
+                9394,
+                411,
+                2601,
+                16079,
+                30,
+                198,
+                17872,
+                42,
+                6244,
+                22247,
+                260,
+                10364,
+                3365,
+                18379,
+                95,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27,
+                28
+              ],
+              "sequence_length": 29,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -9.740804195404053,
+              "token_ids": [
+                8700,
+                22812
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                10364,
+                3365,
+                18379,
+                95,
+                314,
+                9394,
+                411,
+                2601,
+                16079,
+                30,
+                198,
+                17872,
+                42,
+                6244,
+                22247,
+                260,
+                10364,
+                3365,
+                18379,
+                95,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27,
+                28
+              ],
+              "sequence_length": 29,
+              "finite": true
+            },
+            "margin": 8.313610933721066,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.17172914743423462,
+          "u_finite": true,
+          "feature_hash": "3ca213df22e7794b2dcd1e6f6ea655684b7bd458c80e1f52529fe1692fb6b9f0"
+        },
+        "b": {
+          "u_norm": 0.09107064455747604,
+          "u_finite": true,
+          "feature_hash": "d54c238665dd98870a0da1e88b6d22eeedc8ec60ccaa01ceb481a7f0f6ba5786"
+        }
+      }
+    },
+    {
+      "id": "stageb_dev_00",
+      "source_id": "stageb_dev_nera",
+      "entity": "stageb_dev_nera",
+      "partition": "independent_development",
+      "query": "What color is the banner named Nera?",
+      "evidence_a": "The banner named Nera is colored crimson.",
+      "evidence_b": "The banner named Nera is colored golden.",
+      "answer_a": "crimson",
+      "answer_b": "golden",
+      "relation": "color",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              6294,
+              2034
+            ],
+            "incorrect": [
+              10908
+            ],
+            "correct_positions": [
+              27,
+              28
+            ],
+            "incorrect_positions": [
+              27
+            ]
+          },
+          "b": {
+            "correct": [
+              10908
+            ],
+            "incorrect": [
+              6294,
+              2034
+            ],
+            "correct_positions": [
+              26
+            ],
+            "incorrect_positions": [
+              26,
+              27
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "b08685c95768b1759d66f66f4c285e161547479222bf2a147f73ab5402319c47",
+        "b": "80d7816df6afd1f565f93d15bf08944ff7a98eae8257bd56fd28a223fb8f32d2"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: The banner named Nera is colored crimson.\nQuestion: What color is the banner named Nera?\nAnswer:",
+            "prompt_sha256": "fb7b982d5176416f5618cad276c1636343e5523d481635f64924dda571b04285",
+            "correct_answer": "crimson",
+            "incorrect_answer": "golden",
+            "correct": {
+              "logprob": -6.917849857825786,
+              "token_ids": [
+                6294,
+                2034
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                29749,
+                3365,
+                442,
+                4101,
+                314,
+                10967,
+                6294,
+                2034,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                2380,
+                314,
+                260,
+                29749,
+                3365,
+                442,
+                4101,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27,
+                28
+              ],
+              "sequence_length": 29,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -9.894806861877441,
+              "token_ids": [
+                10908
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                29749,
+                3365,
+                442,
+                4101,
+                314,
+                10967,
+                6294,
+                2034,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                2380,
+                314,
+                260,
+                29749,
+                3365,
+                442,
+                4101,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "margin": 2.9769570040516555,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: The banner named Nera is colored golden.\nQuestion: What color is the banner named Nera?\nAnswer:",
+            "prompt_sha256": "4a9ad7fb18a6f576bd40c19af64fe7534305ffe06999817906044fe39accb55b",
+            "correct_answer": "golden",
+            "incorrect_answer": "crimson",
+            "correct": {
+              "logprob": -5.920313358306885,
+              "token_ids": [
+                10908
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                29749,
+                3365,
+                442,
+                4101,
+                314,
+                10967,
+                10908,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                2380,
+                314,
+                260,
+                29749,
+                3365,
+                442,
+                4101,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                26
+              ],
+              "sequence_length": 27,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -12.743489738553762,
+              "token_ids": [
+                6294,
+                2034
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                29749,
+                3365,
+                442,
+                4101,
+                314,
+                10967,
+                10908,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                2380,
+                314,
+                260,
+                29749,
+                3365,
+                442,
+                4101,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                26,
+                27
+              ],
+              "sequence_length": 28,
+              "finite": true
+            },
+            "margin": 6.823176380246878,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.3319075107574463,
+          "u_finite": true,
+          "feature_hash": "b08685c95768b1759d66f66f4c285e161547479222bf2a147f73ab5402319c47"
+        },
+        "b": {
+          "u_norm": 0.3215619921684265,
+          "u_finite": true,
+          "feature_hash": "80d7816df6afd1f565f93d15bf08944ff7a98eae8257bd56fd28a223fb8f32d2"
+        }
+      }
+    },
+    {
+      "id": "stageb_dev_01",
+      "source_id": "stageb_dev_rilo",
+      "entity": "stageb_dev_rilo",
+      "partition": "independent_development",
+      "query": "What is the occupation of Rilo?",
+      "evidence_a": "Rilo works as a singer.",
+      "evidence_b": "Rilo works as a farmer.",
+      "answer_a": "singer",
+      "answer_b": "farmer",
+      "relation": "occupation",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              24078
+            ],
+            "incorrect": [
+              13497
+            ],
+            "correct_positions": [
+              23
+            ],
+            "incorrect_positions": [
+              23
+            ]
+          },
+          "b": {
+            "correct": [
+              13497
+            ],
+            "incorrect": [
+              24078
+            ],
+            "correct_positions": [
+              23
+            ],
+            "incorrect_positions": [
+              23
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "192bb6832b3e2d6cf364e4d8fca18992235cc927ee65a7a354c4f4deb419945e",
+        "b": "21cb98db9f66dfcb154f91d5cba3b1f2eb8b1c6657f7cc3e863fc8bacdd619dc"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: Rilo works as a singer.\nQuestion: What is the occupation of Rilo?\nAnswer:",
+            "prompt_sha256": "75affc5148235c281d61b157dd91a0e1bfd6e3c7ffd840f5255d89b9a3959086",
+            "correct_answer": "singer",
+            "incorrect_answer": "farmer",
+            "correct": {
+              "logprob": -5.5099196434021,
+              "token_ids": [
+                24078
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                428,
+                34437,
+                1806,
+                347,
+                253,
+                24078,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                428,
+                34437,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -11.447420120239258,
+              "token_ids": [
+                13497
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                428,
+                34437,
+                1806,
+                347,
+                253,
+                24078,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                428,
+                34437,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "margin": 5.937500476837158,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: Rilo works as a farmer.\nQuestion: What is the occupation of Rilo?\nAnswer:",
+            "prompt_sha256": "98b8f38a165e6b008c117921b127420895483dbfb24e13ea3abba7baa7cb10a7",
+            "correct_answer": "farmer",
+            "incorrect_answer": "singer",
+            "correct": {
+              "logprob": -4.7768964767456055,
+              "token_ids": [
+                13497
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                428,
+                34437,
+                1806,
+                347,
+                253,
+                13497,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                428,
+                34437,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -13.683146476745605,
+              "token_ids": [
+                24078
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                428,
+                34437,
+                1806,
+                347,
+                253,
+                13497,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                314,
+                260,
+                11976,
+                282,
+                428,
+                34437,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                23
+              ],
+              "sequence_length": 24,
+              "finite": true
+            },
+            "margin": 8.90625,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.15198828279972076,
+          "u_finite": true,
+          "feature_hash": "192bb6832b3e2d6cf364e4d8fca18992235cc927ee65a7a354c4f4deb419945e"
+        },
+        "b": {
+          "u_norm": 0.16439466178417206,
+          "u_finite": true,
+          "feature_hash": "21cb98db9f66dfcb154f91d5cba3b1f2eb8b1c6657f7cc3e863fc8bacdd619dc"
+        }
+      }
+    },
+    {
+      "id": "stageb_dev_02",
+      "source_id": "stageb_dev_elin",
+      "entity": "stageb_dev_elin",
+      "partition": "independent_development",
+      "query": "Where does Elin keep the atlas?",
+      "evidence_a": "Elin keeps the atlas in Kyoto.",
+      "evidence_b": "Elin keeps the atlas in Quito.",
+      "answer_a": "Kyoto",
+      "answer_b": "Quito",
+      "relation": "location",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              28995
+            ],
+            "incorrect": [
+              3069,
+              16844
+            ],
+            "correct_positions": [
+              24
+            ],
+            "incorrect_positions": [
+              24,
+              25
+            ]
+          },
+          "b": {
+            "correct": [
+              3069,
+              16844
+            ],
+            "incorrect": [
+              28995
+            ],
+            "correct_positions": [
+              25,
+              26
+            ],
+            "incorrect_positions": [
+              25
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "d8fbde38e04a47468b43a743e19be80e9248269251568a66967a812813beec48",
+        "b": "1094d5259de607b24a01c5fd2b9c89ff35ae4f4e6220a34762b06637fbea00e5"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: Elin keeps the atlas in Kyoto.\nQuestion: Where does Elin keep the atlas?\nAnswer:",
+            "prompt_sha256": "b42fa7cefdf293eddb90cc2bc335e496db9bf678128e3fbe97e100059da9ce2f",
+            "correct_answer": "Kyoto",
+            "incorrect_answer": "Quito",
+            "correct": {
+              "logprob": -4.964035511016846,
+              "token_ids": [
+                28995
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                3906,
+                254,
+                8211,
+                260,
+                36568,
+                281,
+                28995,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                1072,
+                3906,
+                254,
+                1446,
+                260,
+                36568,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                24
+              ],
+              "sequence_length": 25,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -15.156298637390137,
+              "token_ids": [
+                3069,
+                16844
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                3906,
+                254,
+                8211,
+                260,
+                36568,
+                281,
+                28995,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                1072,
+                3906,
+                254,
+                1446,
+                260,
+                36568,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                24,
+                25
+              ],
+              "sequence_length": 26,
+              "finite": true
+            },
+            "margin": 10.192263126373291,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: Elin keeps the atlas in Quito.\nQuestion: Where does Elin keep the atlas?\nAnswer:",
+            "prompt_sha256": "87b095116a7daddae75a18ee96a94e882244a1fcf131b7e0f4ef7899dc11f8f6",
+            "correct_answer": "Quito",
+            "incorrect_answer": "Kyoto",
+            "correct": {
+              "logprob": -2.768243722617626,
+              "token_ids": [
+                3069,
+                16844
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                3906,
+                254,
+                8211,
+                260,
+                36568,
+                281,
+                3069,
+                16844,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                1072,
+                3906,
+                254,
+                1446,
+                260,
+                36568,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                25,
+                26
+              ],
+              "sequence_length": 27,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -13.305096626281738,
+              "token_ids": [
+                28995
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                3906,
+                254,
+                8211,
+                260,
+                36568,
+                281,
+                3069,
+                16844,
+                30,
+                198,
+                17872,
+                42,
+                7655,
+                1072,
+                3906,
+                254,
+                1446,
+                260,
+                36568,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                25
+              ],
+              "sequence_length": 26,
+              "finite": true
+            },
+            "margin": 10.536852903664112,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.1438485085964203,
+          "u_finite": true,
+          "feature_hash": "d8fbde38e04a47468b43a743e19be80e9248269251568a66967a812813beec48"
+        },
+        "b": {
+          "u_norm": 0.16526925563812256,
+          "u_finite": true,
+          "feature_hash": "1094d5259de607b24a01c5fd2b9c89ff35ae4f4e6220a34762b06637fbea00e5"
+        }
+      }
+    },
+    {
+      "id": "stageb_dev_03",
+      "source_id": "stageb_dev_tarin",
+      "entity": "stageb_dev_tarin",
+      "partition": "independent_development",
+      "query": "What material is the tool named Tarin made from?",
+      "evidence_a": "The tool named Tarin is made from copper.",
+      "evidence_b": "The tool named Tarin is made from silver.",
+      "answer_a": "copper",
+      "answer_b": "silver",
+      "relation": "material",
+      "candidate_token_ids": {
+        "ordinary_text": {
+          "a": {
+            "correct": [
+              8548
+            ],
+            "incorrect": [
+              8499
+            ],
+            "correct_positions": [
+              29
+            ],
+            "incorrect_positions": [
+              29
+            ]
+          },
+          "b": {
+            "correct": [
+              8499
+            ],
+            "incorrect": [
+              8548
+            ],
+            "correct_positions": [
+              29
+            ],
+            "incorrect_positions": [
+              29
+            ]
+          }
+        }
+      },
+      "feature_hashes": {
+        "a": "3ab98190a54719bf3143ff415cd9e7e71a94c769c94a3ae571cf5812c62dd910",
+        "b": "81ca04d296cc2f11d152564934eca9485d2924527da39a8cbca7184d12faeb13"
+      },
+      "text_competence": {
+        "status": "PASS",
+        "results": [
+          {
+            "orientation": "a",
+            "prompt": "Evidence: The tool named Tarin is made from copper.\nQuestion: What material is the tool named Tarin made from?\nAnswer:",
+            "prompt_sha256": "346944c1678372179dd9cb317c4d4b428f34f7f6659151aac228778b5a710ddc",
+            "correct_answer": "copper",
+            "incorrect_answer": "silver",
+            "correct": {
+              "logprob": -4.838197708129883,
+              "token_ids": [
+                8548
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                1763,
+                3365,
+                312,
+                17992,
+                314,
+                1135,
+                429,
+                8548,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                1763,
+                3365,
+                312,
+                17992,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -8.275697708129883,
+              "token_ids": [
+                8499
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                1763,
+                3365,
+                312,
+                17992,
+                314,
+                1135,
+                429,
+                8548,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                1763,
+                3365,
+                312,
+                17992,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "margin": 3.4375,
+            "passed": true
+          },
+          {
+            "orientation": "b",
+            "prompt": "Evidence: The tool named Tarin is made from silver.\nQuestion: What material is the tool named Tarin made from?\nAnswer:",
+            "prompt_sha256": "b30754fc7ce213ba14426e14051587d36d67594afca1918423334b664bc5f4cc",
+            "correct_answer": "silver",
+            "incorrect_answer": "copper",
+            "correct": {
+              "logprob": -4.548365592956543,
+              "token_ids": [
+                8499
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                1763,
+                3365,
+                312,
+                17992,
+                314,
+                1135,
+                429,
+                8499,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                1763,
+                3365,
+                312,
+                17992,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "incorrect": {
+              "logprob": -7.579615592956543,
+              "token_ids": [
+                8548
+              ],
+              "prefix_token_ids": [
+                33619,
+                42,
+                378,
+                1763,
+                3365,
+                312,
+                17992,
+                314,
+                1135,
+                429,
+                8499,
+                30,
+                198,
+                17872,
+                42,
+                1812,
+                1376,
+                314,
+                260,
+                1763,
+                3365,
+                312,
+                17992,
+                1135,
+                429,
+                47,
+                198,
+                21350,
+                42
+              ],
+              "positions": [
+                29
+              ],
+              "sequence_length": 30,
+              "finite": true
+            },
+            "margin": 3.03125,
+            "passed": true
+          }
+        ]
+      },
+      "historical_overlap_status": "prospectively authored; overlap audit pending",
+      "projected_feature": {
+        "a": {
+          "u_norm": 0.21283455193042755,
+          "u_finite": true,
+          "feature_hash": "3ab98190a54719bf3143ff415cd9e7e71a94c769c94a3ae571cf5812c62dd910"
+        },
+        "b": {
+          "u_norm": 0.2800814211368561,
+          "u_finite": true,
+          "feature_hash": "81ca04d296cc2f11d152564934eca9485d2924527da39a8cbca7184d12faeb13"
+        }
+      }
+    }
+  ],
+  "frozen_acceptance_criteria": {
+    "training_pairs": 4,
+    "independent_development_pairs": 4,
+    "orientations_total": 16,
+    "ordinary_text_both_orientations": true,
+    "finite_scores": true,
+    "protected_holdout_accessed": false,
+    "basis_unchanged": true
+  },
+  "rejections": [],
+  "freeze_blocker": "Text competence and contextual candidate tokenization have not yet been prospectively executed for these exact records; no optimizer update authorized.",
+  "qualification_artifact": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008-STAGE-B-QUALIFICATION.json",
+  "qualification_artifact_sha256": "8165994a6caa615f6c3d86cb369318c9a3cab9df5effd274dfec5cc69f97fb9e",
+  "auxiliary_basis_construction": {
+    "partition": "AUXILIARY_TRAINING_BASIS_ONLY",
+    "records": [
+      "wtrain_00",
+      "wtrain_01",
+      "wtrain_02",
+      "wtrain_03",
+      "wtrain_04",
+      "wtrain_05"
+    ],
+    "count": 6,
+    "basis_sha256": "697ed63a542e24461dd8340f51948094252ba695051115b8c93f7b0c77990c06",
+    "not_optimizer_training": true,
+    "not_independent_development": true
+  },
+  "partition_overlap_audit": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008-STAGE-B-PARTITION-OVERLAP-AUDIT.json",
+  "partition_overlap_audit_sha256": "b05e785c7e89294541442932200042fabab6735a917462b5f0304197df690c92",
+  "ordinary_text_competence": "PASS all 8 pairs, both orientations, finite complete continuation scores",
+  "dataset_checksum": "9520292345db0b0b131f68460ae2a1fc8f6a109115f6e33c00e7ec3e70974d3d"
+}

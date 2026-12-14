@@ -1,0 +1,33 @@
+{
+  "schema": "LITE-008-STAGE-B-PARTITION-OVERLAP-AUDIT-v1",
+  "status": "PASS",
+  "auxiliary_basis_records": [
+    "wtrain_00",
+    "wtrain_01",
+    "wtrain_02",
+    "wtrain_03",
+    "wtrain_04",
+    "wtrain_05"
+  ],
+  "auxiliary_partition": "AUXILIARY_TRAINING_BASIS_ONLY",
+  "training_ids": [
+    "stageb_train_00",
+    "stageb_train_01",
+    "stageb_train_02",
+    "stageb_train_03"
+  ],
+  "independent_ids": [
+    "stageb_dev_00",
+    "stageb_dev_01",
+    "stageb_dev_02",
+    "stageb_dev_03"
+  ],
+  "exact_text_overlaps": [],
+  "material_paraphrase_review": "PASS \u2014 prospective entities, queries, evidence, and factual associations are newly authored; relation/answer vocabulary overlap is explicitly permitted and recorded.",
+  "historical_sources_checked": [
+    "LITE-008Z-DATASET-MANIFEST.json",
+    "LITE-008W-R2-DATASET-MANIFEST.json"
+  ],
+  "protected_final_holdout_accessed": false,
+  "optimizer_updates": 0
+}

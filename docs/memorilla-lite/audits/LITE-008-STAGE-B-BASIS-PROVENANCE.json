@@ -1,0 +1,72 @@
+{
+  "schema": "LITE-008-STAGE-B-BASIS-PROVENANCE-v1",
+  "status": "ACCEPTED_AUXILIARY_TRAINING_BASIS_ONLY",
+  "basis_path": "/data/data/com.termux/files/home/.cache/memorilla-lite/standalone-mission/contrastive-v1/g4-corrected/training-basis-individual.json",
+  "basis_sha256": "926239f72c53a5f31eefcb3b9e0ebe3ebf991b149965844ada74201d8931868c",
+  "required_basis_sha256": "697ed63a542e24461dd8340f51948094252ba695051115b8c93f7b0c77990c06",
+  "source_manifest": "/data/data/com.termux/files/home/.cache/memorilla-lite/LITE-008W-R2/features.json",
+  "source_manifest_sha256": "378a3a8c8215deb3fcd73ad5fd11826ab543bb133afea2395a155b86508e1890",
+  "records": [
+    "wtrain_00",
+    "wtrain_00",
+    "wtrain_01",
+    "wtrain_01",
+    "wtrain_02",
+    "wtrain_02",
+    "wtrain_03",
+    "wtrain_03",
+    "wtrain_04",
+    "wtrain_04",
+    "wtrain_05",
+    "wtrain_05"
+  ],
+  "unique_records": [
+    "wtrain_00",
+    "wtrain_01",
+    "wtrain_02",
+    "wtrain_03",
+    "wtrain_04",
+    "wtrain_05"
+  ],
+  "source_partition": "teacher_training",
+  "basis_contribution_eligible": true,
+  "independent_development_contributed": false,
+  "feature_mode": "individual",
+  "encoder_identity": {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "artifact": "onnx/model_qint8_arm64.onnx",
+    "sha256": "4278337fd0ff3c68bfb6291042cad8ab363e1d9fbc43dcb499fe91c871902474",
+    "license": "Apache-2.0",
+    "dimension": 384,
+    "max_input_tokens": 128,
+    "runtime": "1.27.0",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "threads": 1,
+    "pooling": "attention-mask mean then L2 normalization"
+  },
+  "numerical_rank": 12,
+  "selected_rank": 8,
+  "orthogonality_error_fp64": 8.881784197001252e-16,
+  "feature_hashes": [
+    "c0fec2a10750c575f3e9bc7a5a62710a94d60d3fe69f776514e56b22451c1114",
+    "fc98f6b921ea64b31b95efebd35c89fa8606df3e801933132ab65c42a9a5744d",
+    "a52b46e8a982e2bd5afe2760d7a74c496feca9d6874cbd74c8192c88cc69a43b",
+    "8eb6f021767492f1cdc1dbdb97888c293ec8c91d47ee9c940c3bed46e6a884c1",
+    "c5ffe6d9d541b42c0c5464c06f338b667c2505657a9ad741bfab6c444e5b7480",
+    "7ad5aecd8fb60173007d0d42152eac1000f4612d44802515d3de03384a9604a7",
+    "fbec17136bf5589dfff8a9d03a8360df6b15f23e85c0af8dfb8e6ead5205142b",
+    "0b7d4b41ea1e3caaffa7ed28cad7465f0d75e727001f4e19cc2826e55c0e5477",
+    "7b639092b47afbc77ae0cd32c4cc86e8c13f143563be6492a99f6beafd8cbbdb",
+    "6bda64e8408d351027203bd07077c6709f75a41cca7ed5755b5970df470dc552",
+    "01a864974bc01681392c5da45d999d9669455cbe59c174550fd1c52c1f76a86c",
+    "95980d35a384d41418e82fe4d67d8c27f096bce627b709da25cd730f6e2b1291"
+  ],
+  "historical_manifest_identity": "6ad0ea68fdd737f38ccc92c2e22fa80a9dccdbb4c978dd6ad52e0c1b19180da0",
+  "compatibility_note": "Basis provenance is training-only, but its source records are not the successor four-pair manifest; compatibility must be established by the prospective qualification record.",
+  "partition_audit": "/data/data/com.termux/files/home/memorilla-lite-workspace/docs/memorilla-lite/audits/LITE-008-STAGE-B-PARTITION-OVERLAP-AUDIT.json",
+  "partition_audit_sha256": "b05e785c7e89294541442932200042fabab6735a917462b5f0304197df690c92",
+  "basis_compatibility": "ACCEPTED_WITH_SEPARATE_AUXILIARY_PARTITION"
+}
