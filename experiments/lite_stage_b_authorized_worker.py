@@ -19,7 +19,8 @@ def load():
  qual=json.loads((ROOT/'docs/memorilla-lite/audits/LITE-008-STAGE-B-QUALIFICATION.json').read_text())
  features=qual['features']
  for row in man['rows']:
-  if row['id']+'_a' in features: row['feature_vector']=features[row['id']+'_a']['feature']
+  if row['id']+'_a' in features:
+   row['feature_vectors']={'a':features[row['id']+'_a']['feature'],'b':features[row['id']+'_b']['feature']}
  return man,basis
 
 def main():
@@ -33,7 +34,7 @@ def main():
   state=verify_checkpoint(args.checkpoint,manifest_sha,basis['basis_sha256']); D=state['D'].float().requires_grad_(True); opt=torch.optim.Adam([D],lr=0.01); opt.load_state_dict(state['optimizer']); predecessor=sha(args.checkpoint)
  tok=AutoTokenizer.from_pretrained(str(MODEL),local_files_only=True,use_fast=True); model=AutoModelForCausalLM.from_pretrained(str(MODEL),local_files_only=True,use_safetensors=True,torch_dtype=torch.bfloat16,low_cpu_mem_usage=True); model.requires_grad_(False); model.eval(); model.config.use_cache=False; emb=model.get_input_embeddings()
  qids=tok.apply_chat_template([{'role':'user','content':row['query']}],add_generation_prompt=True,return_tensors='pt'); prefix=emb(qids).detach().float(); a=torch.tensor(tok(' '+row['answer_a'],add_special_tokens=False)['input_ids']); b=torch.tensor(tok(' '+row['answer_b'],add_special_tokens=False)['input_ids'])
- feature=torch.tensor(row['feature_vector'],dtype=torch.float32); z=latent_slot(eos,W,Q,feature,D); res=combined(model,prefix,z,a,b,args.orientation.upper()); gz=res['gradient'][0,0].detach(); gd=parameter_gradient(gz,Q,feature); pre={'objective':res['objective'],'margin':res['margin'],'gradient_z_norm':float(gz.norm()),'gradient_D_norm':float(gd.norm()),'D_norm':float(D.norm()),'optimizer_step':args.step-1}
+ feature=torch.tensor(row['feature_vectors'][args.orientation],dtype=torch.float32); z=latent_slot(eos,W,Q,feature,D); res=combined(model,prefix,z,a,b,args.orientation.upper()); gz=res['gradient'][0,0].detach(); gd=parameter_gradient(gz,Q,feature); pre={'objective':res['objective'],'margin':res['margin'],'gradient_z_norm':float(gz.norm()),'gradient_D_norm':float(gd.norm()),'D_norm':float(D.norm()),'optimizer_step':args.step-1}
  if not args.zero_update:
   D.grad=gd; torch.nn.utils.clip_grad_norm_([D],1.0); opt.step(); opt.zero_grad(set_to_none=True)
  z2=latent_slot(eos,W,Q,feature,D); post=combined(model,prefix,z2,a,b,args.orientation.upper()); payload=checkpoint_payload(D,opt.state_dict(),args.step if not args.zero_update else 0,manifest_sha,basis['basis_sha256'],basis['encoder_identity'],{'model':str(MODEL)},{'path':str(PROJ),'sha256':sha(PROJ)},predecessor,'stage-b-worker',0); payload['metrics']={'record':args.record,'orientation':args.orientation,'pre':pre,'post':{'objective':post['objective'],'margin':post['margin'],'D_norm':float(D.norm()),'z_displacement':float((z2-(eos+W@feature)).norm())},'zero_update':args.zero_update}; atomic_torch(args.output,payload); print(json.dumps(payload['metrics']))
