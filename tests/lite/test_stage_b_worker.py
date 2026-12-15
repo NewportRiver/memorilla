@@ -1,6 +1,13 @@
 import pytest
 import torch
 from experiments.lite_stage_b_worker import parameter_gradient,latent_slot,zero_D,checkpoint_payload,verify_checkpoint,atomic_torch,authorize_training_record
+from experiments.lite_stage_b_authorized_worker import contrastive,contrastive_from_scores
+
+def test_contrastive_only_contract():
+ loss, coeff=contrastive_from_scores(-20.078943252563477,-19.244903564453125)
+ assert abs(loss-1.1947106)<1e-5
+ assert coeff<0
+ assert abs(loss-(-(-20.078943252563477)))>1.0
 
 def test_gradient_outer_product():
  g=torch.arange(576,dtype=torch.float32); Q=torch.arange(384*8,dtype=torch.float32).reshape(384,8); x=torch.arange(384,dtype=torch.float32)
