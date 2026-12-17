@@ -1,0 +1,18 @@
+{
+  "schema": "LITE-008-STAGE-B-OPTIMIZER-PROTOCOL-v1",
+  "optimizer": "Adam",
+  "learning_rate": 0.01,
+  "betas": [0.9, 0.999],
+  "eps": 1e-08,
+  "gradient_clip_norm": 1.0,
+  "D_shape": [576, 8],
+  "max_stage_b_charged_attempts": 64,
+  "max_combined_historical_optimizer_attempts": 160,
+  "balanced_schedule": ["stageb_train_00:a", "stageb_train_00:b", "stageb_train_01:a", "stageb_train_01:b", "stageb_train_02:a", "stageb_train_02:b", "stageb_train_03:a", "stageb_train_03:b"],
+  "effective_memory_displacement": {"per_update_max": 2.0, "cumulative_max": 8.0},
+  "numerical_rejection": ["nonfinite_tensor", "nonfinite_optimizer_state", "sequence_overflow", "artifact_identity_mismatch", "predecessor_mismatch", "authorization_mismatch"],
+  "checkpoint_acceptance": ["resource_accepted", "finite_D", "finite_optimizer_state", "expected_predecessor", "expected_step", "effective_displacement_within_limits"],
+  "mandatory_evaluation_reserve_attempts": 8,
+  "stopping_rule": "complete balanced schedule; stop early only on frozen numerical rejection or allowance reservation failure",
+  "source": "training-only corrected Stage B zero-update receipt stage-b-zero-update-r2"
+}

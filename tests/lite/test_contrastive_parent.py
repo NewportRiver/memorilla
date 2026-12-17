@@ -39,9 +39,9 @@ class ParentTests(unittest.TestCase):
  def test_authoritative_gradient_matches_synthetic_autograd(self):
   ga=torch.tensor([2.,-1.,.5]);gb=torch.tensor([-.25,3.,1.]);z=torch.tensor([.4,-.2,.7],requires_grad=True);a=z@ga;b=z@gb
   loss=torch.nn.functional.softplus(b-a);ref=torch.autograd.grad(loss,z)[0]
-  self.assertTrue(torch.allclose(gradient(float(a),float(b),ga,gb,'A'),ref))
+  self.assertTrue(torch.allclose(gradient(float(a.detach()),float(b.detach()),ga,gb,'A'),ref))
   z2=torch.tensor([.4,-.2,.7],requires_grad=True);a2=z2@ga;b2=z2@gb;loss_b=torch.nn.functional.softplus(a2-b2);ref_b=torch.autograd.grad(loss_b,z2)[0]
-  self.assertTrue(torch.allclose(gradient(float(a2),float(b2),ga,gb,'B'),ref_b))
+  self.assertTrue(torch.allclose(gradient(float(a2.detach()),float(b2.detach()),ga,gb,'B'),ref_b))
  def test_rejects_historical_nll_contamination_and_half_coefficient(self):
   ga=torch.tensor([2.,1.]);gb=torch.tensor([-.5,3.]);a,b=2.,-1.
   got=gradient(a,b,ga,gb,'A');correct=-torch.sigmoid(torch.tensor(-(a-b)))*(ga-gb)

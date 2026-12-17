@@ -4,7 +4,7 @@ from pathlib import Path
 import torch
 ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from experiments.lite_stage_b_worker import latent_slot, parameter_gradient, zero_D, atomic_torch, checkpoint_payload, verify_checkpoint
-from memorilla_lite_runtime import DECODER as MODEL, PROJECTION as PROJ, DECODER_REVISION, DECODER_HASHES, BASIS, MANIFEST
+from memorilla_lite_runtime import DECODER as MODEL, PROJECTION as PROJ, DECODER_REVISION, DECODER_HASHES, BASIS, MANIFEST, OPTIMIZER_PROTOCOL
 
 def contrastive_from_scores(score_correct, score_incorrect):
  margin=score_correct-score_incorrect
@@ -61,17 +61,24 @@ def main():
  if not args.zero_update:
   if not args.authorization: raise PermissionError('charged Stage B execution requires parent authorization')
   auth=json.loads(Path(args.authorization).read_text())
-  required={'attempt_id','work_unit_id','record','orientation','expected_optimizer_step','expected_predecessor_checkpoint','manifest_sha256','optimizer_config','output'}
+  required={'attempt_id','work_unit_id','record','orientation','expected_optimizer_step','expected_predecessor_checkpoint','manifest_sha256','optimizer_config','output','transaction_path'}
   if not required.issubset(auth): raise PermissionError('incomplete parent authorization')
   if auth['record']!=args.record or auth['orientation']!=args.orientation or auth['expected_optimizer_step']!=args.step: raise PermissionError('stale authorization binding')
   if str(Path(auth['output']).resolve())!=str(Path(args.output).resolve()): raise PermissionError('unauthorized output location')
+  tx=json.loads(Path(auth['transaction_path']).read_text())
+  if tx.get('attempt_id') != auth['attempt_id'] or tx.get('state') != 'RUNNING': raise PermissionError('reservation is not active')
+  if tx.get('authorization_consumed'): raise PermissionError('authorization already consumed')
+  if auth['manifest_sha256'] != tx.get('manifest_sha256') or auth['optimizer_protocol_sha256'] != tx.get('optimizer_protocol_sha256'): raise PermissionError('authorization identity mismatch')
  man,basis=load(); row=next(r for r in man['rows'] if r['id']==args.record)
  if row['partition']!='training': raise PermissionError('Stage B worker accepts training records only')
  manifest_sha=hashlib.sha256((ROOT/MANIFEST).read_bytes()).hexdigest()
- Q=torch.tensor(basis['basis'],dtype=torch.float32); p=torch.load(PROJ,map_location='cpu',weights_only=True); W=p['W'].float(); eos=p['eos'].float(); D=zero_D(); opt=torch.optim.Adam([D],lr=0.01)
+ protocol=json.loads((ROOT/OPTIMIZER_PROTOCOL).read_text())
+ protocol_sha=hashlib.sha256((ROOT/OPTIMIZER_PROTOCOL).read_bytes()).hexdigest()
+ if not args.zero_update and auth['optimizer_protocol_sha256'] != protocol_sha: raise PermissionError('optimizer protocol mismatch')
+ Q=torch.tensor(basis['basis'],dtype=torch.float32); p=torch.load(PROJ,map_location='cpu',weights_only=True); W=p['W'].float(); eos=p['eos'].float(); D=zero_D(); opt=torch.optim.Adam([D],lr=protocol['learning_rate'],betas=tuple(protocol['betas']),eps=protocol['eps'])
  predecessor='GENESIS_ZERO_D'
  if args.checkpoint:
-  state=verify_checkpoint(args.checkpoint,manifest_sha,basis['basis_sha256']); D=state['D'].float().requires_grad_(True); opt=torch.optim.Adam([D],lr=0.01); opt.load_state_dict(state['optimizer']); predecessor=sha(args.checkpoint)
+  state=verify_checkpoint(args.checkpoint,manifest_sha,basis['basis_sha256']); D=state['D'].float().requires_grad_(True); opt=torch.optim.Adam([D],lr=protocol['learning_rate'],betas=tuple(protocol['betas']),eps=protocol['eps']); opt.load_state_dict(state['optimizer']); predecessor=sha(args.checkpoint)
  tok=AutoTokenizer.from_pretrained(str(MODEL),local_files_only=True,use_fast=True); model=AutoModelForCausalLM.from_pretrained(str(MODEL),local_files_only=True,use_safetensors=True,torch_dtype=torch.bfloat16,low_cpu_mem_usage=True); model.requires_grad_(False); model.eval(); model.config.use_cache=False; emb=model.get_input_embeddings()
  # Consume and verify the frozen contextual contract; never re-tokenize standalone answers.
  qids=torch.tensor(row['latent_memory_context']['prefix_token_ids'],dtype=torch.long).unsqueeze(0)
@@ -87,6 +94,6 @@ def main():
  if 1 + qids.shape[1] + a.numel() > 64 or 1 + qids.shape[1] + b.numel() > 64: raise ValueError('latent sequence exceeds maximum sequence length')
  feature=torch.tensor(row['feature_vectors'][args.orientation],dtype=torch.float32); z=latent_slot(eos,W,Q,feature,D); res=contrastive(model,prefix,z,a,b,args.orientation.upper()); gz=res['gradient'].detach(); gd=parameter_gradient(gz,Q,feature); pre={'loss':res['loss'],'margin':res['margin'],'score_correct':res['score_correct'],'score_incorrect':res['score_incorrect'],'gradient_z_norm':float(gz.norm()),'gradient_D_norm':float(gd.norm()),'D_norm':float(D.norm()),'optimizer_step':args.step-1}
  if not args.zero_update:
-  D.grad=gd; torch.nn.utils.clip_grad_norm_([D],1.0); opt.step(); opt.zero_grad(set_to_none=True)
+  D.grad=gd; torch.nn.utils.clip_grad_norm_([D],protocol['gradient_clip_norm']); opt.step(); opt.zero_grad(set_to_none=True)
  z2=latent_slot(eos,W,Q,feature,D); post=contrastive(model,prefix,z2,a,b,args.orientation.upper(),need_grad=False); payload=checkpoint_payload(D,opt.state_dict(),args.step if not args.zero_update else 0,manifest_sha,basis['basis_sha256'],basis['encoder_identity'],{'model':str(MODEL)},{'path':str(PROJ),'sha256':sha(PROJ)},predecessor,'stage-b-worker',0); payload['metrics']={'record':args.record,'orientation':args.orientation,'pre':pre,'post':{'loss':post['loss'],'margin':post['margin'],'score_correct':post['score_correct'],'score_incorrect':post['score_incorrect'],'D_norm':float(D.norm()),'z_displacement':float((z2-(eos+W@feature)).norm())},'zero_update':args.zero_update}; atomic_torch(args.output,payload); print(json.dumps(payload['metrics']))
 if __name__=='__main__': main()
