@@ -1,4 +1,8 @@
 <!-- G4-CONTRASTIVE-STATUS -->
+## Stage B runtime recovery — December 17, 2026
+
+The qualified LITE-008D-R4 interpreter and LITE-008Y Instruct decoder were recovered and verified by revision and SHA-256. A metadata-only latent-memory manifest now separates query-only contextual prefixes from ordinary-text evidence prompts. The corrected latent zero-update receipt reproduces the accepted Stage B objective and records zero optimizer updates. Charged shared-memory learning remains gated on parent-issued reservation and promotion infrastructure.
+
 ## December 9 contrastive continuation
 
 The new contrastive Stage A calibration-pair demonstration passed: fresh native-EOS A and B embeddings achieved their required margins and absolute-probability baselines. Original Stage A G3 remains FAIL and closed. G4 projected-memory numerical qualification then failed its frozen full-depth finite-difference gate at both projected operating points; shared Stage B learning was not launched. The mission remains incomplete.
