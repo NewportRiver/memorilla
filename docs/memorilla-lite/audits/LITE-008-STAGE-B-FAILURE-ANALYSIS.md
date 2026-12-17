@@ -25,7 +25,7 @@ The evaluation artifact is:
 
 ## Existing evaluation measurements
 
-Each row reports baseline margin (zero D), learned margin, change, baseline loss, learned loss, absolute correct-continuation probability, and preference. A positive margin is a correct preference; a negative margin is incorrect. No ties were counted as correct.
+Each row reports baseline margin (zero D), learned margin, change, baseline loss, learned loss, absolute correct-continuation probability, and preference. A positive margin is a correct preference; a negative margin is incorrect. No ties were counted as correct. In every pair, orientation A's correct continuation was the first answer and orientation B's correct continuation was the second answer: train_00 `bronze`/`marble`, train_01 `Helsinki`/`Nairobi`, train_02 `sculptor`/`pilot`, train_03 `Meridian`/`Northstar`, dev_00 `crimson`/`golden`, dev_01 `singer`/`farmer`, dev_02 `Kyoto`/`Quito`, and dev_03 `copper`/`silver`. The corresponding incorrect continuation is the other member of each pair.
 
 | Record | Partition | Orientation | Baseline margin | Learned margin | Change | Baseline loss | Learned loss | P(correct) | Preference |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---|
