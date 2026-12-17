@@ -3,14 +3,15 @@ import copy,io,json,math,os,sys,time,itertools
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
 import torch
-from experiments.lite008z_r3_qualification import objective_and_grad
-from experiments.lite008n.layerwise_reference import masks,layer_call,fp_components
-from experiments.lite008z_gradient_gate import MODEL,PROJ,EXPECTED_MODEL,EXPECTED_PROJ,sha
-from experiments.lite008x_r2_supervisor import atomic_json
-from experiments.lite008w.work_units import atomic_torch
-from experiments.lite_checkpoint_integrity import verified_bytes
-from experiments import lite008z_r4_instruct_autograd as reference
-reference.masks=masks;reference.layer_call=layer_call;reference.fp_components=fp_components
+
+MODEL=Path.home()/'.cache/memorilla-lite/LITE-008Z-R3/model'
+PROJ=Path.home()/'.cache/memorilla-lite/LITE-008W-R3/projection_selected.pt'
+EXPECTED_MODEL=''
+EXPECTED_PROJ=''
+def sha(path):
+ import hashlib
+ h=hashlib.sha256(); h.update(Path(path).read_bytes()); return h.hexdigest()
+# Optional model/runtime dependencies are imported only by execution paths.
 O=Path.home()/'.cache/memorilla-lite/standalone-mission';N=O/'contrastive-v1'
 ALPHAS=[.12,.06,.03,.015,.0075,.003]
 def scalars(a,b,c):
@@ -21,6 +22,7 @@ def gradient(a,b,ga,gb,c):
  margin=a-b if c=='A' else b-a
  return -torch.sigmoid(torch.tensor(-margin))*(ga-gb if c=='A' else gb-ga)
 def pair(m,pre,z,targets,c,grad=True):
+ from experiments.lite008z_r3_qualification import objective_and_grad
  with torch.autograd.set_multithreading_enabled(False):
   r=[objective_and_grad(m,pre,z,t,need_grad=grad) for t in targets]
  out=scalars(r[0]['score'],r[1]['score'],c)
@@ -28,6 +30,7 @@ def pair(m,pre,z,targets,c,grad=True):
  return out
 
 def token_component(m,pre,z,target,index):
+ from experiments.lite008n.layerwise_reference import masks,layer_call
  """Same qualified layerwise VJP, selecting exactly one causal score position."""
  x=torch.cat([z.view(1,1,-1),pre,m.get_input_embeddings()(target[None]).detach().float()],1)
  assert x.shape[1]<=64
@@ -63,6 +66,7 @@ def synthetic():
 
 def load_model():
  from transformers import AutoTokenizer,AutoModelForCausalLM
+ from experiments.lite008n.layerwise_reference import masks,layer_call,fp_components
  assert json.loads((MODEL/'download-complete.json').read_text())['revision']==EXPECTED_MODEL and sha(PROJ)==EXPECTED_PROJ
  t=AutoTokenizer.from_pretrained(str(MODEL),local_files_only=True)
  m=AutoModelForCausalLM.from_pretrained(str(MODEL),local_files_only=True,torch_dtype=torch.bfloat16,low_cpu_mem_usage=True);m.requires_grad_(False);m.eval();m.config.use_cache=False
@@ -73,6 +77,8 @@ def load_model():
  e=m.get_input_embeddings();return m,e(ids).detach().float(),e(torch.tensor([t.eos_token_id])).detach().float().reshape(576),targets
 
 def decompose(m,pre,z,targets,payload):
+ from experiments.lite008z_r3_qualification import objective_and_grad
+ from experiments.lite008n.layerwise_reference import masks,layer_call,fp_components
  with torch.autograd.set_multithreading_enabled(False):complete=[objective_and_grad(m,pre,z,t) for t in targets]
  parts=[[token_component(m,pre,z,t,i) for i in [0,1]] for t in targets]
  ga,gb=[r['grad'][0,0] for r in complete];a,b=[r['score'] for r in complete];new=gradient(a,b,ga,gb,'B');old=-gb+.5*new
