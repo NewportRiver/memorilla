@@ -1,0 +1,34 @@
+{
+  "schema": "LITE-008-STAGE-B-FAILURE-DIAGNOSTICS-v1",
+  "decision": "FAIL_SCIENTIFIC_ACCEPTANCE",
+  "accepted_updates": 8,
+  "charged_attempts": 12,
+  "training_complete_reversals": 1,
+  "independent_development_complete_reversals": 0,
+  "checkpoint_sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
+  "projected_feature_rank": 8,
+  "projected_training_condition_number": 212.7649561222027,
+  "projected_training_singular_values": [0.6730,0.3555,0.1610,0.1404,0.0745,0.0536,0.0399,0.0032],
+  "retained_energy_min": 0.0083,
+  "retained_energy_max": 0.2953,
+  "gradient_cosine_min": -0.44125503301620483,
+  "gradient_negative_pairs": 12,
+  "gradient_near_orthogonal_pairs": 22,
+  "max_cumulative_effective_displacement": 0.08410689684429802,
+  "hypotheses": {
+    "insufficient_optimization_exposure": "SUPPORTED_CONTRIBUTOR",
+    "destructive_gradient_interference": "SUPPORTED_CONTRIBUTOR",
+    "inadequate_projected_feature_separation": "SUPPORTED_CONTRIBUTOR",
+    "poor_optimizer_scaling_or_momentum": "INCONCLUSIVE",
+    "insufficient_capacity": "INCONCLUSIVE",
+    "missing_query_conditioned_transformation": "INCONCLUSIVE",
+    "evaluation_integrity_primary_cause": "CONTRADICTED"
+  },
+  "no_new_optimizer_updates": true,
+  "protected_holdout_accessed": false,
+  "machine_artifacts": [
+    "$HOME/.cache/memorilla-lite/standalone-mission/stage-b-feature-geometry-and-chain.json",
+    "$HOME/.cache/memorilla-lite/standalone-mission/stage-b-gradient-analysis.json",
+    "$HOME/.cache/memorilla-lite/standalone-mission/stage-b-evaluation-parent.json"
+  ]
+}
