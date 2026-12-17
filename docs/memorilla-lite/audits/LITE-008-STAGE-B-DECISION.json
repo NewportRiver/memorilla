@@ -1,0 +1,15 @@
+{
+  "schema": "LITE-008-STAGE-B-DECISION-v1",
+  "checkpoint": "stage-b-authoritative.pt",
+  "status": "FAIL_SCIENTIFIC_ACCEPTANCE",
+  "reason": "Frozen eight-update checkpoint does not meet the mandatory three-of-four complete reversal requirement in training or independent development.",
+  "training_complete_reversals": 1,
+  "training_required": 3,
+  "independent_development_complete_reversals": 0,
+  "independent_development_required": 3,
+  "read_only_evaluation": true,
+  "checkpoint_unchanged": true,
+  "optimizer_attempts_added": 0,
+  "protected_holdout_accessed": false,
+  "next_action": "preserve failed Stage B decision and continue only eligible standalone mission gates; no further Stage B updates authorized by this frozen decision"
+}
