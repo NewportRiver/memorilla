@@ -1,0 +1,44 @@
+{
+  "schema": "LITE-008-STAGE-B-R1-FINAL-DECISION-v1",
+  "mission": "LITE-008-STAGE-B-R1-CORRECTIVE-LEARNING",
+  "decision": "BLOCKED_TECHNICAL",
+  "baseline_commit": "93cc7d3a8372a4af45ae7b0a67b501a2caaa8a14",
+  "original_checkpoint": {
+    "path": "$HOME/.cache/memorilla-lite/standalone-mission/stage-b-authoritative.pt",
+    "sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
+    "preserved": true
+  },
+  "accepted_completed_evidence": ["conservative accounting", "raw-gradient recovery", "historical reproducibility", "matched-displacement analysis", "nonmutative Adam comparison"],
+  "confirmation": {
+    "manifest": "docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-FRESH-CONFIRMATION-MANIFEST.json",
+    "pairs": 4,
+    "orientations": 8,
+    "ordinary_text_qualification": "PASS",
+    "namespace": "R1confirm",
+    "protected_holdout_accessed": false,
+    "learned_checkpoint_membership_evaluation": false,
+    "overlap_claim": "not claimed; isolated synthetic namespace used"
+  },
+  "engineering": {
+    "direct_update_helper": "experiments/lite_stage_b_gradient_methods.py::norm_balanced_direct_update",
+    "regression_tests": 28,
+    "optimizer_instantiated_for_new_work": false,
+    "original_checkpoint_mutated": false
+  },
+  "blocker": {
+    "type": "BLOCKED_TECHNICAL",
+    "reason": "The existing charged worker hard-codes Adam, the historical manifest, and the old authorization/checkpoint schema. It cannot execute NORM_BALANCED_DIRECT_UPDATE or the fresh confirmation contract without a parent transaction rewrite and independent candidate evaluator.",
+    "prohibited_bypass": "Using the existing worker would violate the selected direct-update method, fresh-manifest binding, and parent integrity requirements. No charged candidate attempt was made."
+  },
+  "resource_accounting": {
+    "measured_actual_seconds": 4535.1317575790235,
+    "conservative_historical_charge_seconds": 1800.0,
+    "existing_reservation_seconds": 300.0,
+    "available_after_encumbrance_seconds": 4164.8682424209765,
+    "learning_allocation_consumed_seconds": 0.0,
+    "evaluation_reserve_preserved_seconds": 600.0
+  },
+  "scientific_acceptance": "NOT_EVALUATED",
+  "optimizer_updates": 0,
+  "protected_holdout_accessed": false
+}

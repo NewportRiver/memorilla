@@ -77,6 +77,27 @@ def scale_to_effective_displacement(direction, features, target_displacement, ep
     return scaled
 
 
+def norm_balanced_direct_update(current_D, gradients, projected_features, target_displacement, max_cumulative_displacement=None):
+    """Build a detached candidate D using a norm-balanced direct update.
+
+    This function never mutates ``current_D`` and does not instantiate or use an
+    optimizer. The returned candidate is ``current_D - scaled_direction``.
+    """
+    if current_D.dtype != torch.float32 or not torch.isfinite(current_D).all():
+        raise ValueError("current_D must be finite FP32")
+    direction = norm_balanced_mean(gradients)
+    scaled = scale_to_effective_displacement(direction, projected_features, target_displacement)
+    if not torch.isfinite(scaled).all():
+        raise ValueError("nonfinite direct update")
+    candidate = current_D.detach().clone() - scaled
+    if not torch.isfinite(candidate).all():
+        raise ValueError("nonfinite candidate D")
+    if max_cumulative_displacement is not None:
+        if float(torch.linalg.vector_norm(candidate-current_D)) > float(max_cumulative_displacement):
+            raise ValueError("cumulative displacement violation")
+    return candidate, scaled
+
+
 def diagnostic(direction, gradients, effective_displacements=None):
     _validate(gradients)
     n=torch.linalg.vector_norm(direction)
