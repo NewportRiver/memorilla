@@ -40,9 +40,41 @@ def norm_balanced_mean(gradients, eps=1e-12):
 
 def scale_to_norm(direction, target_norm, eps=1e-12):
     if direction.dtype != torch.float32 or not torch.isfinite(direction).all(): raise ValueError("invalid direction")
+    if not isinstance(target_norm, (int, float)) or not torch.isfinite(torch.tensor(float(target_norm))) or float(target_norm) < 0:
+        raise ValueError("target norm must be finite and nonnegative")
     n=torch.linalg.vector_norm(direction)
     if float(n) <= eps: return torch.zeros_like(direction)
     return direction*(float(target_norm)/float(n))
+
+
+def effective_displacement(direction, features, eps=1e-12):
+    """Maximum ||direction @ u_i|| for feature vectors u_i.
+
+    ``direction`` is the flattened/parameter-shaped D update and ``features``
+    contains one projected feature per orientation. The last feature dimension
+    must match direction's second dimension; no gradients are retained.
+    """
+    if direction.dtype != torch.float32 or not torch.isfinite(direction).all():
+        raise ValueError("direction must be finite FP32")
+    u = torch.as_tensor(features)
+    if u.dtype != torch.float32 or not torch.isfinite(u).all():
+        raise ValueError("features must be finite FP32")
+    if direction.ndim != 2 or u.ndim != 2 or direction.shape[1] != u.shape[1]:
+        raise ValueError("invalid direction/feature dimensions")
+    if u.shape[0] == 0: raise ValueError("at least one feature is required")
+    return torch.linalg.vector_norm(direction @ u.T, dim=0).max()
+
+
+def scale_to_effective_displacement(direction, features, target_displacement, eps=1e-12):
+    """Scale a direction to a declared maximum effective displacement."""
+    if not isinstance(target_displacement, (int, float)) or not torch.isfinite(torch.tensor(float(target_displacement))) or float(target_displacement) <= 0:
+        raise ValueError("target displacement must be finite and positive")
+    d=effective_displacement(direction, features, eps)
+    if float(d) <= eps: return torch.zeros_like(direction)
+    scaled=direction*(float(target_displacement)/float(d))
+    achieved=effective_displacement(scaled, features, eps)
+    if not torch.isfinite(achieved): raise ValueError("nonfinite achieved displacement")
+    return scaled
 
 
 def diagnostic(direction, gradients, effective_displacements=None):
