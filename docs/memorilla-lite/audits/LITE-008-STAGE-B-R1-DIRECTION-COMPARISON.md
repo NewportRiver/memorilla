@@ -221,4 +221,98 @@ Before any charged corrective optimizer execution:
 
 This mission produced verified runtime recovery, offline Gram analysis, effective-displacement implementation, and passing targeted regression evidence. It stops at the explicit accounting gate. No corrective optimizer update was executed, and no original artifact was overwritten.
 
-Owner approval/action required next: reconcile the provenance and settlement of `stage-b-gradient-analysis.json` (or authorize a conservative upper-bound ledger settlement), then permit the one supervised raw-gradient diagnostic.
+## Accounting reconciliation continuation
+
+Owner-authorized conservative historical accounting is now recorded.
+
+- Original ledger SHA-256: `04d0a9bbbabce6c325d7f69b671ffb3d4ed24f9bbecd70281e54ba1f336c86cb`.
+- Preserved byte-for-byte at: `$HOME/.cache/memorilla-lite/LITE-008Z-update-ledger.pre-LITE-008-STAGE-B-R1-DIAGNOSTIC.json`.
+- Conservative historical charge: `1800.0` seconds.
+- Charge type: `CONSERVATIVE_HISTORICAL_ACCOUNTING_CHARGE`.
+- The charge is not measured elapsed time and does not resource-qualify the historical diagnostic.
+- Existing 300-second reservation was retained.
+- Reconciled ledger: `$HOME/.cache/memorilla-lite/LITE-008Z-update-ledger.json`.
+- Reconciled ledger SHA-256: `74da882269a9ddd1b1a454d91e07d5335e0d2f5d9124f5f23fc380634642b7b0`.
+- Accounting artifact: `$HOME/.cache/memorilla-lite/standalone-mission/LITE-008-STAGE-B-R1-ACCOUNTING-RECONCILIATION.json`.
+
+After the new measured diagnostic work unit, accounting is:
+
+- Measured actual seconds: `4535.1317575790235`.
+- Conservative historical charge: `1800.0` seconds.
+- Retained reservation: `300.0` seconds.
+- Total encumbered allowance: `6635.1317575790235` seconds.
+- Remaining available allowance: `4164.8682424209765` seconds.
+- Cumulative ceiling: `10800` seconds.
+
+## Raw-gradient diagnostic
+
+The qualified, monitored, read-only diagnostic completed successfully in `39.959686249996594` measured seconds. It processed all eight training orientations sequentially at the immutable checkpoint and performed zero optimizer updates.
+
+Artifact:
+
+`$HOME/.cache/memorilla-lite/standalone-mission/stage-b-r1-raw-gradient-diagnostic.json`
+
+Artifact SHA-256: `be5d1d4e1fb34b1760bc00f0bbe6ef9ef6d47dd39f8182f513f254d2edcc2670`.
+
+Resource receipt:
+
+`$HOME/.cache/memorilla-lite/standalone-mission/stage-b-r1-raw-gradient-receipt-1797961508509507054/result.json`
+
+The diagnostic recorded eight raw FP32 parameter gradients, eight decoder-memory gradients, canonical features, projected features, losses, margins, gradient norms, and per-gradient hashes. The checkpoint hash remained `9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba`.
+
+## Historical reproducibility
+
+New-vs-historical maximum discrepancies:
+
+- Gradient norm absolute difference: `1.0095438329749129e-07`.
+- Gradient norm relative difference: `8.947519006320476e-08`.
+- Cosine-matrix absolute difference: `2.980232235438862e-07`.
+- Gram-matrix absolute difference: `2.2781260233806222e-07`.
+- New Gram minimum eigenvalue: `0.004862602990329933`.
+
+These are consistent with the historical artifact's rounded precision. The historical artifact remains preserved; the new raw measurements are not substituted for it.
+
+## Matched-displacement comparison
+
+The machine-readable comparison is:
+
+`$HOME/.cache/memorilla-lite/standalone-mission/stage-b-r1-direction-comparison.json`
+
+All directions were scaled to maximum effective displacement `0.01`, with neutral tolerance `1e-9`.
+
+Measured first-order results:
+
+- Arithmetic mean: 6 improving, 0 neutral, 2 degrading; worst degradation `+0.0004742563`.
+- Fixed-order PCGrad: 8 improving, 0 neutral, 0 degrading; mean predicted improvement `0.0040572607`.
+- Norm-balanced mean: 8 improving, 0 neutral, 0 degrading; mean predicted improvement `0.0037156916`.
+- Norm-balanced prospective Adam displacement: 7 improving, 0 neutral, 1 degrading; worst degradation `+0.0010167644`.
+
+The Adam result was calculated nonmutatively from cloned checkpoint optimizer state at step 8. The original optimizer state and checkpoint were not changed. Adam does not preserve the uniformly favorable norm-balanced gradient alignment.
+
+## Proposed protocol freeze
+
+The simplest supported candidate is **norm-balanced gradient aggregation with a direct, fixed-step D update**, not Adam, because the nonmutative Adam displacement reintroduces one degrading orientation. This is a proposal, not an executed update. Before any charged learning, freeze:
+
+- immutable starting checkpoint and optimizer-state policy;
+- eight sequential gradient evaluations per candidate step;
+- per-gradient FP32 normalization, fixed epsilon, arithmetic mean;
+- direct fixed step size selected before execution;
+- maximum effective displacement per step `0.01` and a declared cumulative limit;
+- gradient-evaluation and charged-attempt ceilings within the remaining allowance;
+- mandatory evaluation reserve;
+- stop on nonfinite values, integrity failure, resource violation, or two consecutive training cycles without aggregate improvement;
+- existing training acceptance criteria and a separately frozen new confirmation partition.
+
+PCGrad is not selected merely because it is available; its measured result is favorable but not simpler than norm balancing. No method is approved for execution by this report.
+
+## Fresh confirmation status
+
+The fresh four-pair/eight-orientation confirmation partition remains incomplete. No learned checkpoint was evaluated and the protected holdout was not accessed. A valid partition requires a source of four distinct factual associations not overlapping training, exposed development, or protected holdout, plus historical exposure audit, ordinary-text qualification, canonical feature hashes, frozen contextual token IDs, causal positions, orientation-invariant prefixes, and maximum sequence length 64. The current repository does not contain a separately identified, owner-approved source satisfying those conditions; inventing or selecting rows from learned outcomes would violate the directive. Confirmation learning remains blocked until that source is provided or identified by an authoritative manifest.
+
+## Updated regression evidence
+
+Qualified targeted suite after continuation: **26 passed in 2.25 seconds**. No dependencies were installed. No optimizer was instantiated or stepped by the scientific diagnostic.
+
+## Owner decision boundary
+
+The accounting and raw-gradient diagnostic gates are now complete. The corrective-learning boundary remains active: fresh confirmation data and the final protocol must be frozen and approved before any charged optimizer execution. The original eight-update experiment and checkpoint remain immutable.
