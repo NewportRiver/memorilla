@@ -1,0 +1,23 @@
+{
+  "schema": "HERMES-TRANSFER-001-v1",
+  "repository": "NewportRiver/memorilla",
+  "source_branch": "feature/memorilla-lite-android",
+  "handover_branch": "handover/architect1-2026-12-22",
+  "source_head": "bec5d2fb6a3e3163cae9e646a9889138011075ff",
+  "large_artifacts": [
+    {
+      "path": "~/.cache/memorilla-lite/standalone-mission/stage-b-authoritative.pt",
+      "sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
+      "restriction": "separate transfer; do not overwrite"
+    },
+    {
+      "path": "~/.cache/memorilla-lite/LITE-008D-R4/venv",
+      "restriction": "recreate; do not copy Android venv"
+    },
+    {
+      "path": "~/.cache/memorilla-lite/LITE-008Y/model",
+      "restriction": "hash-verify; no Git commit"
+    }
+  ],
+  "protected_artifacts": "holdout excluded"
+}

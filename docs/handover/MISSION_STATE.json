@@ -1,0 +1,10 @@
+{
+  "schema": "HERMES-TRANSFER-001-MISSION-v1",
+  "status": "HANDOVER_PREPARED",
+  "source_commit": "bec5d2fb6a3e3163cae9e646a9889138011075ff",
+  "handover_branch": "handover/architect1-2026-12-22",
+  "next_objective": "MEM-001",
+  "scientific_decision": "BLOCKED_TECHNICAL historical; not terminal",
+  "original_checkpoint_sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
+  "protected_holdout_accessed": false
+}

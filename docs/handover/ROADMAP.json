@@ -1,0 +1,41 @@
+{
+  "schema": "HERMES-TRANSFER-001-ROADMAP-v1",
+  "objectives": [
+    {
+      "id": "MEM-001",
+      "status": "IN_PROGRESS",
+      "priority": "P0",
+      "description": "Complete parent-owned R1 transaction/promotion/accounting",
+      "next_action": "Add authorization/ledger/pointer integration and failure-path tests",
+      "acceptance": "durable state machine, atomic promotion, immutable predecessor, receipts"
+    },
+    {
+      "id": "MEM-002",
+      "status": "IMPLEMENTED_UNVERIFIED",
+      "priority": "P0",
+      "description": "Run direct R1 step-size qualification",
+      "next_action": "bounded monitored 0.01/0.05/0.10/0.20 run"
+    },
+    {
+      "id": "MEM-003",
+      "status": "BLOCKED",
+      "priority": "P0",
+      "description": "Independent final evaluation",
+      "next_action": "evaluator with frozen training/confirmation/control manifests"
+    },
+    {
+      "id": "MEM-004",
+      "status": "VERIFIED",
+      "priority": "P1",
+      "description": "Preserve standalone mobile core",
+      "next_action": "no interoperability until standalone gates close"
+    },
+    {
+      "id": "MEM-005",
+      "status": "NOT_STARTED",
+      "priority": "P2",
+      "description": "Architect1 environment/artifact transfer",
+      "next_action": "hash-verified separate artifact transfer"
+    }
+  ]
+}

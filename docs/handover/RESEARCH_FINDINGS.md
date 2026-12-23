@@ -1,0 +1,3 @@
+# Memorilla-Lite Research Findings
+
+Hypothesis: a small trainable external memory slot can alter a frozen decoder’s factual continuation through a query-conditioned projection while remaining Android-feasible. Repository evidence includes milestone manifests, model/projection identities, encoder reproducibility, resource telemetry, contrastive objectives, controls, raw gradients and immutable checkpoint hashes. The original eight-update experiment is an immutable failure baseline. Norm-balanced training-only predictions were favorable, but Adam introduced a degrading orientation. No finite-step R1 scientific acceptance exists.

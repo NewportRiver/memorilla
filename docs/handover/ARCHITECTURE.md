@@ -1,0 +1,3 @@
+# Memorilla-Lite Architecture
+
+The ONNX MiniLM encoder creates reproducible evidence embeddings. Frozen `Q`, `W`, decoder and encoder feed one external memory slot; trainable `D` is 576×8 (4,608 parameters). Stage B uses contrastive continuation loss, factual margins, orientation reversals and controls. SQLite/persistent memory and retrieval are documented by LITE-004/LITE-005; current Stage B evidence uses frozen JSON manifests and checkpoint artifacts. Android feasibility, bounded RSS/CPU, sequence length 64, immutable checkpoints and append-only ledgers are independent requirements. Do not add APEX/Hermes/PostgreSQL interoperability before standalone gates close.

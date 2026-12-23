@@ -1,0 +1,55 @@
+{
+  "schema": "HERMES-TRANSFER-001-EVIDENCE-v1",
+  "repository": "memorilla",
+  "source_commit": "bec5d2fb6a3e3163cae9e646a9889138011075ff",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "f95f4a81750f693a7ca616771a0cf2a8eabef1695b0e0347cb3b6fc4eb77e20b",
+      "size": 34094,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "experiments/lite_stage_b_gradient_methods.py",
+      "sha256": "18e3404fdf8b623c718fed410166321c344b5897409cafe7bbee97d6474d253f",
+      "size": 5401,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "experiments/lite_stage_b_r1_worker.py",
+      "sha256": "f910fc2786e3284703f2d2d84df2953b1679d03587c57024348bd28b24ff4240",
+      "size": 4424,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "experiments/lite_stage_b_r1_supervise.py",
+      "sha256": "070ff04ae91d1c436bf4e996c357f2e090cb255ef11867347e405370cb588c2f",
+      "size": 2669,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "tests/lite/test_stage_b_gradient_methods.py",
+      "sha256": "3c97393482908abfb9d26172f694fe491f2a66dc4711a9d18f005b333a01259b",
+      "size": 2939,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-FINAL-DECISION.json",
+      "sha256": "0d33a5279fad3b79db33586e7372cca4566d3e85d7232f6b52f2b0facd2fe7c8",
+      "size": 2257,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-EXPERIMENT-REPORT.md",
+      "sha256": "590241425d7265c032f8e00d0b92e721bc917a28c5074394eb12260a152b191c",
+      "size": 3223,
+      "evidence": "repository-derived"
+    },
+    {
+      "path": "docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-FRESH-CONFIRMATION-MANIFEST-v2.json",
+      "sha256": "8de49df91a4ceda6ca1bf67c2a4100940e7ce6fbc2402c6b9182b3951859d459",
+      "size": 226176,
+      "evidence": "repository-derived"
+    }
+  ]
+}
