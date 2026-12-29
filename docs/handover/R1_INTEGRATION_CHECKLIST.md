@@ -1,0 +1,27 @@
+# LITE-008-R1 Integration Checklist
+
+Qualified interpreter: `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python`
+
+Completed:
+- [x] Synthetic integration tests created.
+- [x] Accepted and rejected transaction paths.
+- [x] Authorization replay rejection.
+- [x] Stale predecessor rejection.
+- [x] Independent displacement validation.
+- [x] Cumulative and absolute displacement limits.
+- [x] Conservative historical charge and evaluation reserve checks.
+- [x] Combined historical attempt ceiling.
+- [x] Crash recovery after ledger publication.
+- [x] Crash recovery before checkpoint promotion.
+- [x] Duplicate execution and settlement prevention.
+- [x] Rejected candidate preserves accepted checkpoint.
+- [x] Training partition isolation.
+- [x] Qualified targeted suite: 44 passed.
+
+Exact command:
+`$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`
+
+Next executable action:
+Complete the real CLI parent controller and bind it to the actual decoder worker and authoritative ledger. Do not launch decoder execution until the CLI path passes the same synthetic suite.
+
+Scientific execution status: NOT STARTED in this pass.

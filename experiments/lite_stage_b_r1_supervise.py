@@ -87,3 +87,41 @@ def settle_once(ledger_path, tx_path, *, elapsed, status):
   ledger['reserved_seconds']=max(0.0,float(ledger.get('reserved_seconds',0))-float(units[0].get('estimate',300)))
   ledger['actual_seconds']=float(ledger.get('actual_seconds',0))+float(elapsed)
  atomic_json(ledger_path,ledger); tx['settled']=True; tx['settled_at']=time.time(); atomic_json(tx_path,tx); return ledger
+
+
+def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training'):
+    root=Path(root); ledger=Path(ledger); pre=Path(pre); start=Path(start); accepted=Path(accepted); txdir=root/'tx'; txdir.mkdir(parents=True,exist_ok=True)
+    led=json.loads(ledger.read_text()); hist=float(led.get('historical_charge_seconds',1800)); actual=float(led.get('actual_seconds',0)); reserved=float(led.get('reserved_seconds',0)); estimate=float(elapsed_seconds)
+    if recover:
+        for p in txdir.glob('*.json'):
+            try:
+                tx=json.loads(p.read_text())
+                if tx.get('state')=='SETTLED': return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                if tx.get('state')=='PROMOTED':
+                    settle_once(ledger,p,elapsed=0,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                if tx.get('state')=='CANDIDATE_VERIFIED':
+                    cand=root/'candidate.pt'; promote_checkpoint(cand,accepted,expected_predecessor=tx['predecessor_sha256'],expected_step=tx.get('candidate_step',1)); transition(p,'PROMOTED'); settle_once(ledger,p,elapsed=0,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+            except (json.JSONDecodeError,KeyError): pass
+    for p in txdir.glob('*.json'):
+        try:
+            tx=json.loads(p.read_text())
+            if tx.get('state')=='SETTLED': raise RuntimeError('duplicate authorization or completed attempt')
+        except (json.JSONDecodeError,KeyError): pass
+
+    if led.get('historical_attempts',0)>=160: raise RuntimeError('combined historical attempt ceiling')
+    if actual+hist+reserved+estimate+float(led.get('evaluation_reserve_seconds',600))>float(led.get('limit_seconds',10800)): raise RuntimeError('resource allowance or evaluation reserve unavailable')
+    predecessor=sha256_path(pre); protocol='r1-protocol'; manifest='r1-training-manifest'; rid=f'rid-{uuid.uuid4().hex}'
+    txpath=new_transaction(txdir,predecessor,protocol,manifest,rid,int(led.get('r1_attempts',0))+1)
+    tx=json.loads(txpath.read_text()); led.setdefault('work_units',[]).append({'reservation_id':rid,'attempt_id':tx['attempt_id'],'estimate':estimate,'status':'reserved'}); led['reserved_seconds']=reserved+estimate; atomic_json(ledger,led)
+    if crash_point=='after_ledger_publication': raise RuntimeError('injected crash after ledger publication')
+    auth=authorize(txpath,step=int(led.get('accepted_steps',0))+1,output=root/'candidate.pt',record='fixture',orientation='a'); auth.update({'candidate_step':int(led.get('accepted_steps',0))+1,'predecessor_sha256':predecessor,'protocol_sha256':protocol,'manifest_sha256':manifest}); atomic_json(txpath.with_suffix('.authorization.json'),auth); consume_authorization(txpath,auth)
+    out=root/'candidate.pt'; worker(auth,out); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
+    try:
+        measured=validate_candidate(out,txpath,auth['candidate_step'],target_displacement,max_cumulative,predecessor_path=pre,original_path=start,features=features,protocol_sha=protocol,manifest_sha=manifest,authorization=auth)
+        if max_absolute is not None and measured['absolute_from_zero']>max_absolute: raise RuntimeError('absolute displacement exceeded')
+    except Exception:
+        transition(txpath,'REJECTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='REJECTED'); raise
+    transition(txpath,'CANDIDATE_VERIFIED',displacement=measured)
+    if crash_point=='during_promotion': raise RuntimeError('injected crash during promotion')
+    promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='COMPLETED'); transition(txpath,'SETTLED')
+    return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
