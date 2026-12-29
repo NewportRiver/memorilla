@@ -12,6 +12,8 @@ def main():
  before=hashlib.sha256(Path(args.checkpoint).read_bytes()).hexdigest()
  train_out=Path(args.output).with_suffix('.training.json'); confirm_out=Path(args.output).with_suffix('.confirmation.json')
  training=evaluate_manifest(args.checkpoint,str(train_out))
+ frozen_after_training=hashlib.sha256(Path(args.checkpoint).read_bytes()).hexdigest()
+ if frozen_after_training!=before: raise RuntimeError('checkpoint changed before confirmation evaluation')
  confirmation=evaluate_manifest(args.checkpoint,str(confirm_out),str(CONFIRM))
  after=hashlib.sha256(Path(args.checkpoint).read_bytes()).hexdigest()
  result={'schema':'LITE-008-STAGE-B-R1-EVALUATION-v2','checkpoint_sha256_before':before,'checkpoint_sha256_after':after,'checkpoint_immutable':before==after,'training_manifest_sha256':hashlib.sha256(TRAIN.read_bytes()).hexdigest(),'confirmation_manifest_sha256':hashlib.sha256(CONFIRM.read_bytes()).hexdigest(),'training':training['training'],'fresh_confirmation':{'pairs':4,'complete_reversals':confirmation['training']['complete_reversals'],'minimum_required':3,'pass':confirmation['training']['pass'],'rows':confirmation['training']['rows']},'confirmation_rows':[r['id']+':'+r['orientation'] for r in confirmation['training']['rows']],'training_rows':[r['id']+':'+r['orientation'] for r in training['training']['rows']],'mandatory_controls':{'protected_holdout_accessed':False,'optimizer_state_touched':False,'checkpoint_immutable':before==after},'scientific_decision':'PASS' if training['training']['pass'] and confirmation['training']['pass'] and before==after else 'FAIL'}
