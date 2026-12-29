@@ -21,6 +21,7 @@ Completed:
 - [x] Normalized synthetic displacement target (`0.10`) and cumulative accepted-update lineage.
 - [x] Qualified targeted suite: 45 passed.
 - [x] Durable receipt persistence and receipt-derived exactly-once settlement tests: 49 passed.
+- [x] Resource receipt validator with Android memory/thread/CPU/deadline rejection tests: 13 focused tests passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`

@@ -78,6 +78,19 @@ def promote_checkpoint(candidate, destination, *, expected_predecessor, expected
  state={k:v for k,v in p.items() if k in ('D','optimizer_step','schedule_position','schema')}; state.update({'schema':'LITE-008-STAGE-B-R1-CHECKPOINT-v1','predecessor_sha256':expected_predecessor,'optimizer_updates':0})
  tmp=destination.with_name(destination.name+'.tmp'); torch.save(state,tmp); os.replace(tmp,destination); return sha256_path(destination)
 
+def validate_resource_receipt(receipt):
+ required=('rss_bytes','available_memory_bytes','numerical_intra_threads','numerical_inter_threads','os_threads','rolling_cpu_cores','wall_seconds','returncode','elapsed_seconds')
+ if not isinstance(receipt,dict) or any(k not in receipt for k in required): raise RuntimeError('missing resource receipt field')
+ if int(receipt['rss_bytes'])>1024**3: raise RuntimeError('scientific RSS ceiling exceeded')
+ if int(receipt['available_memory_bytes'])<512*1024**2: raise RuntimeError('available memory reserve violated')
+ if int(receipt['numerical_intra_threads'])!=1 or int(receipt['numerical_inter_threads'])!=1: raise RuntimeError('numerical thread policy violated')
+ if int(receipt['os_threads'])>2: raise RuntimeError('OS thread ceiling exceeded')
+ if float(receipt['rolling_cpu_cores'])>1.05: raise RuntimeError('rolling CPU allowance exceeded')
+ if float(receipt['wall_seconds'])>300: raise RuntimeError('hard deadline exceeded')
+ if float(receipt['elapsed_seconds'])<0: raise RuntimeError('invalid elapsed receipt')
+ return True
+
+
 def persist_receipt(tx_path, receipt):
  tx_path=Path(tx_path); tx=json.loads(tx_path.read_text())
  if 'elapsed_seconds' not in receipt or float(receipt['elapsed_seconds']) < 0: raise RuntimeError('invalid durable resource receipt')
