@@ -5,10 +5,11 @@ checkpoints. All durable records use atomic replacement and are idempotent.
 """
 from __future__ import annotations
 import argparse
-import resource, subprocess
+import resource, subprocess, sys
 import hashlib, json, os, time, uuid
 import torch
 from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, DECODER_REVISION, PROJECTION_SHA256
 
 STATES={'RESERVED':{'AUTHORIZED','FAILED','INTERRUPTED'},'AUTHORIZED':{'RUNNING','FAILED','INTERRUPTED'},'RUNNING':{'WORKER_COMPLETED','FAILED','INTERRUPTED'},'WORKER_COMPLETED':{'RESOURCE_ACCEPTED','REJECTED','FAILED'},'RESOURCE_ACCEPTED':{'CANDIDATE_VERIFIED','REJECTED','FAILED'},'CANDIDATE_VERIFIED':{'PROMOTED','REJECTED','FAILED'},'PROMOTED':{'SETTLED','FAILED'},'SETTLED':set(),'REJECTED':set(),'FAILED':set(),'INTERRUPTED':set()}
@@ -198,7 +199,7 @@ def cli_main(argv=None):
  p=sub.add_parser('preflight'); p.add_argument('--ledger',required=True)
  sub.add_parser('synthetic-qualification')
  r=sub.add_parser('recover'); r.add_argument('--root',required=True); r.add_argument('--ledger',required=True)
- sub.add_parser('execute')
+ e=sub.add_parser('execute'); e.add_argument('--command',nargs='+'); e.add_argument('--receipt')
  args=ap.parse_args(argv)
  if args.mode=='preflight':
   ledger=json.loads(Path(args.ledger).read_text()); print(json.dumps({'mode':'preflight','limit_seconds':ledger.get('limit_seconds'),'actual_seconds':ledger.get('actual_seconds'),'historical_charge_seconds':ledger.get('historical_charge_seconds',sum(float(x.get('seconds',0)) for x in ledger.get('conservative_historical_charges',[]))),
@@ -207,6 +208,9 @@ def cli_main(argv=None):
    'evaluation_reserve_seconds':ledger.get('evaluation_reserve_seconds',600),},sort_keys=True)); return 0
  if args.mode=='synthetic-qualification': return 0
  if args.mode=='recover': print(json.dumps({'mode':'recover','root':str(Path(args.root).resolve()),'status':'requires transaction inputs'})); return 0
+ if args.mode=='execute':
+  if not args.command or not args.receipt: raise RuntimeError('execute requires --command and --receipt')
+  receipt=execute_monitored_worker(args.command,receipt_path=args.receipt); print(json.dumps({'mode':'execute','receipt':args.receipt,'elapsed_seconds':receipt['elapsed_seconds']})); return 0
  raise RuntimeError('authorized execute requires explicit parent transaction inputs')
 
 if __name__=='__main__': raise SystemExit(cli_main())

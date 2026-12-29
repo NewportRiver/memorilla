@@ -35,6 +35,7 @@ Completed:
 - [x] Real worker CLI rejects incomplete persisted identity bindings before decoder loading; complete targeted suite: 78 passed.
 - [x] Evaluator enforces actual training/fresh-confirmation result rows, positive margins, mandatory controls and checkpoint immutability; complete targeted suite: 79 passed.
 - [x] Monitored receipts fail closed on nonzero worker return codes and deadline violations; timeout receipt recovery test passes; complete targeted suite: 80 passed.
+- [x] CLI execute mode runs an explicitly supplied monitored command and persists a validated receipt; direct `/bin/true` execution verified; complete targeted suite: 80 passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`
