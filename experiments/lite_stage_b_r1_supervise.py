@@ -194,7 +194,7 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
         transition(txpath,'REJECTED'); settle_once(ledger,txpath,elapsed=None,status='REJECTED'); raise
     transition(txpath,'CANDIDATE_VERIFIED',displacement=measured)
     if crash_point=='during_promotion': raise RuntimeError('injected crash during promotion')
-    promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='COMPLETED'); transition(txpath,'SETTLED')
+    promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=None,status='COMPLETED'); transition(txpath,'SETTLED')
     return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
 
 def execute_monitored_worker(command, *, receipt_path, timeout=300):
