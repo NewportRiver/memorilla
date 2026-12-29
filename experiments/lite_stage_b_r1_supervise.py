@@ -182,7 +182,10 @@ def cli_main(argv=None):
  sub.add_parser('execute')
  args=ap.parse_args(argv)
  if args.mode=='preflight':
-  ledger=json.loads(Path(args.ledger).read_text()); print(json.dumps({'mode':'preflight','limit_seconds':ledger.get('limit_seconds'),'actual_seconds':ledger.get('actual_seconds'),'historical_charge_seconds':ledger.get('historical_charge_seconds'),'reserved_seconds':ledger.get('reserved_seconds'),'evaluation_reserve_seconds':ledger.get('evaluation_reserve_seconds'),'r1_attempts':ledger.get('r1_attempts',0)},sort_keys=True)); return 0
+  ledger=json.loads(Path(args.ledger).read_text()); print(json.dumps({'mode':'preflight','limit_seconds':ledger.get('limit_seconds'),'actual_seconds':ledger.get('actual_seconds'),'historical_charge_seconds':ledger.get('historical_charge_seconds',sum(float(x.get('seconds',0)) for x in ledger.get('conservative_historical_charges',[]))),
+   'reserved_seconds':ledger.get('reserved_seconds',0),
+   'available_seconds':ledger.get('available_after_encumbrance',float(ledger.get('limit_seconds',0))-float(ledger.get('encumbered_seconds',0))),
+   'evaluation_reserve_seconds':ledger.get('evaluation_reserve_seconds',600),},sort_keys=True)); return 0
  if args.mode=='synthetic-qualification': return 0
  if args.mode=='recover': print(json.dumps({'mode':'recover','root':str(Path(args.root).resolve()),'status':'requires transaction inputs'})); return 0
  raise RuntimeError('authorized execute requires explicit parent transaction inputs')
