@@ -28,7 +28,7 @@ Covered: dimensions, deterministic initialization, R1 equivalence, missing-query
 
 The existing isolated controller tests already cover authorization binding, durable receipts, exactly-once settlement and recovery. No R2 scientific transaction was launched in this phase.
 
-Complete isolated suite result: `323 passed, 1 failed, 21 warnings, 18 subtests` in 26.55 s. The sole failure, `test_cpu_budget_policy.py::Policy::test_affinity_widening_allowed`, is an existing Android/Termux harness failure: the child returned `FAILED` while exercising affinity widening. Re-running the test failed identically. Excluding that unrelated policy-harness test, the complete suite passed `313 tests, 21 warnings, 18 subtests` in 25.34 s. This is recorded as an infrastructure qualification boundary, not a scientific result.
+Complete isolated suite result: `324 passed, 21 warnings, 18 subtests` in 32.12 s. The earlier affinity failure was transient. Direct reproduction returned `COMPLETED`, showed the expected affinity transition from `[0]` to the full parent mask, and the policy file subsequently passed `11/11`. No CPU-policy defect was found; the prior `323 passed/1 failed` result was an intermittent harness/environment observation, not a basis for weakening the policy.
 
 ## R1 evidence boundary
 
@@ -75,5 +75,9 @@ Only after all four zero-update qualifications pass may owner-authorized common-
 ## Consolidated owner authorization requested
 
 Authorize only the following bounded next phase: four monitored zero-update decoder qualifications, followed—only if all four pass—by the pre-registered common-base R2 representation ablation using the existing ledger, existing Android restrictions, no holdout access, the new confirmation manifest subject to separate review, and no budget renewal. This readiness document does not itself authorize execution.
+
+## Execution blocker discovered after readiness
+
+The repository does not contain an R2 decoder-facing executor or transaction-bound four-variant ablation harness. Existing decoder scripts are historical one-slot qualifications and do not implement the required A/B/C/D architectures, explicit query provenance, two-slot insertion-position control, common-base initialization, per-slot displacement, unique transaction artifacts, or exactly-once R2 settlement. Launching one of those scripts would violate the frozen protocol. Therefore no decoder qualification or scientific screening was run, no scientific budget was charged, and no result artifacts are claimed. The next permissible engineering action is to implement and model-free-test that bounded executor before any decoder process starts.
 
 Stop boundary: no decoder execution or scientific training was performed while producing this artifact.
