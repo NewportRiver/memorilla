@@ -174,7 +174,13 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     if worker_command is not None:
         protocol=sha256_path(Path(OPTIMIZER_PROTOCOL)); manifest=sha256_path(Path(MANIFEST)); auth['protocol_sha256']=protocol; auth['manifest_sha256']=manifest; tx=json.loads(txpath.read_text()); tx['protocol_sha256']=protocol; tx['manifest_sha256']=manifest; atomic_json(txpath,tx); atomic_json(txpath.with_suffix('.authorization.json'),auth)
         command=list(worker_command)+['--checkpoint',str(pre),'--output',str(out),'--step',str(auth['candidate_step']),'--target-displacement',str(target_displacement),'--transaction',str(txpath),'--authorization',str(txpath.with_suffix('.authorization.json'))]
-        receipt=execute_monitored_worker(command,receipt_path=txpath.with_suffix('.receipt.json'),timeout=min(300.0,estimate))
+        try:
+            receipt=execute_monitored_worker(command,receipt_path=txpath.with_suffix('.receipt.json'),timeout=min(300.0,estimate))
+        except Exception:
+            rp=txpath.with_suffix('.receipt.json')
+            if rp.exists():
+                persist_receipt(txpath,json.loads(rp.read_text())); transition(txpath,'FAILED'); settle_once(ledger,txpath,elapsed=None,status='FAILED')
+            raise
     else:
         worker(auth,out); receipt={'elapsed_seconds':elapsed_seconds,'returncode':0,'rss_bytes':0,'available_memory_bytes':768*1024*1024,'numerical_intra_threads':1,'numerical_inter_threads':1,'os_threads':1,'rolling_cpu_cores':1.0,'wall_seconds':elapsed_seconds,'cpu_seconds':elapsed_seconds}; validate_resource_receipt(receipt)
     persist_receipt(txpath, receipt); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')

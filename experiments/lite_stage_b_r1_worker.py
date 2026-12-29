@@ -10,7 +10,7 @@ ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from experiments.lite_stage_b_authorized_worker import load as load_authorized, contrastive, sha
 from experiments.lite_stage_b_worker import latent_slot, parameter_gradient
 from experiments.lite_stage_b_gradient_methods import norm_balanced_direct_update, effective_displacement
-from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, MANIFEST
+from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, MANIFEST, OPTIMIZER_PROTOCOL
 
 def verify_persisted_authorization(transaction, authorization):
  required=('attempt_id','candidate_step','predecessor_sha256','protocol_sha256','manifest_sha256','basis_sha256','projection_sha256','decoder_sha256','target_effective_displacement','output')
