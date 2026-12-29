@@ -42,16 +42,33 @@ def consume_authorization(tx_path,auth):
  if auth['attempt_id']!=tx['attempt_id'] or auth['predecessor_sha256']!=tx['predecessor_sha256']: raise RuntimeError('authorization binding mismatch')
  transition(tx_path,'RUNNING',authorization_consumed=True); return json.loads(Path(tx_path).read_text())
 
-def validate_candidate(candidate,tx_path,expected_step,target,max_cumulative=4.0):
+def validate_candidate(candidate,tx_path,expected_step,target,max_cumulative=4.0, *, predecessor_path=None, original_path=None, features=None, protocol_sha=None, manifest_sha=None, authorization=None):
  import torch
  tx=json.loads(Path(tx_path).read_text()); p=torch.load(candidate,map_location='cpu',weights_only=True)
- if tx['state']!='WORKER_COMPLETED': raise RuntimeError('candidate transaction state invalid')
+ if tx['state']!='RESOURCE_ACCEPTED': raise RuntimeError('candidate validation requires RESOURCE_ACCEPTED state')
  if p.get('predecessor_sha256')!=tx['predecessor_sha256'] or p.get('candidate_step')!=expected_step: raise RuntimeError('candidate identity mismatch')
+ if protocol_sha is not None and p.get('optimizer_protocol_sha256')!=protocol_sha: raise RuntimeError('protocol identity mismatch')
+ if manifest_sha is not None and p.get('manifest_sha256')!=manifest_sha: raise RuntimeError('manifest identity mismatch')
+ if authorization is not None and str(Path(authorization.get('output','')).resolve()) != str(Path(candidate).resolve()): raise RuntimeError('authorization output mismatch')
  D=p.get('D')
  if D is None or tuple(D.shape)!=(576,8) or D.dtype!=torch.float32 or not torch.isfinite(D).all(): raise RuntimeError('candidate tensor invalid')
- if abs(float(p.get('actual_effective_displacement',-1))-target)>1e-4: raise RuntimeError('effective displacement mismatch')
- if float(p.get('actual_effective_displacement'))>max_cumulative: raise RuntimeError('cumulative displacement exceeded')
- return True
+ if predecessor_path is None: raise RuntimeError('predecessor tensor required for independent validation')
+ before=torch.load(predecessor_path,map_location='cpu',weights_only=True)['D'].float()
+ if tuple(before.shape)!=(576,8) or not torch.isfinite(before).all(): raise RuntimeError('predecessor tensor invalid')
+ if original_path is None: original_path=predecessor_path
+ start=torch.load(original_path,map_location='cpu',weights_only=True)['D'].float()
+ delta=D-before; net=D-start
+ if features is None: raise RuntimeError('canonical projected features required')
+ F=torch.as_tensor(features,dtype=torch.float32)
+ if F.ndim==1: F=F.unsqueeze(0)
+ if F.shape[-1]!=8: raise RuntimeError('projected feature shape invalid')
+ per_update=float(torch.linalg.vector_norm(delta @ F.T,dim=0).max())
+ cumulative=float(torch.linalg.vector_norm(net @ F.T,dim=0).max())
+ absolute=float(torch.linalg.vector_norm(D @ F.T,dim=0).max())
+ if abs(per_update-float(target))>1e-4: raise RuntimeError('independently measured displacement mismatch')
+ if cumulative>max_cumulative+1e-6: raise RuntimeError('cumulative displacement exceeded')
+ p['independent_displacement']={'per_update':per_update,'cumulative_path':cumulative,'net_from_r1_start':cumulative,'absolute_from_zero':absolute}
+ return p['independent_displacement']
 
 def promote_checkpoint(candidate, destination, *, expected_predecessor, expected_step):
  import torch

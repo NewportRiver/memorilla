@@ -9,8 +9,21 @@ from experiments.lite_stage_b_worker import latent_slot, zero_D
 from experiments.lite_stage_b_authorized_worker import load, contrastive, sha
 from memorilla_lite_runtime import DECODER, PROJECTION as PROJ, OPTIMIZER_PROTOCOL, MANIFEST
 
-def evaluate(checkpoint, output):
+def evaluate(checkpoint, output, manifest_path=None):
     started=time.time(); man,basis=load()
+    if manifest_path is not None:
+        supplied=Path(manifest_path)
+        if not supplied.exists(): raise FileNotFoundError(supplied)
+        candidate=json.loads(supplied.read_text())
+        if candidate.get('protected_holdout_accessed') is not False: raise RuntimeError('confirmation holdout contract invalid')
+        if candidate.get('partition') not in (None,'fresh_confirmation'): raise RuntimeError('confirmation partition invalid')
+        rows=candidate.get('rows',[])
+        if len(rows)!=4 or len({r.get('id') for r in rows})!=4: raise RuntimeError('confirmation denominator or duplicate failure')
+        for row in rows:
+            if row.get('partition')!='fresh_confirmation' or 'feature_vectors' not in row or 'candidate_token_ids' not in row: raise RuntimeError('confirmation row contract invalid')
+            if set(row['feature_vectors'])!={'a','b'}: raise RuntimeError('confirmation features incomplete')
+        man={'rows':[dict(r, partition='training') for r in rows]}
+        basis=json.loads(Path(BASIS).read_text())
     state=torch.load(checkpoint,map_location='cpu',weights_only=True)
     D=state['D'].float().detach().clone()
     before=sha(checkpoint); d_before=D.detach().clone()
