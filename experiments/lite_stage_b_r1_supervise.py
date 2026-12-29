@@ -78,6 +78,23 @@ def promote_checkpoint(candidate, destination, *, expected_predecessor, expected
  state={k:v for k,v in p.items() if k in ('D','optimizer_step','schedule_position','schema')}; state.update({'schema':'LITE-008-STAGE-B-R1-CHECKPOINT-v1','predecessor_sha256':expected_predecessor,'optimizer_updates':0})
  tmp=destination.with_name(destination.name+'.tmp'); torch.save(state,tmp); os.replace(tmp,destination); return sha256_path(destination)
 
+def validate_training_acceptance(metrics, tolerance=0.05):
+ import math
+ rows=metrics.get('orientations') if isinstance(metrics,dict) else None
+ if not isinstance(rows,list) or len(rows)!=8: raise RuntimeError('all eight training orientations required')
+ vals=[]
+ for row in rows:
+  try: pre=float(row['pre_loss']); post=float(row['post_loss'])
+  except (KeyError,TypeError,ValueError): raise RuntimeError('training metrics incomplete')
+  if not math.isfinite(pre) or not math.isfinite(post): raise RuntimeError('training metrics nonfinite')
+  if post-pre>float(tolerance): raise RuntimeError('individual loss degradation exceeded')
+  if bool(row.get('pre_correct')) and not bool(row.get('post_correct')): raise RuntimeError('previously correct orientation regressed')
+  vals.append((pre,post))
+ mean_pre=float(metrics.get('mean_pre_loss',sum(x[0] for x in vals)/8)); mean_post=float(metrics.get('mean_post_loss',sum(x[1] for x in vals)/8))
+ if not math.isfinite(mean_pre) or not math.isfinite(mean_post) or mean_post>=mean_pre: raise RuntimeError('mean contrastive loss did not improve')
+ return True
+
+
 def validate_resource_receipt(receipt):
  required=('rss_bytes','available_memory_bytes','numerical_intra_threads','numerical_inter_threads','os_threads','rolling_cpu_cores','wall_seconds','returncode','elapsed_seconds')
  if not isinstance(receipt,dict) or any(k not in receipt for k in required): raise RuntimeError('missing resource receipt field')
