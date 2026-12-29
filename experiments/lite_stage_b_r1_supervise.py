@@ -10,7 +10,7 @@ import hashlib, json, os, time, uuid
 import torch
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, DECODER_REVISION, PROJECTION_SHA256
+from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, DECODER_REVISION, PROJECTION_SHA256, MANIFEST, OPTIMIZER_PROTOCOL
 
 STATES={'RESERVED':{'AUTHORIZED','FAILED','INTERRUPTED'},'AUTHORIZED':{'RUNNING','FAILED','INTERRUPTED'},'RUNNING':{'WORKER_COMPLETED','FAILED','INTERRUPTED'},'WORKER_COMPLETED':{'RESOURCE_ACCEPTED','REJECTED','FAILED'},'RESOURCE_ACCEPTED':{'CANDIDATE_VERIFIED','REJECTED','FAILED'},'CANDIDATE_VERIFIED':{'PROMOTED','REJECTED','FAILED'},'PROMOTED':{'SETTLED','FAILED'},'SETTLED':set(),'REJECTED':set(),'FAILED':set(),'INTERRUPTED':set()}
 
@@ -145,11 +145,17 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
         for p in txdir.glob('*.json'):
             try:
                 tx=json.loads(p.read_text())
-                if tx.get('state')=='SETTLED': return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                if tx.get('state')=='SETTLED': return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':tx.get('settlement_id','').endswith('COMPLETED'),'settled_once':True,'partition':partition}
                 if tx.get('state')=='PROMOTED':
                     settle_once(ledger,p,elapsed=None,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
                 if tx.get('state')=='CANDIDATE_VERIFIED':
                     cand=root/'candidate.pt'; promote_checkpoint(cand,accepted,expected_predecessor=tx['predecessor_sha256'],expected_step=tx.get('candidate_step',1)); transition(p,'PROMOTED'); settle_once(ledger,p,elapsed=None,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                if tx.get('state') in {'RESERVED','AUTHORIZED','RUNNING'} and 'resource_receipt' not in tx:
+                    for unit in led.get('work_units',[]):
+                        if unit.get('reservation_id')==tx.get('reservation_id') and unit.get('status')=='reserved':
+                            led['reserved_seconds']=float(led.get('reserved_seconds',0))-float(unit.get('estimate',0)); unit['status']='INTERRUPTED'; unit['settled_by']='r1-recovery'; atomic_json(ledger,led); tx['state']='INTERRUPTED'; tx['settled']=True; atomic_json(p,tx); return {'attempt_id':tx['attempt_id'],'state':'INTERRUPTED','promoted':False,'settled_once':True,'partition':partition}
+                if tx.get('state')=='REJECTED' and not tx.get('settled') and 'resource_receipt' in tx:
+                    settle_once(ledger,p,elapsed=None,status='REJECTED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':False,'settled_once':True,'partition':partition}
             except (json.JSONDecodeError,KeyError): pass
     for p in txdir.glob('*.json'):
         try:
@@ -166,6 +172,7 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     auth=authorize(txpath,step=int(led.get('accepted_steps',0))+1,output=root/'candidate.pt',record='fixture',orientation='a'); auth.update({'candidate_step':int(led.get('accepted_steps',0))+1,'predecessor_sha256':predecessor,'protocol_sha256':protocol,'manifest_sha256':manifest,'basis_sha256':hashlib.sha256(Path(BASIS).read_bytes()).hexdigest(),'projection_sha256':PROJECTION_SHA256,'decoder_sha256':DECODER_REVISION,'target_effective_displacement':float(target_displacement)}); tx=json.loads(txpath.read_text()); tx.update({'candidate_step':auth['candidate_step'],'basis_sha256':hashlib.sha256(Path(BASIS).read_bytes()).hexdigest(),'projection_sha256':PROJECTION_SHA256,'decoder_sha256':DECODER_REVISION,'target_effective_displacement':float(target_displacement),'output':str((root/'candidate.pt').resolve())}); atomic_json(txpath,tx); atomic_json(txpath.with_suffix('.authorization.json'),auth); consume_authorization(txpath,auth)
     out=root/'candidate.pt'
     if worker_command is not None:
+        protocol=sha256_path(Path(OPTIMIZER_PROTOCOL)); manifest=sha256_path(Path(MANIFEST)); auth['protocol_sha256']=protocol; auth['manifest_sha256']=manifest; tx=json.loads(txpath.read_text()); tx['protocol_sha256']=protocol; tx['manifest_sha256']=manifest; atomic_json(txpath,tx); atomic_json(txpath.with_suffix('.authorization.json'),auth)
         command=list(worker_command)+['--checkpoint',str(pre),'--output',str(out),'--step',str(auth['candidate_step']),'--target-displacement',str(target_displacement),'--transaction',str(txpath),'--authorization',str(txpath.with_suffix('.authorization.json'))]
         receipt=execute_monitored_worker(command,receipt_path=txpath.with_suffix('.receipt.json'),timeout=min(300.0,estimate))
     else:
@@ -178,7 +185,7 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
         validate_training_acceptance(pmetrics)
         if max_absolute is not None and measured['absolute_from_zero']>max_absolute: raise RuntimeError('absolute displacement exceeded')
     except Exception:
-        transition(txpath,'REJECTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='REJECTED'); raise
+        transition(txpath,'REJECTED'); settle_once(ledger,txpath,elapsed=None,status='REJECTED'); raise
     transition(txpath,'CANDIDATE_VERIFIED',displacement=measured)
     if crash_point=='during_promotion': raise RuntimeError('injected crash during promotion')
     promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='COMPLETED'); transition(txpath,'SETTLED')
