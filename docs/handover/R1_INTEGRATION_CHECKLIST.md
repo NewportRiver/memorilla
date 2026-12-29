@@ -37,6 +37,7 @@ Completed:
 - [x] Monitored receipts fail closed on nonzero worker return codes and deadline violations; timeout receipt recovery test passes; complete targeted suite: 80 passed.
 - [x] CLI execute mode runs an explicitly supplied monitored command and persists a validated receipt; direct `/bin/true` execution verified; complete targeted suite: 80 passed.
 - [x] CLI execute requires persisted transaction and authorization paths and forwards both to the real worker command; parent artifact presence verified.
+- [x] Full isolated engineering suite passes: 314 passed, 21 warnings, 18 subtests; live preflight preserves 300-second reservation and reports 4125.270569022978 seconds available.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`

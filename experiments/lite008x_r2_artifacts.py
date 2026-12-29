@@ -31,6 +31,8 @@ def publish(path, obj):
     # where supported. Android Termux may omit os.link; after an explicit target
     # existence check, rename is the compatible atomic publication primitive.
     if path.exists():
+        marker = path.with_name(path.name + '.incomplete')
+        marker.write_bytes(raw)
         raise FileExistsError(path)
     if hasattr(os, 'link'):
         os.link(tmp, path)
