@@ -5,6 +5,7 @@ checkpoints. All durable records use atomic replacement and are idempotent.
 """
 from __future__ import annotations
 import hashlib, json, os, time, uuid
+import torch
 from pathlib import Path
 
 STATES={'RESERVED':{'AUTHORIZED','FAILED','INTERRUPTED'},'AUTHORIZED':{'RUNNING','FAILED','INTERRUPTED'},'RUNNING':{'WORKER_COMPLETED','FAILED','INTERRUPTED'},'WORKER_COMPLETED':{'RESOURCE_ACCEPTED','REJECTED','FAILED'},'RESOURCE_ACCEPTED':{'CANDIDATE_VERIFIED','REJECTED','FAILED'},'CANDIDATE_VERIFIED':{'PROMOTED','REJECTED','FAILED'},'PROMOTED':{'SETTLED','FAILED'},'SETTLED':set(),'REJECTED':set(),'FAILED':set(),'INTERRUPTED':set()}
@@ -161,6 +162,9 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     out=root/'candidate.pt'; worker(auth,out); receipt={'elapsed_seconds':elapsed_seconds,'returncode':0,'rss_bytes':0,'available_memory_bytes':768*1024*1024,'numerical_intra_threads':1,'numerical_inter_threads':1,'os_threads':1,'rolling_cpu_cores':1.0,'wall_seconds':elapsed_seconds,'cpu_seconds':elapsed_seconds}; validate_resource_receipt(receipt); persist_receipt(txpath, receipt); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
     try:
         measured=validate_candidate(out,txpath,auth['candidate_step'],target_displacement,max_cumulative,predecessor_path=pre,original_path=start,features=features,protocol_sha=protocol,manifest_sha=manifest,authorization=auth)
+        pmetrics=torch.load(out,map_location='cpu',weights_only=True).get('training_metrics')
+        if pmetrics is None: raise RuntimeError('training acceptance metrics missing')
+        validate_training_acceptance(pmetrics)
         if max_absolute is not None and measured['absolute_from_zero']>max_absolute: raise RuntimeError('absolute displacement exceeded')
     except Exception:
         transition(txpath,'REJECTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='REJECTED'); raise

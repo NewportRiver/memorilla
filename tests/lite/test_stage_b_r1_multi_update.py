@@ -14,13 +14,13 @@ def test_three_attempt_lineage_and_accounting(tmp_path):
     scale=.1/(576**.5)
     def worker(auth, output):
         d=torch.load(f['accepted'],map_location='cpu',weights_only=True)['D']
-        torch.save({'D':d+scale,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':'r1-protocol','optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest'},output)
+        torch.save({'D':d+scale,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':'r1-protocol','optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest','training_metrics':{'orientations':[{'pre_loss':2,'post_loss':1,'pre_correct':False,'post_correct':True} for _ in range(8)],'mean_pre_loss':2,'mean_post_loss':1}},output)
     f['worker']=worker
     a=run_attempt(**f,target_displacement=.1,features=torch.eye(8),elapsed_seconds=1,attempt_id=1)
     # Rejected second attempt uses a nonfinite candidate and must preserve the accepted pointer.
     def reject(auth, output):
         d=torch.load(f['accepted'],map_location='cpu',weights_only=True)['D']
-        torch.save({'D':d+scale*10,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':'r1-protocol','optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest'},output)
+        torch.save({'D':d+scale*10,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':'r1-protocol','optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest','training_metrics':{'orientations':[{'pre_loss':2,'post_loss':1,'pre_correct':False,'post_correct':True} for _ in range(8)],'mean_pre_loss':2,'mean_post_loss':1}},output)
     f['worker']=reject
     try: run_attempt(**f,target_displacement=.1,features=torch.eye(8),elapsed_seconds=1,attempt_id=2)
     except Exception: pass

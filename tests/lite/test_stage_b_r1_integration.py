@@ -14,7 +14,7 @@ def fixture(tmp_path, *, worker_status='accepted', displacement=.1):
     def worker(auth, output):
         if worker_status=='crash': raise RuntimeError('fixture crash')
         candidate=D+displacement
-        torch.save({'D':candidate,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':auth['protocol_sha256'],'manifest_sha256':auth['manifest_sha256'],'reported_effective_displacement':displacement,'optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest','metrics':{'finite':True}},output)
+        torch.save({'D':candidate,'predecessor_sha256':auth['predecessor_sha256'],'candidate_step':auth['candidate_step'],'protocol_sha256':auth['protocol_sha256'],'manifest_sha256':auth['manifest_sha256'],'reported_effective_displacement':displacement,'optimizer_protocol_sha256':'r1-protocol','manifest_sha256':'r1-training-manifest','metrics':{'finite':True},'training_metrics':{'orientations':[{'pre_loss':2.0,'post_loss':1.0,'pre_correct':False,'post_correct':True} for _ in range(8)],'mean_pre_loss':2.0,'mean_post_loss':1.0}},output)
     return dict(root=root,ledger=ledger,pre=pre,start=start,accepted=accepted,worker=worker)
 
 
