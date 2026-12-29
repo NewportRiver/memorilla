@@ -78,15 +78,28 @@ def promote_checkpoint(candidate, destination, *, expected_predecessor, expected
  state={k:v for k,v in p.items() if k in ('D','optimizer_step','schedule_position','schema')}; state.update({'schema':'LITE-008-STAGE-B-R1-CHECKPOINT-v1','predecessor_sha256':expected_predecessor,'optimizer_updates':0})
  tmp=destination.with_name(destination.name+'.tmp'); torch.save(state,tmp); os.replace(tmp,destination); return sha256_path(destination)
 
+def persist_receipt(tx_path, receipt):
+ tx_path=Path(tx_path); tx=json.loads(tx_path.read_text())
+ if 'elapsed_seconds' not in receipt or float(receipt['elapsed_seconds']) < 0: raise RuntimeError('invalid durable resource receipt')
+ tx['resource_receipt']=dict(receipt); tx['receipt_sha256']=hashlib.sha256(json.dumps(receipt,sort_keys=True).encode()).hexdigest(); atomic_json(tx_path,tx); return tx
+
 def settle_once(ledger_path, tx_path, *, elapsed, status):
- ledger_path=Path(ledger_path); tx_path=Path(tx_path); tx=json.loads(tx_path.read_text())
- if tx.get('settled'): return json.loads(ledger_path.read_text())
- ledger=json.loads(ledger_path.read_text()); rid=tx.get('reservation_id'); units=[u for u in ledger.get('work_units',[]) if u.get('reservation_id')==rid or u.get('attempt_id')==tx.get('attempt_id')]
- if units:
-  for u in units: u.update({'status':status,'elapsed_seconds':elapsed,'settled_by':'r1-parent'})
-  ledger['reserved_seconds']=max(0.0,float(ledger.get('reserved_seconds',0))-float(units[0].get('estimate',300)))
-  ledger['actual_seconds']=float(ledger.get('actual_seconds',0))+float(elapsed)
- atomic_json(ledger_path,ledger); tx['settled']=True; tx['settled_at']=time.time(); atomic_json(tx_path,tx); return ledger
+ ledger_path=Path(ledger_path); tx_path=Path(tx_path); tx=json.loads(tx_path.read_text()); ledger=json.loads(ledger_path.read_text())
+ if tx.get('settlement_id') in ledger.get('settlements',{}): return ledger
+ if tx.get('settled'): return ledger
+ receipt=tx.get('resource_receipt')
+ if receipt is None: raise RuntimeError('cannot settle without durable resource receipt')
+ measured=float(receipt['elapsed_seconds'])
+ if elapsed is not None and abs(float(elapsed)-measured)>1e-9: raise RuntimeError('settlement elapsed conflicts with receipt')
+ rid=tx.get('reservation_id'); units=[u for u in ledger.get('work_units',[]) if u.get('reservation_id')==rid]
+ if len(units)!=1: raise RuntimeError('reservation must match exactly one ledger unit')
+ if float(ledger.get('reserved_seconds',0)) < float(units[0].get('estimate',0)): raise RuntimeError('inconsistent reservation balance')
+ sid=tx.get('settlement_id') or f'settlement-{tx["attempt_id"]}'
+ if sid in ledger.setdefault('settlements',{}): return ledger
+ units[0].update({'status':status,'elapsed_seconds':measured,'settled_by':'r1-parent','settlement_id':sid})
+ ledger['reserved_seconds']=float(ledger.get('reserved_seconds',0))-float(units[0].get('estimate',0)); ledger['actual_seconds']=float(ledger.get('actual_seconds',0))+measured
+ ledger['settlements'][sid]={'attempt_id':tx['attempt_id'],'reservation_id':rid,'elapsed_seconds':measured,'status':status}
+ atomic_json(ledger_path,ledger); tx['settled']=True; tx['settlement_id']=sid; tx['settled_at']=time.time(); atomic_json(tx_path,tx); return ledger
 
 
 def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training', attempt_id=None):
@@ -98,9 +111,9 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
                 tx=json.loads(p.read_text())
                 if tx.get('state')=='SETTLED': return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
                 if tx.get('state')=='PROMOTED':
-                    settle_once(ledger,p,elapsed=0,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                    settle_once(ledger,p,elapsed=None,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
                 if tx.get('state')=='CANDIDATE_VERIFIED':
-                    cand=root/'candidate.pt'; promote_checkpoint(cand,accepted,expected_predecessor=tx['predecessor_sha256'],expected_step=tx.get('candidate_step',1)); transition(p,'PROMOTED'); settle_once(ledger,p,elapsed=0,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+                    cand=root/'candidate.pt'; promote_checkpoint(cand,accepted,expected_predecessor=tx['predecessor_sha256'],expected_step=tx.get('candidate_step',1)); transition(p,'PROMOTED'); settle_once(ledger,p,elapsed=None,status='COMPLETED'); transition(p,'SETTLED'); return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
             except (json.JSONDecodeError,KeyError): pass
     for p in txdir.glob('*.json'):
         try:
@@ -115,7 +128,7 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     tx=json.loads(txpath.read_text()); led.setdefault('work_units',[]).append({'reservation_id':rid,'attempt_id':tx['attempt_id'],'estimate':estimate,'status':'reserved'}); led['reserved_seconds']=reserved+estimate; atomic_json(ledger,led)
     if crash_point=='after_ledger_publication': raise RuntimeError('injected crash after ledger publication')
     auth=authorize(txpath,step=int(led.get('accepted_steps',0))+1,output=root/'candidate.pt',record='fixture',orientation='a'); auth.update({'candidate_step':int(led.get('accepted_steps',0))+1,'predecessor_sha256':predecessor,'protocol_sha256':protocol,'manifest_sha256':manifest}); atomic_json(txpath.with_suffix('.authorization.json'),auth); consume_authorization(txpath,auth)
-    out=root/'candidate.pt'; worker(auth,out); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
+    out=root/'candidate.pt'; worker(auth,out); persist_receipt(txpath, {'elapsed_seconds':elapsed_seconds,'returncode':0,'rss_bytes':0,'cpu_seconds':elapsed_seconds}); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
     try:
         measured=validate_candidate(out,txpath,auth['candidate_step'],target_displacement,max_cumulative,predecessor_path=pre,original_path=start,features=features,protocol_sha=protocol,manifest_sha=manifest,authorization=auth)
         if max_absolute is not None and measured['absolute_from_zero']>max_absolute: raise RuntimeError('absolute displacement exceeded')
