@@ -31,8 +31,8 @@ def test_complete_rejected_transaction(tmp_path):
 
 def test_duplicate_authorization_rejection(tmp_path):
     f=fixture(tmp_path)
-    run_attempt(**f, target_displacement=2.4, features=torch.eye(8), elapsed_seconds=1)
-    with pytest.raises(Exception): run_attempt(**f, target_displacement=2.4, features=torch.eye(8), elapsed_seconds=1)
+    run_attempt(**f, target_displacement=2.4, features=torch.eye(8), elapsed_seconds=1, attempt_id=1)
+    with pytest.raises(Exception): run_attempt(**f, target_displacement=2.4, features=torch.eye(8), elapsed_seconds=1, attempt_id=1)
 
 
 def test_stale_predecessor_rejection(tmp_path):

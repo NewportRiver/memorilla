@@ -16,7 +16,10 @@ Completed:
 - [x] Duplicate execution and settlement prevention.
 - [x] Rejected candidate preserves accepted checkpoint.
 - [x] Training partition isolation.
-- [x] Qualified targeted suite: 44 passed.
+- [x] Multi-update lineage: accepted, rejected, accepted.
+- [x] Legitimate settled-attempt continuation distinguished from replay by attempt identity.
+- [x] Normalized synthetic displacement target (`0.10`) and cumulative accepted-update lineage.
+- [x] Qualified targeted suite: 45 passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`

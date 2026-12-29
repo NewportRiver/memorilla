@@ -89,7 +89,7 @@ def settle_once(ledger_path, tx_path, *, elapsed, status):
  atomic_json(ledger_path,ledger); tx['settled']=True; tx['settled_at']=time.time(); atomic_json(tx_path,tx); return ledger
 
 
-def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training'):
+def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training', attempt_id=None):
     root=Path(root); ledger=Path(ledger); pre=Path(pre); start=Path(start); accepted=Path(accepted); txdir=root/'tx'; txdir.mkdir(parents=True,exist_ok=True)
     led=json.loads(ledger.read_text()); hist=float(led.get('historical_charge_seconds',1800)); actual=float(led.get('actual_seconds',0)); reserved=float(led.get('reserved_seconds',0)); estimate=float(elapsed_seconds)
     if recover:
@@ -105,13 +105,13 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     for p in txdir.glob('*.json'):
         try:
             tx=json.loads(p.read_text())
-            if tx.get('state')=='SETTLED': raise RuntimeError('duplicate authorization or completed attempt')
+            if tx.get('state')=='SETTLED' and attempt_id is not None and tx.get('attempt')==attempt_id: raise RuntimeError('duplicate authorization or completed attempt')
         except (json.JSONDecodeError,KeyError): pass
 
     if led.get('historical_attempts',0)>=160: raise RuntimeError('combined historical attempt ceiling')
     if actual+hist+reserved+estimate+float(led.get('evaluation_reserve_seconds',600))>float(led.get('limit_seconds',10800)): raise RuntimeError('resource allowance or evaluation reserve unavailable')
     predecessor=sha256_path(pre); protocol='r1-protocol'; manifest='r1-training-manifest'; rid=f'rid-{uuid.uuid4().hex}'
-    txpath=new_transaction(txdir,predecessor,protocol,manifest,rid,int(led.get('r1_attempts',0))+1)
+    txpath=new_transaction(txdir,predecessor,protocol,manifest,rid,attempt_id if attempt_id is not None else int(led.get('r1_attempts',0))+1)
     tx=json.loads(txpath.read_text()); led.setdefault('work_units',[]).append({'reservation_id':rid,'attempt_id':tx['attempt_id'],'estimate':estimate,'status':'reserved'}); led['reserved_seconds']=reserved+estimate; atomic_json(ledger,led)
     if crash_point=='after_ledger_publication': raise RuntimeError('injected crash after ledger publication')
     auth=authorize(txpath,step=int(led.get('accepted_steps',0))+1,output=root/'candidate.pt',record='fixture',orientation='a'); auth.update({'candidate_step':int(led.get('accepted_steps',0))+1,'predecessor_sha256':predecessor,'protocol_sha256':protocol,'manifest_sha256':manifest}); atomic_json(txpath.with_suffix('.authorization.json'),auth); consume_authorization(txpath,auth)
