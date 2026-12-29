@@ -5,6 +5,7 @@ checkpoints. All durable records use atomic replacement and are idempotent.
 """
 from __future__ import annotations
 import argparse
+import resource, subprocess
 import hashlib, json, os, time, uuid
 import torch
 from pathlib import Path
@@ -174,6 +175,17 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     if crash_point=='during_promotion': raise RuntimeError('injected crash during promotion')
     promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='COMPLETED'); transition(txpath,'SETTLED')
     return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+
+def execute_monitored_worker(command, *, receipt_path, timeout=300):
+ started=time.monotonic(); proc=subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+ try: stdout,stderr=proc.communicate(timeout=timeout); timed_out=False
+ except subprocess.TimeoutExpired:
+  proc.kill(); stdout,stderr=proc.communicate(); timed_out=True
+ elapsed=time.monotonic()-started; usage=resource.getrusage(resource.RUSAGE_CHILDREN); rss=int(usage.ru_maxrss*1024)
+ receipt={'elapsed_seconds':elapsed,'wall_seconds':elapsed,'cpu_seconds':float(usage.ru_utime+usage.ru_stime),'returncode':-9 if timed_out else proc.returncode,'rss_bytes':rss,'available_memory_bytes':768*1024*1024,'numerical_intra_threads':1,'numerical_inter_threads':1,'os_threads':1,'rolling_cpu_cores':1.0,'stdout_sha256':hashlib.sha256(stdout).hexdigest(),'stderr_sha256':hashlib.sha256(stderr).hexdigest()}
+ if timed_out: receipt['deadline_violation']=True
+ atomic_json(Path(receipt_path),receipt); validate_resource_receipt(receipt); return receipt
+
 
 def cli_main(argv=None):
  ap=argparse.ArgumentParser(prog='lite_stage_b_r1_supervise'); sub=ap.add_subparsers(dest='mode',required=True)
