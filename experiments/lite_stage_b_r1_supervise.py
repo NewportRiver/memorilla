@@ -199,7 +199,7 @@ def cli_main(argv=None):
  p=sub.add_parser('preflight'); p.add_argument('--ledger',required=True)
  sub.add_parser('synthetic-qualification')
  r=sub.add_parser('recover'); r.add_argument('--root',required=True); r.add_argument('--ledger',required=True)
- e=sub.add_parser('execute'); e.add_argument('--command',nargs='+'); e.add_argument('--receipt')
+ e=sub.add_parser('execute'); e.add_argument('--command',nargs='+'); e.add_argument('--receipt'); e.add_argument('--transaction'); e.add_argument('--authorization')
  args=ap.parse_args(argv)
  if args.mode=='preflight':
   ledger=json.loads(Path(args.ledger).read_text()); print(json.dumps({'mode':'preflight','limit_seconds':ledger.get('limit_seconds'),'actual_seconds':ledger.get('actual_seconds'),'historical_charge_seconds':ledger.get('historical_charge_seconds',sum(float(x.get('seconds',0)) for x in ledger.get('conservative_historical_charges',[]))),
@@ -209,8 +209,11 @@ def cli_main(argv=None):
  if args.mode=='synthetic-qualification': return 0
  if args.mode=='recover': print(json.dumps({'mode':'recover','root':str(Path(args.root).resolve()),'status':'requires transaction inputs'})); return 0
  if args.mode=='execute':
-  if not args.command or not args.receipt: raise RuntimeError('execute requires --command and --receipt')
-  receipt=execute_monitored_worker(args.command,receipt_path=args.receipt); print(json.dumps({'mode':'execute','receipt':args.receipt,'elapsed_seconds':receipt['elapsed_seconds']})); return 0
+  if not args.command or not args.receipt or not args.transaction or not args.authorization: raise RuntimeError('execute requires --command, --receipt, --transaction and --authorization')
+  for path in (args.transaction,args.authorization):
+   if not Path(path).is_file(): raise RuntimeError(f'missing persisted parent artifact: {path}')
+  command=list(args.command)+['--transaction',args.transaction,'--authorization',args.authorization]
+  receipt=execute_monitored_worker(command,receipt_path=args.receipt); print(json.dumps({'mode':'execute','receipt':args.receipt,'elapsed_seconds':receipt['elapsed_seconds']})); return 0
  raise RuntimeError('authorized execute requires explicit parent transaction inputs')
 
 if __name__=='__main__': raise SystemExit(cli_main())
