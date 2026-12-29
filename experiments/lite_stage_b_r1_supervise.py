@@ -136,7 +136,7 @@ def settle_once(ledger_path, tx_path, *, elapsed, status):
  atomic_json(ledger_path,ledger); tx['settled']=True; tx['settlement_id']=sid; tx['settled_at']=time.time(); atomic_json(tx_path,tx); return ledger
 
 
-def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training', attempt_id=None):
+def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displacement, features, elapsed_seconds, max_cumulative=4.0, max_absolute=None, recover=False, crash_point=None, partition='training', attempt_id=None, worker_command=None):
     root=Path(root); ledger=Path(ledger); pre=Path(pre); start=Path(start); accepted=Path(accepted); txdir=root/'tx'; txdir.mkdir(parents=True,exist_ok=True)
     led=json.loads(ledger.read_text()); hist=float(led.get('historical_charge_seconds',1800)); actual=float(led.get('actual_seconds',0)); reserved=float(led.get('reserved_seconds',0)); estimate=float(elapsed_seconds)
     if recover:
@@ -162,7 +162,12 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     tx=json.loads(txpath.read_text()); led.setdefault('work_units',[]).append({'reservation_id':rid,'attempt_id':tx['attempt_id'],'estimate':estimate,'status':'reserved'}); led['reserved_seconds']=reserved+estimate; atomic_json(ledger,led)
     if crash_point=='after_ledger_publication': raise RuntimeError('injected crash after ledger publication')
     auth=authorize(txpath,step=int(led.get('accepted_steps',0))+1,output=root/'candidate.pt',record='fixture',orientation='a'); auth.update({'candidate_step':int(led.get('accepted_steps',0))+1,'predecessor_sha256':predecessor,'protocol_sha256':protocol,'manifest_sha256':manifest,'basis_sha256':hashlib.sha256(Path(BASIS).read_bytes()).hexdigest(),'projection_sha256':PROJECTION_SHA256,'decoder_sha256':DECODER_REVISION,'target_effective_displacement':float(target_displacement)}); tx=json.loads(txpath.read_text()); tx.update({'candidate_step':auth['candidate_step'],'basis_sha256':hashlib.sha256(Path(BASIS).read_bytes()).hexdigest(),'projection_sha256':PROJECTION_SHA256,'decoder_sha256':DECODER_REVISION,'target_effective_displacement':float(target_displacement),'output':str((root/'candidate.pt').resolve())}); atomic_json(txpath,tx); atomic_json(txpath.with_suffix('.authorization.json'),auth); consume_authorization(txpath,auth)
-    out=root/'candidate.pt'; worker(auth,out); receipt={'elapsed_seconds':elapsed_seconds,'returncode':0,'rss_bytes':0,'available_memory_bytes':768*1024*1024,'numerical_intra_threads':1,'numerical_inter_threads':1,'os_threads':1,'rolling_cpu_cores':1.0,'wall_seconds':elapsed_seconds,'cpu_seconds':elapsed_seconds}; validate_resource_receipt(receipt); persist_receipt(txpath, receipt); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
+    out=root/'candidate.pt'
+    if worker_command is not None:
+        receipt=execute_monitored_worker(worker_command,receipt_path=txpath.with_suffix('.receipt.json'),timeout=min(300.0,estimate))
+    else:
+        worker(auth,out); receipt={'elapsed_seconds':elapsed_seconds,'returncode':0,'rss_bytes':0,'available_memory_bytes':768*1024*1024,'numerical_intra_threads':1,'numerical_inter_threads':1,'os_threads':1,'rolling_cpu_cores':1.0,'wall_seconds':elapsed_seconds,'cpu_seconds':elapsed_seconds}; validate_resource_receipt(receipt)
+    persist_receipt(txpath, receipt); transition(txpath,'WORKER_COMPLETED'); transition(txpath,'RESOURCE_ACCEPTED')
     try:
         measured=validate_candidate(out,txpath,auth['candidate_step'],target_displacement,max_cumulative,predecessor_path=pre,original_path=start,features=features,protocol_sha=protocol,manifest_sha=manifest,authorization=auth)
         pmetrics=torch.load(out,map_location='cpu',weights_only=True).get('training_metrics')
