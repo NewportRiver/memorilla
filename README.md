@@ -1,32 +1,33 @@
-<!-- G4-CONTRASTIVE-STATUS -->
-## Stage B runtime recovery — December 17, 2026
-
-The qualified LITE-008D-R4 interpreter and LITE-008Y Instruct decoder were recovered and verified by revision and SHA-256. A metadata-only latent-memory manifest now separates query-only contextual prefixes from ordinary-text evidence prompts. The corrected latent zero-update receipt reproduces the accepted Stage B objective and records zero optimizer updates. Charged shared-memory learning remains gated on parent-issued reservation and promotion infrastructure.
-
-## December 9 contrastive continuation
-
-The new contrastive Stage A calibration-pair demonstration passed: fresh native-EOS A and B embeddings achieved their required margins and absolute-probability baselines. Original Stage A G3 remains FAIL and closed. G4 projected-memory numerical qualification then failed its frozen full-depth finite-difference gate at both projected operating points; shared Stage B learning was not launched. The mission remains incomplete.
-
-[Contrastive protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Contrastive decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [G4 decision](docs/memorilla-lite/audits/LITE-008-G4-CONTRASTIVE-DECISION.md)
-<!-- /G4-CONTRASTIVE-STATUS -->
-
-<!-- CONTRASTIVE-V1-STATUS -->
-## December 9 contrastive continuation
-
-Original Stage A remains **FAIL**. New contrastive gate: **PASS**. Targeted numerical qualification passed; B 17/24 and A 3/8 attempts charged. Absolute-probability acceptance remains mandatory. Mission incomplete; no generalization or production-readiness claim.
-
-[Protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Measured decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [All trajectories](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-TRAJECTORIES.json)
-<!-- /CONTRASTIVE-V1-STATUS -->
-
 # Memorilla-Lite — Android Associative Memory Research
 
 **Newport River Company** · Open Research. Innovation. Imagination.
 
 An experimental, resource-constrained adaptation of Stanford's [Memorilla](https://github.com/snap-stanford/memorilla) research, investigating trainable query-conditioned memory on Android ARM64 / Termux.
 
-**Status (December 5, 2026):** Full-depth native-EOS gradient qualification passed on Android; the authorized individual-memory schedule ended without factual-B reversal (Stage A FAIL). Shared learned memory, factual generalization and production readiness remain unqualified.
+**Status (December 29, 2026):** CPU-only shared latent-memory optimization demonstrated on Android. R1 scientific acceptance failed; factual generalization and production readiness remain unqualified.
 
 **Previous verified experimental snapshot:** [`56560bbf`](https://github.com/NewportRiver/memorilla/commit/56560bbf99e75d6ec23af35ce65ab06b550767f9) (December 4 report). See the [standalone mission report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R2.md) and [mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json).
+
+## Latest research milestone — December 29, 2026
+
+Stage B R1 completed three accepted sequential corrective updates (0.01, 0.05, 0.10 effective displacement); the 0.20 candidate was rejected for exceeding the frozen individual degradation tolerance. This was sequential learning, not a valid common-point comparison.
+
+| Result | Reported outcome |
+|---|---|
+| Isolated engineering regression suite | 314 passed (21 warnings, 18 subtests) |
+| Accepted corrective updates | 3 |
+| Training complete factual reversals | 1/4 |
+| Fresh-confirmation complete factual reversals | 0/4 |
+| Required threshold | 3/4 in each partition |
+| Scientific decision | **FAIL — SCIENTIFIC_ACCEPTANCE_FAILURE** |
+
+All eight training orientation margins improved relative to the reported zero-D baseline; five of eight confirmation margins improved. Absolute correct-answer probabilities remain very low. Candidate acceptance does not establish factual recall or generalization.
+
+The selected checkpoint was unchanged during frozen evaluation. The report records no protected holdout access. The published decision contains three transaction entries rather than four, missing candidate identities/targets, and integrity checks rather than full scientific control results; final evaluation resource settlement also requires reconciliation.
+
+**Next research direction:** offline failure analysis and comparison with upstream query-conditioned multi-slot memory. Representation capacity, objective alignment and optimization exposure remain competing hypotheses. No successor training is authorized by this README.
+
+[Final decision and numerical results](docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-FINAL-DECISION.json) · [Experiment report](docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-EXPERIMENT-REPORT.md) · [Engineering checklist](docs/handover/R1_INTEGRATION_CHECKLIST.md)
 
 ## Research objective
 
@@ -56,24 +57,24 @@ The current decoder experiment is a separate, one-slot research pathway. It does
 flowchart TD
  E[Authoritative evidence] --> M[Frozen MiniLM encoder]
  M --> R[SQLite retrieval and evidence references]
- R -. Proposed shared-memory pathway .-> P[Immutable projection plus compact residual]
- P -. Stage B pending .-> Z[External 576-dimensional memory slot]
+ R --> P[Immutable projection plus compact residual]
+ P --> Z[External 576-dimensional memory slot]
  N[Native Instruct EOS] --> Z
  Q[Query without factual text] --> L[Frozen SmolLM Instruct decoder]
  Z --> L
  L --> S[Complete causal candidate scores]
  S --> F[Functional answer loss]
  F --> V[Layerwise memory gradient]
- V --> U[Stage A embedding update]
+ V --> U[External memory parameter update]
  U --> Z
- U --> C[Experimental checkpoint and Adam state]
+ U --> C[Experimental checkpoint and transaction evidence]
 ```
 
-In Stage A, separately optimized memory embeddings are initialized from the same native Instruct EOS; evidence text is excluded from the latent decoder prompt. The proposed Stage B representation uses the frozen 384-dimensional MiniLM feature, immutable 576 × 384 projection and a trainable compact residual of rank at most eight. Shared residual training has not started.
+In Stage A, separately optimized memory embeddings are initialized from the same native Instruct EOS; evidence text is excluded from the latent decoder prompt. The proposed Stage B representation uses the frozen 384-dimensional MiniLM feature, immutable 576 × 384 projection and a trainable compact residual of rank at most eight. Shared residual training was executed in Stage B and R1; neither met scientific acceptance.
 
 The Android scientific runtime uses frozen BF16 decoder weights with one temporary FP32 layer at a time, detached hidden-state checkpoints and backward recomputation. Only external memory parameters are trainable. Full-vocabulary probabilities are calculated at the required causal prediction positions.
 
-## Current scientific progress — December 5, 2026
+## Historical scientific progress — December 5, 2026 (superseded status)
 
 Latest continuation: [R3 consolidated report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R3.md) and [measured evidence](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-R3-EVIDENCE.json). CPU-consumption policy qualified; B resumed and exhausted its unchanged authorized schedule without reversal.
 
@@ -140,9 +141,9 @@ B's objective decreased, but the correct margin remained negative after its auth
 
 **Qualified CPU policy:** normal scheduler migration; affinity telemetry only; ten-second rolling process CPU consumption limited to 1.05 core-equivalents; final wait4 accounting; two OS threads maximum; one numerical worker. This is monitored consumption, not hard physical single-core isolation. 11 policy tests and 7 receipt/integrity tests passed, followed by a zero-update frozen-Instruct confirmation. The preserved first confirmation failed on a redundant thread-setting call; its repaired retry passed.
 
-**Current blocker:** B exhausted its 16 charged attempts without the required +0.1 margin. Shared-memory qualification/training remains gated. The affinity blocker is resolved, but the mission is not complete.
+**Historical blocker:** B exhausted its 16 charged attempts without the required +0.1 margin. Shared-memory qualification/training remains gated. The affinity blocker is resolved, but the mission is not complete.
 
-**Next action:** preserve the failed schedule and checkpoints; establish a new prospective scientific design and authorization before any additional B training. Do not retrain A, refund failures, increase caps or launch Stage B. Production, unrestricted recall and generalization remain unqualified.
+**Historical next action:** preserve the failed schedule and checkpoints; establish a new prospective scientific design and authorization before any additional B training. Do not retrain A, refund failures, increase caps or launch Stage B. Production, unrestricted recall and generalization remain unqualified.
 
 ## Development roadmap
 
@@ -155,7 +156,7 @@ B's objective decreased, but the correct margin remained negative after its auth
 | LITE-005 Retrieval baseline | Complete, corrected audit retained |
 | LITE-006 Neural memory architecture | Complete |
 | LITE-007 Associative memory training | LITE-007L executed; engineering audit and scientific report recorded |
-| LITE-008 Latent token injection | G4 PASS: exact operating points, full-depth native forward AD, backend equivalence, finite differences; Stage B blocked pending frozen manifest and parent-enforced worker |
+| LITE-008 Latent token injection | G4 PASS; Stage B and R1 executed; scientific acceptance FAIL; offline architectural review next |
 | LITE-009 Resource optimization | Scientific CPU-consumption monitoring qualified; production qualification pending |
 | LITE-010 Hierarchical scaling | Pending |
 | LITE-011 Cognitive evaluation | Pending |
@@ -219,7 +220,7 @@ Use bounded sequential batches if needed. Do not launch training automatically. 
 - [Encoder audit](docs/memorilla-lite/audits/LITE-003-ENCODER.md)
 - [Final training acceptance](docs/memorilla-lite/audits/LITE-007-FINAL-ACCEPTANCE.md)
 - [Latent conditioning readiness (historical)](docs/memorilla-lite/audits/LITE-008-READINESS.md)
-- [Latest standalone mission scientific report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R3.md)
+- [Historical standalone mission scientific report](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-COMPLETION-REPORT-R3.md)
 - [Current mission checkpoint](docs/memorilla-lite/audits/MEMORILLA-LITE-MISSION-CHECKPOINT.json)
 - [R2 evidence manifest](docs/memorilla-lite/audits/MEMORILLA-LITE-STANDALONE-R2-EVIDENCE.json)
 
@@ -230,6 +231,32 @@ Contributions should preserve evidence provenance, deterministic evaluation, res
 ## Attribution and licensing
 
 This independent research fork builds on Stanford's Memorilla project. See the [original paper](https://arxiv.org/abs/2610.21375), [research website](https://memory.stanford.edu/) and [repository license](LICENSE). External model weights and datasets may have separate licensing terms.
+
+
+## Historical December 9–17 continuation notes
+
+The following notes preserve earlier gate decisions; their pending-work statements are superseded by the December 29 results above.
+
+<!-- G4-CONTRASTIVE-STATUS -->
+## Stage B runtime recovery — December 17, 2026
+
+The qualified LITE-008D-R4 interpreter and LITE-008Y Instruct decoder were recovered and verified by revision and SHA-256. A metadata-only latent-memory manifest now separates query-only contextual prefixes from ordinary-text evidence prompts. The corrected latent zero-update receipt reproduces the accepted Stage B objective and records zero optimizer updates. Charged shared-memory learning remains gated on parent-issued reservation and promotion infrastructure.
+
+## December 9 contrastive continuation
+
+The new contrastive Stage A calibration-pair demonstration passed: fresh native-EOS A and B embeddings achieved their required margins and absolute-probability baselines. Original Stage A G3 remains FAIL and closed. G4 projected-memory numerical qualification then failed its frozen full-depth finite-difference gate at both projected operating points; shared Stage B learning was not launched. The mission remains incomplete.
+
+[Contrastive protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Contrastive decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [G4 decision](docs/memorilla-lite/audits/LITE-008-G4-CONTRASTIVE-DECISION.md)
+<!-- /G4-CONTRASTIVE-STATUS -->
+
+<!-- CONTRASTIVE-V1-STATUS -->
+## December 9 contrastive continuation
+
+Original Stage A remains **FAIL**. New contrastive gate: **PASS**. Targeted numerical qualification passed; B 17/24 and A 3/8 attempts charged. Absolute-probability acceptance remains mandatory. Mission incomplete; no generalization or production-readiness claim.
+
+[Protocol](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-PROTOCOL.md) · [Measured decision](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-DECISION.md) · [All trajectories](docs/memorilla-lite/audits/LITE-008-STAGE-A-CONTRASTIVE-TRAJECTORIES.json)
+<!-- /CONTRASTIVE-V1-STATUS -->
+
 
 ---
 
