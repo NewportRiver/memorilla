@@ -38,6 +38,8 @@ Completed:
 - [x] CLI execute mode runs an explicitly supplied monitored command and persists a validated receipt; direct `/bin/true` execution verified; complete targeted suite: 80 passed.
 - [x] CLI execute requires persisted transaction and authorization paths and forwards both to the real worker command; parent artifact presence verified.
 - [x] Full isolated engineering suite passes: 314 passed, 21 warnings, 18 subtests; live preflight preserves 300-second reservation and reports 4125.270569022978 seconds available.
+- [x] Real worker command binding now appends checkpoint/output/step/displacement/transaction/authorization arguments inside `run_attempt`; focused controller suite: 34 passed.
+- [!] Real decoder cycle blocked: the frozen manifest exposes `projected_feature` metadata only, while `lite_stage_b1_r1_worker.py` requires per-orientation `feature_vectors`; no decoder execution or scientific charge was completed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`

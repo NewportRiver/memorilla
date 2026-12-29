@@ -2,7 +2,7 @@
   "phase": "engineering",
   "completed": ["multi_update_lineage", "durable_receipt_settlement", "resource_receipt_validation_and_controller_gate", "scientific_training_acceptance_validator", "real_worker_authorization_binding", "supervisor_cli_modes"],
   "remaining": ["scientific_candidate_acceptance", "real_worker_integration", "cli_modes", "evaluator_controls", "authorized_experiment"],
-  "latest_commit": "9cbc268",
+  "latest_commit": "ae5d47c",
   "accepted_checkpoint_identity": "runtime-derived; preserve authoritative checkpoint",
   "ledger_identity": "$HOME/.cache/memorilla-lite/LITE-008Z-update-ledger.json",
   "next_command": "$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite ..."
