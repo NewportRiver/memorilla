@@ -107,6 +107,7 @@ def validate_resource_receipt(receipt):
  if int(receipt['numerical_intra_threads'])!=1 or int(receipt['numerical_inter_threads'])!=1: raise RuntimeError('numerical thread policy violated')
  if int(receipt['os_threads'])>2: raise RuntimeError('OS thread ceiling exceeded')
  if float(receipt['rolling_cpu_cores'])>1.05: raise RuntimeError('rolling CPU allowance exceeded')
+ if int(receipt['returncode'])!=0 or receipt.get('deadline_violation'): raise RuntimeError('worker execution or deadline violated')
  if float(receipt['wall_seconds'])>300: raise RuntimeError('hard deadline exceeded')
  if float(receipt['elapsed_seconds'])<0: raise RuntimeError('invalid elapsed receipt')
  return True
