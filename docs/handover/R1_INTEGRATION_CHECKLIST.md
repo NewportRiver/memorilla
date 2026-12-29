@@ -29,6 +29,7 @@ Completed:
 - [x] Worker rejects transactions lacking complete persisted identity bindings before decoder loading; complete targeted suite: 76 passed.
 - [x] Evaluator freezes and re-hashes the checkpoint between training and fresh-confirmation evaluation; complete targeted suite: 76 passed.
 - [x] Parent controller persists worker artifact identity bindings (basis, projection, decoder, displacement target and output) in transaction and authorization records; complete targeted suite: 76 passed.
+- [x] Parent controller binds basis/projection/decoder to qualified runtime hashes/revision rather than placeholders; complete targeted suite: 76 passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`
