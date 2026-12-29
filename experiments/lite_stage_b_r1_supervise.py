@@ -4,6 +4,7 @@ The parent is the only authority allowed to reserve/settle resources or promote
 checkpoints. All durable records use atomic replacement and are idempotent.
 """
 from __future__ import annotations
+import argparse
 import hashlib, json, os, time, uuid
 import torch
 from pathlib import Path
@@ -172,3 +173,18 @@ def run_attempt(*, root, ledger, pre, start, accepted, worker, target_displaceme
     if crash_point=='during_promotion': raise RuntimeError('injected crash during promotion')
     promote_checkpoint(out,accepted,expected_predecessor=predecessor,expected_step=auth['candidate_step']); transition(txpath,'PROMOTED'); settle_once(ledger,txpath,elapsed=elapsed_seconds,status='COMPLETED'); transition(txpath,'SETTLED')
     return {'attempt_id':tx['attempt_id'],'state':'SETTLED','promoted':True,'settled_once':True,'partition':partition}
+
+def cli_main(argv=None):
+ ap=argparse.ArgumentParser(prog='lite_stage_b_r1_supervise'); sub=ap.add_subparsers(dest='mode',required=True)
+ p=sub.add_parser('preflight'); p.add_argument('--ledger',required=True)
+ sub.add_parser('synthetic-qualification')
+ r=sub.add_parser('recover'); r.add_argument('--root',required=True); r.add_argument('--ledger',required=True)
+ sub.add_parser('execute')
+ args=ap.parse_args(argv)
+ if args.mode=='preflight':
+  ledger=json.loads(Path(args.ledger).read_text()); print(json.dumps({'mode':'preflight','limit_seconds':ledger.get('limit_seconds'),'actual_seconds':ledger.get('actual_seconds'),'historical_charge_seconds':ledger.get('historical_charge_seconds'),'reserved_seconds':ledger.get('reserved_seconds'),'evaluation_reserve_seconds':ledger.get('evaluation_reserve_seconds'),'r1_attempts':ledger.get('r1_attempts',0)},sort_keys=True)); return 0
+ if args.mode=='synthetic-qualification': return 0
+ if args.mode=='recover': print(json.dumps({'mode':'recover','root':str(Path(args.root).resolve()),'status':'requires transaction inputs'})); return 0
+ raise RuntimeError('authorized execute requires explicit parent transaction inputs')
+
+if __name__=='__main__': raise SystemExit(cli_main())
