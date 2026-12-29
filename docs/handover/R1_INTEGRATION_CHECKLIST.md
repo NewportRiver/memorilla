@@ -32,6 +32,7 @@ Completed:
 - [x] Parent controller binds basis/projection/decoder to qualified runtime hashes/revision rather than placeholders; complete targeted suite: 76 passed.
 - [x] Monitored subprocess adapter persists measured wall/CPU/RSS receipt and validates it before return; complete targeted suite: 77 passed.
 - [x] Parent run_attempt accepts a monitored worker command and persists its measured receipt before RESOURCE_ACCEPTED; complete targeted suite: 77 passed.
+- [x] Real worker CLI rejects incomplete persisted identity bindings before decoder loading; complete targeted suite: 78 passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`
