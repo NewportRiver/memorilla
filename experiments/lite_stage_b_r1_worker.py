@@ -16,6 +16,7 @@ def verify_persisted_authorization(transaction, authorization):
  required=('attempt_id','candidate_step','predecessor_sha256','protocol_sha256','manifest_sha256','basis_sha256','projection_sha256','decoder_sha256','target_effective_displacement','output')
  if transaction.get('state')!='RUNNING' or not transaction.get('authorization_consumed'): raise RuntimeError('worker authorization is not active')
  if any(k not in authorization for k in required): raise RuntimeError('incomplete persisted authorization')
+ if any(k not in transaction for k in required): raise RuntimeError('incomplete transaction identity binding')
  for key in required:
   if key=='target_effective_displacement':
    if abs(float(transaction.get(key,authorization[key]))-float(authorization[key]))>1e-12: raise RuntimeError('authorization displacement mismatch')
