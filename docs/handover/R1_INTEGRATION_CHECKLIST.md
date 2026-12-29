@@ -24,6 +24,7 @@ Completed:
 - [x] Resource receipt validator with Android memory/thread/CPU/deadline rejection tests: 13 focused tests passed.
 - [x] Controller requires validated resource receipt before RESOURCE_ACCEPTED; qualified suite: 58 passed.
 - [x] Scientific training acceptance validator: eight orientations, finite metrics, mean improvement, degradation tolerance and regression protection; qualified suite: 65 passed.
+- [x] Real worker persisted authorization binding before decoder loading; authorization regression suite and complete targeted suite: 74 passed.
 
 Exact command:
 `$HOME/.cache/memorilla-lite/LITE-008D-R4/venv/bin/python -m pytest -q --confcutdir=tests/lite tests/lite/test_stage_b_gradient_methods.py tests/lite/test_stage_b_worker.py tests/lite/test_contrastive_parent.py tests/lite/test_stage_b_r1_integration.py`

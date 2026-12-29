@@ -12,8 +12,21 @@ from experiments.lite_stage_b_worker import latent_slot, parameter_gradient
 from experiments.lite_stage_b_gradient_methods import norm_balanced_direct_update, effective_displacement
 from memorilla_lite_runtime import DECODER, PROJECTION, BASIS, MANIFEST
 
+def verify_persisted_authorization(transaction, authorization):
+ required=('attempt_id','candidate_step','predecessor_sha256','protocol_sha256','manifest_sha256','basis_sha256','projection_sha256','decoder_sha256','target_effective_displacement','output')
+ if transaction.get('state')!='RUNNING' or not transaction.get('authorization_consumed'): raise RuntimeError('worker authorization is not active')
+ if any(k not in authorization for k in required): raise RuntimeError('incomplete persisted authorization')
+ for key in required:
+  if key=='target_effective_displacement':
+   if abs(float(transaction.get(key,authorization[key]))-float(authorization[key]))>1e-12: raise RuntimeError('authorization displacement mismatch')
+  elif str(transaction.get(key,authorization[key])) != str(authorization[key]): raise RuntimeError(f'authorization binding mismatch: {key}')
+ return True
+
+
 def main():
- ap=argparse.ArgumentParser(); ap.add_argument('--checkpoint',required=True); ap.add_argument('--output',required=True); ap.add_argument('--step',type=int,required=True); ap.add_argument('--target-displacement',type=float,required=True); args=ap.parse_args()
+ ap=argparse.ArgumentParser(); ap.add_argument('--checkpoint',required=True); ap.add_argument('--output',required=True); ap.add_argument('--step',type=int,required=True); ap.add_argument('--target-displacement',type=float,required=True); ap.add_argument('--transaction',required=True); ap.add_argument('--authorization',required=True); args=ap.parse_args()
+ transaction=json.loads(Path(args.transaction).read_text()); authorization=json.loads(Path(args.authorization).read_text()); verify_persisted_authorization(transaction,authorization)
+ if float(args.target_displacement)!=float(authorization['target_effective_displacement']): raise RuntimeError('CLI displacement differs from persisted authorization')
  torch.set_num_threads(1)
  state=torch.load(args.checkpoint,map_location='cpu',weights_only=True); before=sha(args.checkpoint); D=state['D'].float().detach().clone()
  if tuple(D.shape)!=(576,8) or not torch.isfinite(D).all(): raise ValueError('invalid predecessor D')

@@ -1,6 +1,6 @@
 {
   "phase": "engineering",
-  "completed": ["multi_update_lineage", "durable_receipt_settlement", "resource_receipt_validation_and_controller_gate", "scientific_training_acceptance_validator"],
+  "completed": ["multi_update_lineage", "durable_receipt_settlement", "resource_receipt_validation_and_controller_gate", "scientific_training_acceptance_validator", "real_worker_authorization_binding"],
   "remaining": ["scientific_candidate_acceptance", "real_worker_integration", "cli_modes", "evaluator_controls", "authorized_experiment"],
   "latest_commit": "pending",
   "accepted_checkpoint_identity": "runtime-derived; preserve authoritative checkpoint",
