@@ -7,7 +7,7 @@ import torch
 ROOT=Path(__file__).resolve().parents[1]; sys.path.insert(0,str(ROOT))
 from experiments.lite_stage_b_worker import latent_slot, zero_D
 from experiments.lite_stage_b_authorized_worker import load, contrastive, sha
-from memorilla_lite_runtime import DECODER, PROJECTION as PROJ, OPTIMIZER_PROTOCOL, MANIFEST
+from memorilla_lite_runtime import DECODER, PROJECTION as PROJ, OPTIMIZER_PROTOCOL, MANIFEST, BASIS
 
 def evaluate(checkpoint, output, manifest_path=None):
     started=time.time(); man,basis=load()
