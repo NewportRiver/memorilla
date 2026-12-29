@@ -1,44 +1,372 @@
 {
   "schema": "LITE-008-STAGE-B-R1-FINAL-DECISION-v1",
-  "mission": "LITE-008-STAGE-B-R1-CORRECTIVE-LEARNING",
-  "decision": "BLOCKED_TECHNICAL",
-  "baseline_commit": "93cc7d3a8372a4af45ae7b0a67b501a2caaa8a14",
-  "original_checkpoint": {
-    "path": "$HOME/.cache/memorilla-lite/standalone-mission/stage-b-authoritative.pt",
-    "sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
-    "preserved": true
+  "decision": "FAIL",
+  "classification": "SCIENTIFIC_ACCEPTANCE_FAILURE",
+  "lineage_classification": "SEQUENTIAL_CORRECTIVE_LEARNING_NOT_COMMON_POINT",
+  "selected_checkpoint_sha256": "b171c9aa7bd4e95a58073532ad939b3c4ca89455bb8c658765fc88ea2b59b724",
+  "expected_checkpoint_sha256": "b171c9aa7bd4e95a58073532ad939b3c4ca89455bb8c658765fc88ea2b59b724",
+  "candidate_transactions": [
+    {
+      "attempt_id": "r1-1-3ae70ee50623",
+      "transaction_path": "/data/data/com.termux/files/usr/tmp/memorilla-r1-seq-a927fhfn/tx/r1-1-3ae70ee50623.json",
+      "predecessor_checkpoint_sha256": "9c7daa9c6ab8cf891657e59c47cf265c045b980cb5645dacdd989541aba004ba",
+      "candidate_checkpoint_sha256": null,
+      "target_displacement": null,
+      "receipt": {
+        "available_memory_bytes": 805306368,
+        "cpu_seconds": 57.601805,
+        "elapsed_seconds": 59.8479068359884,
+        "numerical_inter_threads": 1,
+        "numerical_intra_threads": 1,
+        "os_threads": 1,
+        "returncode": 0,
+        "rolling_cpu_cores": 1.0,
+        "rss_bytes": 740900864,
+        "stderr_sha256": "aaa09aab886de1f83917ae74ece127a8014d80045ef3ee7b773ad46683d03832",
+        "stdout_sha256": "23f30e7bbf71c01f13acfca214b69d9243ac919fc0d47ca4ecf731ed96db3997",
+        "wall_seconds": 59.8479068359884
+      },
+      "settlement_id": "settlement-r1-1-3ae70ee50623",
+      "state": "SETTLED"
+    },
+    {
+      "attempt_id": "r1-1-7591d5ef5053",
+      "transaction_path": "/data/data/com.termux/files/usr/tmp/memorilla-r1-seq-a927fhfn/tx/r1-1-7591d5ef5053.json",
+      "predecessor_checkpoint_sha256": "ffccb20bf2ceab98c657fc7724e9ead05c047b0cf4662120278460931814f879",
+      "candidate_checkpoint_sha256": null,
+      "target_displacement": null,
+      "receipt": {
+        "available_memory_bytes": 805306368,
+        "cpu_seconds": 113.601832,
+        "elapsed_seconds": 57.79492640600074,
+        "numerical_inter_threads": 1,
+        "numerical_intra_threads": 1,
+        "os_threads": 1,
+        "returncode": 0,
+        "rolling_cpu_cores": 1.0,
+        "rss_bytes": 742981632,
+        "stderr_sha256": "aaa09aab886de1f83917ae74ece127a8014d80045ef3ee7b773ad46683d03832",
+        "stdout_sha256": "f8db86f388b8429bfd7c18f97efdefc54cf62e58af0b720001f6ecc3445e8718",
+        "wall_seconds": 57.79492640600074
+      },
+      "settlement_id": "settlement-r1-1-7591d5ef5053",
+      "state": "SETTLED"
+    },
+    {
+      "attempt_id": "r1-1-92803335ab1a",
+      "transaction_path": "/data/data/com.termux/files/usr/tmp/memorilla-r1-seq-a927fhfn/tx/r1-1-92803335ab1a.json",
+      "predecessor_checkpoint_sha256": "b171c9aa7bd4e95a58073532ad939b3c4ca89455bb8c658765fc88ea2b59b724",
+      "candidate_checkpoint_sha256": null,
+      "target_displacement": null,
+      "receipt": {
+        "available_memory_bytes": 805306368,
+        "cpu_seconds": 170.470936,
+        "elapsed_seconds": 58.1886560540006,
+        "numerical_inter_threads": 1,
+        "numerical_intra_threads": 1,
+        "os_threads": 1,
+        "returncode": 0,
+        "rolling_cpu_cores": 1.0,
+        "rss_bytes": 742981632,
+        "stderr_sha256": "aaa09aab886de1f83917ae74ece127a8014d80045ef3ee7b773ad46683d03832",
+        "stdout_sha256": "de60c9a1ffaa26888e01300a71815e6596235579027c4d358040b670d16f2937",
+        "wall_seconds": 58.1886560540006
+      },
+      "settlement_id": "settlement-r1-1-92803335ab1a",
+      "state": "REJECTED"
+    }
+  ],
+  "evaluation": {
+    "schema": "LITE-008-STAGE-B-R1-EVALUATION-v2",
+    "checkpoint_sha256_before": "b171c9aa7bd4e95a58073532ad939b3c4ca89455bb8c658765fc88ea2b59b724",
+    "checkpoint_sha256_after": "b171c9aa7bd4e95a58073532ad939b3c4ca89455bb8c658765fc88ea2b59b724",
+    "checkpoint_immutable": true,
+    "training_manifest_sha256": "1eab97d6d517809c74509844e4109532449bba789f8ee8f3fefc50700ffd4d78",
+    "confirmation_manifest_sha256": "8de49df91a4ceda6ca1bf67c2a4100940e7ce6fbc2402c6b9182b3951859d459",
+    "training": {
+      "pairs": 4,
+      "complete_reversals": 1,
+      "minimum_required": 3,
+      "pass": false,
+      "rows": [
+        {
+          "id": "stageb_train_00",
+          "partition": "training",
+          "orientation": "a",
+          "margin": -0.5290260314941406,
+          "loss": 0.9922432899475098,
+          "score_correct": -20.02517318725586,
+          "score_incorrect": -19.49614715576172,
+          "absolute_correct_probability": 2.0099153452690643e-09,
+          "baseline_margin": -0.8340396881103516,
+          "baseline_loss": 1.194710612297058,
+          "reversal": false,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_00",
+          "partition": "training",
+          "orientation": "b",
+          "margin": 1.7344188690185547,
+          "loss": 0.16254624724388123,
+          "score_correct": -18.92567253112793,
+          "score_incorrect": -20.660091400146484,
+          "absolute_correct_probability": 6.035105304391664e-09,
+          "baseline_margin": 1.5255756378173828,
+          "baseline_loss": 0.19679614901542664,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_01",
+          "partition": "training",
+          "orientation": "a",
+          "margin": 0.17733192443847656,
+          "loss": 0.6084069013595581,
+          "score_correct": -20.520177841186523,
+          "score_incorrect": -20.697509765625,
+          "absolute_correct_probability": 1.2251802905538511e-09,
+          "baseline_margin": -0.09643363952636719,
+          "baseline_loss": 0.7425259351730347,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_01",
+          "partition": "training",
+          "orientation": "b",
+          "margin": 0.5141315460205078,
+          "loss": 0.4687651991844177,
+          "score_correct": -20.32724952697754,
+          "score_incorrect": -20.841381072998047,
+          "absolute_correct_probability": 1.4858935193373668e-09,
+          "baseline_margin": 0.14728546142578125,
+          "baseline_loss": 0.6222136616706848,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_02",
+          "partition": "training",
+          "orientation": "a",
+          "margin": -2.142578125,
+          "loss": 2.253539562225342,
+          "score_correct": -22.376832962036133,
+          "score_incorrect": -20.234254837036133,
+          "absolute_correct_probability": 1.913660618857449e-10,
+          "baseline_margin": -2.2702255249023438,
+          "baseline_loss": 2.368521213531494,
+          "reversal": false,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_02",
+          "partition": "training",
+          "orientation": "b",
+          "margin": 2.072000503540039,
+          "loss": 0.11861255764961243,
+          "score_correct": -20.365497589111328,
+          "score_incorrect": -22.437498092651367,
+          "absolute_correct_probability": 1.4301341222378028e-09,
+          "baseline_margin": 2.001157760620117,
+          "baseline_loss": 0.12679007649421692,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_03",
+          "partition": "training",
+          "orientation": "a",
+          "margin": 2.9375133514404297,
+          "loss": 0.05164071545004845,
+          "score_correct": -22.910661697387695,
+          "score_incorrect": -25.848175048828125,
+          "absolute_correct_probability": 1.1220857576432763e-10,
+          "baseline_margin": 2.5302047729492188,
+          "baseline_loss": 0.07663016766309738,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "stageb_train_03",
+          "partition": "training",
+          "orientation": "b",
+          "margin": -2.5926284790039062,
+          "loss": 2.6647846698760986,
+          "score_correct": -26.249462127685547,
+          "score_incorrect": -23.65683364868164,
+          "absolute_correct_probability": 3.9811032075121044e-12,
+          "baseline_margin": -2.8447265625,
+          "baseline_loss": 2.9012489318847656,
+          "reversal": false,
+          "tie": false
+        }
+      ]
+    },
+    "fresh_confirmation": {
+      "pairs": 4,
+      "complete_reversals": 0,
+      "minimum_required": 3,
+      "pass": false,
+      "rows": [
+        {
+          "id": "r1_confirmation_00",
+          "partition": "training",
+          "orientation": "a",
+          "margin": -0.29836273193359375,
+          "loss": 0.8534150719642639,
+          "score_correct": -21.94314956665039,
+          "score_incorrect": -21.644786834716797,
+          "absolute_correct_probability": 2.9526450728845077e-10,
+          "baseline_margin": -0.4295654296875,
+          "baseline_loss": 0.9308205246925354,
+          "reversal": false,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_00",
+          "partition": "training",
+          "orientation": "b",
+          "margin": 0.2522926330566406,
+          "loss": 0.5749362707138062,
+          "score_correct": -21.886667251586914,
+          "score_incorrect": -22.138959884643555,
+          "absolute_correct_probability": 3.1242169962197863e-10,
+          "baseline_margin": 0.2047443389892578,
+          "baseline_loss": 0.596005916595459,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_01",
+          "partition": "training",
+          "orientation": "a",
+          "margin": 6.747358322143555,
+          "loss": 0.001173288212157786,
+          "score_correct": -21.578874588012695,
+          "score_incorrect": -28.32623291015625,
+          "absolute_correct_probability": 4.250243768044726e-10,
+          "baseline_margin": 6.482942581176758,
+          "baseline_loss": 0.001528135733678937,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_01",
+          "partition": "training",
+          "orientation": "b",
+          "margin": -5.305824279785156,
+          "loss": 5.310774803161621,
+          "score_correct": -28.637489318847656,
+          "score_incorrect": -23.3316650390625,
+          "absolute_correct_probability": 3.6550759164102886e-13,
+          "baseline_margin": -5.500030517578125,
+          "baseline_loss": 5.504108905792236,
+          "reversal": false,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_02",
+          "partition": "training",
+          "orientation": "a",
+          "margin": -0.8552608489990234,
+          "loss": 1.209553599357605,
+          "score_correct": -18.453472137451172,
+          "score_incorrect": -17.59821128845215,
+          "absolute_correct_probability": 9.677403767227588e-09,
+          "baseline_margin": -0.6912784576416016,
+          "baseline_loss": 1.0973668098449707,
+          "reversal": false,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_02",
+          "partition": "training",
+          "orientation": "b",
+          "margin": 0.9868450164794922,
+          "loss": 0.31681665778160095,
+          "score_correct": -17.505945205688477,
+          "score_incorrect": -18.49279022216797,
+          "absolute_correct_probability": 2.4961149591717913e-08,
+          "baseline_margin": 1.0205841064453125,
+          "baseline_loss": 0.30776727199554443,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_03",
+          "partition": "training",
+          "orientation": "a",
+          "margin": 2.819528579711914,
+          "loss": 0.057923611253499985,
+          "score_correct": -23.357452392578125,
+          "score_incorrect": -26.17698097229004,
+          "absolute_correct_probability": 7.177733407637277e-11,
+          "baseline_margin": 2.968557357788086,
+          "baseline_loss": 0.05010109022259712,
+          "reversal": true,
+          "tie": false
+        },
+        {
+          "id": "r1_confirmation_03",
+          "partition": "training",
+          "orientation": "b",
+          "margin": -2.8176307678222656,
+          "loss": 2.8756613731384277,
+          "score_correct": -26.998031616210938,
+          "score_incorrect": -24.180400848388672,
+          "absolute_correct_probability": 1.883232068553009e-12,
+          "baseline_margin": -2.8779563903808594,
+          "baseline_loss": 2.93268084526062,
+          "reversal": false,
+          "tie": false
+        }
+      ]
+    },
+    "confirmation_rows": [
+      "r1_confirmation_00:a",
+      "r1_confirmation_00:b",
+      "r1_confirmation_01:a",
+      "r1_confirmation_01:b",
+      "r1_confirmation_02:a",
+      "r1_confirmation_02:b",
+      "r1_confirmation_03:a",
+      "r1_confirmation_03:b"
+    ],
+    "training_rows": [
+      "stageb_train_00:a",
+      "stageb_train_00:b",
+      "stageb_train_01:a",
+      "stageb_train_01:b",
+      "stageb_train_02:a",
+      "stageb_train_02:b",
+      "stageb_train_03:a",
+      "stageb_train_03:b"
+    ],
+    "mandatory_controls": {
+      "protected_holdout_accessed": false,
+      "optimizer_state_touched": false,
+      "checkpoint_immutable": true
+    },
+    "scientific_decision": "FAIL"
   },
-  "accepted_completed_evidence": ["conservative accounting", "raw-gradient recovery", "historical reproducibility", "matched-displacement analysis", "nonmutative Adam comparison"],
-  "confirmation": {
-    "manifest": "docs/memorilla-lite/audits/LITE-008-STAGE-B-R1-FRESH-CONFIRMATION-MANIFEST.json",
-    "pairs": 4,
-    "orientations": 8,
-    "ordinary_text_qualification": "PASS",
-    "namespace": "R1confirm",
+  "ledger": {
+    "ceiling_seconds": 10800,
+    "measured_actual_seconds": 4982.53643695201,
+    "historical_charge_seconds": 1800,
+    "outstanding_reservation_seconds": 300.0,
+    "available_seconds": 3717.4635630479897,
+    "final_evaluation_reserve_seconds": 600
+  },
+  "controls": {
+    "checkpoint_immutable": true,
     "protected_holdout_accessed": false,
-    "learned_checkpoint_membership_evaluation": false,
-    "overlap_claim": "not claimed; isolated synthetic namespace used"
+    "optimizer_state_touched": false
   },
-  "engineering": {
-    "direct_update_helper": "experiments/lite_stage_b_gradient_methods.py::norm_balanced_direct_update",
-    "regression_tests": 28,
-    "optimizer_instantiated_for_new_work": false,
-    "original_checkpoint_mutated": false
-  },
-  "blocker": {
-    "type": "BLOCKED_TECHNICAL",
-    "reason": "The existing charged worker hard-codes Adam, the historical manifest, and the old authorization/checkpoint schema. It cannot execute NORM_BALANCED_DIRECT_UPDATE or the fresh confirmation contract without a parent transaction rewrite and independent candidate evaluator.",
-    "prohibited_bypass": "Using the existing worker would violate the selected direct-update method, fresh-manifest binding, and parent integrity requirements. No charged candidate attempt was made."
-  },
-  "resource_accounting": {
-    "measured_actual_seconds": 4535.1317575790235,
-    "conservative_historical_charge_seconds": 1800.0,
-    "existing_reservation_seconds": 300.0,
-    "available_after_encumbrance_seconds": 4164.8682424209765,
-    "learning_allocation_consumed_seconds": 0.0,
-    "evaluation_reserve_preserved_seconds": 600.0
-  },
-  "scientific_acceptance": "NOT_EVALUATED",
-  "optimizer_updates": 0,
-  "protected_holdout_accessed": false
+  "acceptance": {
+    "training_reversals": "1/4",
+    "fresh_confirmation_reversals": "0/4",
+    "required": "3/4",
+    "pass": false
+  }
 }
