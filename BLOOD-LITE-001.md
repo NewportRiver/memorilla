@@ -10,6 +10,10 @@ NewportRiver/memorilla feature/memorilla-lite-blood from eadc247. No Blood-speci
 - [ ] Native latent learning and resource controller, receipts and exact settlement; separate authorized scientific validation.
 - [ ] Audit complete Python feature coverage, standalone clean Android rebuild, full parity, runtime/RSS/storage measurements and independent acceptance. No prototype completion.
 
+## BLOOD-LITE-002 track evidence
+
+- TLS probe: a Clang/LLD Android AArch64 `_Thread_local` executable ran directly under Bionic and printed `8`, exit `0`. Its PT_TLS alignment is `0x40` and `.tdata` alignment is `64` bytes. The Blood seed compiler executable has PT_TLS alignment `0x10`, `.tdata` alignment `8`, and `.tbss` alignment `16`. This isolates the current failure to the Blood bootstrap/runtime ELF artifact or its link configuration, not a general Android TLS limitation. No ELF header patch has been applied. Next action: inspect the Blood runtime link inputs and reproduce the seed build with a linker alignment correction, then qualify multi-thread isolation.
+
 For each item compile, test, compare with Python and measure, diagnose failures before altering tests, update evidence and next command, commit and push verified changes. For missing language support inspect ~/blood compiler + std and follow AGENTS.md; minimal verified extension and regressions only on NewportRiver/blood compat/memorilla-lite-android. Continue through open items.
 
 Next: implement latent_slot in native/latent.blood, compare against experiments/lite_stage_b_worker.py on synthetic data and rerun below. Seed v0.0.26 linux-arm64 SHA256 archive 5dfb7513c951b806aa32caf6c2bfedefd07e509571634624f5f27062ad219870. Extract blood, share and std-store together to ~/blood-seed. Termux clang 21.1.8 via BLOOD_CC. From repo root:
