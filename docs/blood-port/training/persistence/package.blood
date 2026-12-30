@@ -1,0 +1,4 @@
+Package {
+  name: "blood_persistence"
+  deps: [Dep { name: "sql.sqlite", caps: [.Clock, .Fs, .Stdio] }]
+}

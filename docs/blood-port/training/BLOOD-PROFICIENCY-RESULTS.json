@@ -23,6 +23,7 @@
     "ffi_native_linking": {"status": "passed", "output": "Blood FFI native write", "runtime": "Debian/proot"},
     "mathematical_vectors_softmax": {"status": "passed", "executed": 3, "failed": 0},
     "ranking_gradients_finite_difference": {"status": "passed", "executed": 3, "failed": 0},
+    "sqlite_transactions": {"status": "partial", "official_regression": "passed", "standalone_training": "blocked_by_workspace_dependency_resolution"},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",
