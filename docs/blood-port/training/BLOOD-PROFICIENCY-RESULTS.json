@@ -15,6 +15,8 @@
     "collections_regression": {"status": "passed", "executed": 1, "failed": 0},
     "generics_ownership_errors": {"status": "passed", "output": "sum=6 doubled=12 safe=5 bad=-1"},
     "generics_ownership_errors_regression": {"status": "passed", "executed": 1, "failed": 0},
+    "strings_utf8": {"status": "passed", "output": "text=café naïve bytes=12 words=2 utf8=yes"},
+    "strings_utf8_regression": {"status": "passed", "executed": 1, "failed": 0},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",

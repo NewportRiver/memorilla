@@ -1,0 +1,7 @@
+test "strings utf8 regression" {
+  let text = "café naïve"
+  let bytes = std.bytes.of_str(text)
+  assert bytes.len() == 12
+  assert std.bytes.to_str(bytes)? == text
+  assert text.contains("é")
+}
