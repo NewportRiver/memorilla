@@ -1,0 +1,11 @@
+#include "store.h"
+#include <sqlite3.h>
+#include <stdio.h>
+#include <string.h>
+struct memorilla_store{sqlite3*db;};
+static void er(char*e,uint32_t n,const char*s){if(n)snprintf(e,n,"%s",s?s:"sqlite error");}
+static int sql(sqlite3*d,const char*q,char*e,uint32_t n){char*m=0;int r=sqlite3_exec(d,q,0,0,&m);if(r!=SQLITE_OK){er(e,n,m);sqlite3_free(m);return 0;}return 1;}
+memorilla_store*memorilla_store_open(const char*p,char*e,uint32_t n){if(!p){er(e,n,"null path");return 0;}memorilla_store*s=(memorilla_store*)sqlite3_malloc(sizeof(*s));if(!s){er(e,n,"allocation failed");return 0;}if(sqlite3_open_v2(p,&s->db,SQLITE_OPEN_READWRITE|SQLITE_OPEN_CREATE,0)!=SQLITE_OK){er(e,n,sqlite3_errmsg(s->db));sqlite3_close(s->db);sqlite3_free(s);return 0;}if(!sql(s->db,"PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS documents(id TEXT PRIMARY KEY, text TEXT NOT NULL);",e,n)){memorilla_store_close(s);return 0;}return s;}
+void memorilla_store_close(memorilla_store*s){if(s){sqlite3_close(s->db);sqlite3_free(s);}}
+int memorilla_store_put(memorilla_store*s,const char*id,const char*t,char*e,uint32_t n){if(!s||!id||!t){er(e,n,"invalid put");return 0;}sqlite3_stmt*q=0;const char*x="INSERT INTO documents(id,text) VALUES(?,?) ON CONFLICT(id) DO UPDATE SET text=excluded.text;";if(sqlite3_prepare_v2(s->db,x,-1,&q,0)!=SQLITE_OK){er(e,n,sqlite3_errmsg(s->db));return 0;}sqlite3_bind_text(q,1,id,-1,SQLITE_TRANSIENT);sqlite3_bind_text(q,2,t,-1,SQLITE_TRANSIENT);int r=sqlite3_step(q);sqlite3_finalize(q);if(r!=SQLITE_DONE){er(e,n,sqlite3_errmsg(s->db));return 0;}return 1;}
+int memorilla_store_get(memorilla_store*s,const char*id,char*out,uint32_t cap,uint32_t*len,char*e,uint32_t n){if(!s||!id||!out||!len||cap==0){er(e,n,"invalid get");return 0;}sqlite3_stmt*q=0;if(sqlite3_prepare_v2(s->db,"SELECT text FROM documents WHERE id=?;",-1,&q,0)!=SQLITE_OK){er(e,n,sqlite3_errmsg(s->db));return 0;}sqlite3_bind_text(q,1,id,-1,SQLITE_TRANSIENT);int r=sqlite3_step(q);if(r!=SQLITE_ROW){sqlite3_finalize(q);er(e,n,r==SQLITE_DONE?"not found":sqlite3_errmsg(s->db));return 0;}const unsigned char*v=sqlite3_column_text(q,0);uint32_t l=(uint32_t)sqlite3_column_bytes(q,0);if(l+1>cap){sqlite3_finalize(q);er(e,n,"output too small");return 0;}memcpy(out,v,l);out[l]=0;*len=l;sqlite3_finalize(q);return 1;}
