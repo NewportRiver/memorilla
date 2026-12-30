@@ -1,0 +1,44 @@
+namespace math_training
+
+fn dot(a: [f64], b: [f64]) -> f64 {
+  let total: f64 = 0.0
+  for i in 0..a.len() { total += a[i] * b[i] }
+  total
+}
+
+fn cosine(a: [f64], b: [f64]) -> f64 {
+  let aa = dot(a, a)
+  let bb = dot(b, b)
+  dot(a, b) / (std.f64.sqrt(aa) * std.f64.sqrt(bb))
+}
+
+fn softmax3(x: [f64]) -> [f64; 3] {
+  let m = std.f64.max(x[0], std.f64.max(x[1], x[2]))
+  let e0 = std.f64.exp(x[0] - m)
+  let e1 = std.f64.exp(x[1] - m)
+  let e2 = std.f64.exp(x[2] - m)
+  let z = e0 + e1 + e2
+  [e0 / z, e1 / z, e2 / z]
+}
+
+test "vector cosine and normalization" {
+  let a = [3.0f64, 4.0]
+  let b = [4.0f64, 3.0]
+  assert dot(a, b) == 24.0
+  assert std.f64.abs(cosine(a, a) - 1.0) < 1e-12
+  assert std.f64.abs(cosine(a, b) - 0.96) < 1e-12
+}
+
+test "stable softmax sums to one" {
+  let p = softmax3([1000.0f64, 999.0, 998.0])
+  assert std.f64.is_finite(p[0]) && std.f64.is_finite(p[1])
+  assert std.f64.abs(p[0] + p[1] + p[2] - 1.0) < 1e-12
+  assert p[0] > p[1] && p[1] > p[2]
+}
+
+test "fp32 and fp64" {
+  let x: f32 = 0.5
+  let y: f64 = 0.5
+  assert std.f32.is_finite(x) && std.f64.is_finite(y)
+  assert std.f64.abs(y * 2.0 - 1.0) < 1e-15
+}
