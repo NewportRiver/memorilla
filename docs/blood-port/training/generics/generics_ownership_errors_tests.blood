@@ -1,0 +1,7 @@
+test "generic ownership error regression" {
+  let nums = [1u64, 2, 3]
+  let total: u64 = 0
+  for x in nums { total += x }
+  assert total == 6
+  assert (10i64 / 2) == 5
+}
