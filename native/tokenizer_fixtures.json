@@ -1,0 +1,337 @@
+{
+  "tokenizer": {
+    "vocab_sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "max_length": 16,
+    "do_lower_case": true
+  },
+  "cases": [
+    {
+      "text": "Hello world!",
+      "input_ids": [
+        101,
+        7592,
+        2088,
+        999,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "hello",
+        "world",
+        "!",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "¡Hola, señor!",
+      "input_ids": [
+        101,
+        1067,
+        7570,
+        2721,
+        1010,
+        12411,
+        2953,
+        999,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "¡",
+        "ho",
+        "##la",
+        ",",
+        "sen",
+        "##or",
+        "!",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "CAFÉ naïve",
+      "input_ids": [
+        101,
+        7668,
+        15743,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "cafe",
+        "naive",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "12345 67.89",
+      "input_ids": [
+        101,
+        13138,
+        19961,
+        6163,
+        1012,
+        6486,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "123",
+        "##45",
+        "67",
+        ".",
+        "89",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "",
+      "input_ids": [
+        101,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "  repeated   whitespace  ",
+      "input_ids": [
+        101,
+        5567,
+        12461,
+        15327,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "repeated",
+        "whites",
+        "##pace",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "unbelievableness",
+      "input_ids": [
+        101,
+        23653,
+        2791,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "unbelievable",
+        "##ness",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "[CLS] [SEP]",
+      "input_ids": [
+        101,
+        1031,
+        18856,
+        2015,
+        1033,
+        1031,
+        19802,
+        1033,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "[",
+        "cl",
+        "##s",
+        "]",
+        "[",
+        "sep",
+        "]",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "input_ids": [
+        101,
+        100,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "[UNK]",
+        "[SEP]"
+      ],
+      "truncated": false
+    },
+    {
+      "text": "中文",
+      "input_ids": [
+        101,
+        1746,
+        30387,
+        102
+      ],
+      "attention_mask": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "token_type_ids": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tokens": [
+        "[CLS]",
+        "中",
+        "##文",
+        "[SEP]"
+      ],
+      "truncated": false
+    }
+  ]
+}
