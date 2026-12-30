@@ -1,0 +1,30 @@
+pub enum Sign {
+  Positive
+  Negative
+}
+
+pub struct Point {
+  x: i64
+  y: i64
+}
+
+fn magnitude_squared(p: Point) -> i64 {
+  p.x * p.x + p.y * p.y
+}
+
+fn sign_of(x: i64) -> Sign {
+  if x < 0 { .Negative } else { .Positive }
+}
+
+pub fn main() -> u8 fails { std.sys.IoError } {
+  let values = [3i64, 4, 5]
+  let total: i64 = 0
+  for value in values { total += value }
+  let point = Point { x: 3, y: 4 }
+  let sign = sign_of(-1)
+  let name = if sign is .Negative { "negative" } else { "positive" }
+  provide { std.sys.Host } {
+    std.sys.Stdio.write_out("len=${values.len()} total=${total} mag2=${magnitude_squared(point)} sign=${name}\n")?
+  }
+  0
+}

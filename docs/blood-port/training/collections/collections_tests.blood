@@ -1,0 +1,5 @@
+test "collections structs enums" {
+  let values = [3i64, 4, 5]
+  assert values.len() == 3
+  assert values[0] + values[1] + values[2] == 12
+}

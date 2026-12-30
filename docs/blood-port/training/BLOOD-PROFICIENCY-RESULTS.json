@@ -11,6 +11,8 @@
     "hello_world": {"status": "passed", "output": "Hello, Blood!"},
     "fundamentals": {"status": "passed", "output": "sum=12 product=35 ratio=3.5 triangular=15 branch=ok"},
     "fundamentals_regression": {"status": "passed", "executed": 1, "failed": 0},
+    "collections_structs_enums": {"status": "passed", "output": "len=3 total=12 mag2=25 sign=negative"},
+    "collections_regression": {"status": "passed", "executed": 1, "failed": 0},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",
