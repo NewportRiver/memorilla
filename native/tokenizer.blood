@@ -1,0 +1,9 @@
+namespace tokenizer
+
+extern service NativeTokenizer {
+    fn open(vocab: std.ffi.CStr, max_length: u32, mut err: [u8]) -> u64 = "blood_tokenizer_open"
+    fn close(handle: u64)
+    fn encode_one(handle: u64, text: [u8], mut ids: [i64], mut mask: [i64], mut types: [i64], mut count: u32, mut truncated: u32, mut err: [u8]) -> i32 = "blood_tokenizer_encode_one"
+}
+
+pub fn main() { }

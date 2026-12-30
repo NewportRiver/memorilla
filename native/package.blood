@@ -1,4 +1,14 @@
 Package {
-    name: "latent"
-    ffi: Ffi { symbols: ["project", "residual_gradient", "latent_slot"] }
+    name: "memorilla_tokenizer"
+    entry: "tokenizer.main"
+    ffi: Ffi {
+        symbols: ["blood_tokenizer_*"]
+        common: Link {
+            c_sources: ["blood_tokenizer.cpp"]
+            include_dirs: ["."]
+            c_flags: ["-std=c++17"]
+            libs: ["icuuc", "icudata"]
+            lib_dirs: ["/data/data/com.termux/files/usr/lib"]
+        }
+    }
 }
