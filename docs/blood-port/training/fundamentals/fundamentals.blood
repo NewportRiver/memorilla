@@ -1,0 +1,25 @@
+fn add_i64(a: i64, b: i64) -> i64 {
+  a + b
+}
+
+fn sum_to(n: u64) -> u64 {
+  let total: u64 = 0
+  for i in 0..n {
+    total += i
+  }
+  total
+}
+
+pub fn main() -> u8 fails { std.sys.IoError } {
+  let a: i64 = 7
+  let b: i64 = 5
+  let sum = add_i64(a, b)
+  let product = a * b
+  let ratio: f64 = 7.0 / 2.0
+  let triangular = sum_to(6)
+  let label = if sum == 12 { "ok" } else { "bad" }
+  provide { std.sys.Host } {
+    std.sys.Stdio.write_out("sum=${sum} product=${product} ratio=${ratio} triangular=${triangular} branch=${label}\n")?
+  }
+  0
+}

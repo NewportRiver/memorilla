@@ -1,0 +1,8 @@
+test "fundamentals regression" {
+  assert 7i64 + 5 == 12
+  assert 7i64 * 5 == 35
+  assert 7.0f64 / 2.0 == 3.5
+  let total: u64 = 0
+  for i in 0..6 { total += i }
+  assert total == 15
+}

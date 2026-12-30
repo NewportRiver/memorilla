@@ -4,6 +4,7 @@ This file records only syntax verified in the pinned official `skills/blood/SKIL
 
 - `pub fn main() -> u8` declares an exported entry point returning an exit code.
 - A failure clause follows the return type: `fails { std.sys.IoError }`.
+- `let mut` is rejected as old syntax; use `let` for mutable locals.
 - Statements are newline-separated.
 - Host effects use `provide { std.sys.Host } { ... }`.
 - Standard output uses `std.sys.Stdio.write_out(str)`.
