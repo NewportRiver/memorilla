@@ -1,0 +1,27 @@
+namespace optimization_training
+
+fn sum_squares(xs: [f64]) -> f64 {
+  let total: f64 = 0.0
+  for x in xs { total += x * x }
+  total
+}
+
+fn closed_sum_squares(n: u64) -> f64 {
+  let x = n.to_f64()
+  x * (x + 1.0) * (2.0 * x + 1.0) / 6.0
+}
+
+test "numerical parity against closed form" {
+  let xs = [1.0f64, 2.0, 3.0, 4.0]
+  assert std.f64.abs(sum_squares(xs) - 30.0) < 1e-12
+  assert std.f64.abs(sum_squares(xs) - closed_sum_squares(4u64)) < 1e-12
+}
+
+test "bounded performance loop remains finite" {
+  let total: f64 = 0.0
+  for i in 1u64..1001u64 {
+    total += closed_sum_squares(i)
+  }
+  assert std.f64.is_finite(total)
+  assert total > 0.0
+}
