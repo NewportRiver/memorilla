@@ -1,0 +1,42 @@
+namespace ranking_gradients
+
+fn score(query: [f64], item: [f64]) -> f64 {
+  let dot: f64 = 0.0
+  for i in 0..query.len() { dot += query[i] * item[i] }
+  dot
+}
+
+fn best3(query: [f64], a: [f64], b: [f64], c: [f64]) -> u64 {
+  let sa = score(query, a)
+  let sb = score(query, b)
+  let sc = score(query, c)
+  if sa >= sb && sa >= sc { 0 }
+  else if sb >= sc { 1 }
+  else { 2 }
+}
+
+fn quadratic(x: f64) -> f64 { x * x + 3.0 * x }
+fn analytic_grad(x: f64) -> f64 { 2.0 * x + 3.0 }
+fn finite_grad(x: f64, h: f64) -> f64 { (quadratic(x + h) - quadratic(x - h)) / (2.0 * h) }
+
+test "deterministic top ranking" {
+  let q = [1.0f64, 2.0, 3.0]
+  let a = [1.0f64, 0.0, 0.0]
+  let b = [0.0f64, 1.0, 1.0]
+  let c = [0.0f64, 0.0, 2.0]
+  assert best3(q, a, b, c) == 2
+  assert best3(q, a, a, c) == 2
+}
+
+test "analytic gradient matches finite difference" {
+  let x = 2.5f64
+  let analytic = analytic_grad(x)
+  let numeric = finite_grad(x, 1e-6)
+  assert std.f64.abs(analytic - numeric) < 1e-8
+}
+
+test "gradient finite difference remains finite" {
+  let numeric = finite_grad(-3.0, 1e-5)
+  assert std.f64.is_finite(numeric)
+  assert std.f64.abs(numeric + 3.0) < 1e-8
+}

@@ -22,6 +22,7 @@
     "structured_concurrency": {"status": "passed", "executed": 1, "failed": 0},
     "ffi_native_linking": {"status": "passed", "output": "Blood FFI native write", "runtime": "Debian/proot"},
     "mathematical_vectors_softmax": {"status": "passed", "executed": 3, "failed": 0},
+    "ranking_gradients_finite_difference": {"status": "passed", "executed": 3, "failed": 0},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",
