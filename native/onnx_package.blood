@@ -1,0 +1,14 @@
+Package {
+    name: "memorilla_onnx"
+    entry: "onnx.main"
+    ffi: Ffi {
+        symbols: ["blood_ort_*"]
+        common: Link {
+            c_sources: ["blood_ort_shim.c"]
+            include_dirs: [".", "/data/data/com.termux/files/usr/include/onnxruntime"]
+            libs: ["onnxruntime"]
+            lib_dirs: ["/data/data/com.termux/files/usr/lib"]
+            ld_flags: ["-Wl,-rpath,/data/data/com.termux/files/usr/lib"]
+        }
+    }
+}

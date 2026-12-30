@@ -1,0 +1,9 @@
+namespace onnx
+
+extern service Runtime {
+    fn open(model: std.ffi.CStr, threads: i32, mut err: [u8]) -> u64 = "blood_ort_open"
+    fn close(session: u64)
+    fn run(session: u64, ids: [i64], mask: [i64], types: [i64], batch: i64, sequence: i64, mut output: [f32], mut batch_out: i64, mut sequence_out: i64, mut hidden_out: i64, mut err: [u8]) -> i32 = "blood_ort_run"
+}
+
+pub fn main() { }
