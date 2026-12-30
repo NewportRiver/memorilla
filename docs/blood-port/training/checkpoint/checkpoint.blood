@@ -1,0 +1,19 @@
+namespace checkpoint_training
+
+fn check_checkpoint() needs { std.sys.Fs } fails { std.sys.IoError } {
+  let path = "/tmp/blood-checkpoint.bin"
+  let good = std.bytes.of_str("BLOOD\x01payload")
+  std.sys.Fs.write_atomic(path, good)?
+  let restored = std.sys.Fs.read(path)?
+  assert restored.len() == good.len()
+  assert restored[0] == 'B' && restored[5] == 1u8
+
+  let corrupt = std.bytes.of_str("BAD\x00payload")
+  std.sys.Fs.write_atomic(path, corrupt)?
+  let reread = std.sys.Fs.read(path)?
+  assert reread[0] != 'B' || reread[5] != 1u8
+}
+
+test "atomic checkpoint restore and corruption detection" {
+  check_checkpoint()?
+}

@@ -25,6 +25,7 @@
     "ranking_gradients_finite_difference": {"status": "passed", "executed": 3, "failed": 0},
     "sqlite_transactions": {"status": "passed", "official_regression": "passed", "standalone_training": "passed", "executed": 1},
     "vector_storage_retrieval": {"status": "partial", "text_payload": "passed", "binary_blob_payload": "timeout"},
+    "atomic_checkpoint_persistence": {"status": "blocked", "execution": "timeout_180s_debian_proot"},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",
