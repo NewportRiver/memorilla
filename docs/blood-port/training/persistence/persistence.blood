@@ -4,8 +4,11 @@ test "SQLite memory transaction commit and rollback" {
   provide { std.sys.Clock.Fixed, sql.sqlite.Memory } {
     sql.exec_script("CREATE TABLE items(id INTEGER PRIMARY KEY, label TEXT NOT NULL);")?
     sql.tx_write(|mut tx: sql.Tx| -> () {
-      tx.exec(sql.query("INSERT INTO items(label) VALUES(?)", [sql.text("kept")]))?
-      0
+      let q: sql.QueryBuilder = sql.begin(1, 40)
+      q.lit("INSERT INTO items(label) VALUES(")
+      q.push_val(sql.text("kept"))
+      q.lit(")")
+      let _ = tx.exec(q.finish())?
     })?
     assert sql.scalar<i64>("SELECT count(*) FROM items", [])? == 1i64
   }
