@@ -1,0 +1,12 @@
+namespace concurrency_training
+
+fn combine(x: u64, y: u64) -> u64 needs { std.tasks.Tasks } {
+  let (a, b) = all { x * 2, y + 3 }
+  a + b
+}
+
+test "structured all joins deterministic arms" {
+  provide { std.tasks.Tasks.Deterministic } {
+    assert combine(10, 4) == 27
+  }
+}
