@@ -2,7 +2,7 @@
 NewportRiver/memorilla feature/memorilla-lite-blood from eadc247. No Blood-specific continuation found in that branch at baseline. Read this file first, inspect git status and resume first open item. Preserve user edits. No decoder runs, scientific data, optimizer updates, confirmation, holdout or ledger changes without separate applicable authorization. Synthetic engineering only. No merge or force push.
 
 - [x] Bootstrap Blood on Android and compile native FP32 projected feature and residual gradient kernels; compare every element with experiments/lite_stage_b_worker.py, include invalid inputs.
-- [ ] Port remaining latent forward, gates, gradients, numerics and tensor validation with reference tests.
+- [x] Port remaining latent forward, gates, gradients, numerics and tensor validation with reference tests.
 - [ ] Port tokenizer, encoder, retrieval, persistence, checkpoint integrity and recovery. Test process restart, corruption and concurrency.
 - [ ] Native CPU decoder and causal scoring; reference parity and provenance gates.
 - [ ] Native latent learning and resource controller, receipts and exact settlement; separate authorized scientific validation.

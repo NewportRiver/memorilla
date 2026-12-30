@@ -4,7 +4,7 @@ import resource
 import time
 from pathlib import Path
 import torch
-from experiments.lite_stage_b_worker import parameter_gradient
+from experiments.lite_stage_b_worker import parameter_gradient, latent_slot
 
 torch.set_num_threads(1)
 torch.set_num_interop_threads(1)
@@ -32,6 +32,17 @@ for seed in range(4):
     torch.testing.assert_close(u, q.T@x, atol=5e-6, rtol=1e-5)
     torch.testing.assert_close(out, ref, atol=5e-6, rtol=1e-5)
     print(seed, 'max abs', (out-ref).abs().max().item(), 'ABI incl wrapper ns', dt)
+    e, w, d = torch.randn(576), torch.randn(576, 384)/20, torch.randn(576, 8)/3
+    z = torch.empty_like(e)
+    assert not call(lib.latent_slot, e, w[:-1], q, x, d, z)
+    start = time.perf_counter_ns()
+    assert call(lib.latent_slot, e, w, q, x, d, z)
+    dt = time.perf_counter_ns()-start
+    expected = latent_slot(e, w, q, x, d)
+    torch.testing.assert_close(z, expected, atol=5e-6, rtol=1e-5)
+    print('slot', (z-expected).abs().max().item(), dt)
+    w[-1, 0] = float('inf')
+    assert not call(lib.latent_slot, e, w, q, x, d, z)
     x[0] = float('nan')
     assert not call(lib.project, q, x, u)
     g[0] = float('inf')

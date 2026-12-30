@@ -10,6 +10,23 @@ pub fn project(q: [f32], x: [f32], mut u: [f32]) -> bool {
     true
 }
 
+@export("latent_slot")
+pub fn latent_slot(e: [f32], w: [f32], q: [f32], x: [f32], d: [f32], mut z: [f32]) -> bool {
+    if e.len() != 576u64 || w.len() != 221184u64 || d.len() != 4608u64 || z.len() != 576u64 { return false }
+    let u: [f32; 8] = [0.0f32; 8]
+    if !project(q, x, mut u) { return false }
+    for i in 0u64..576u64 {
+        let base = 0.0f32
+        let residual = 0.0f32
+        for k in 0u64..384u64 { base += w[i * 384u64 + k] * x[k] }
+        for j in 0u64..8u64 { residual += d[i * 8u64 + j] * u[j] }
+        let value = e[i] + base + residual
+        if !value.is_finite() { return false }
+        z[i] = value
+    }
+    true
+}
+
 @export("residual_gradient")
 pub fn residual_gradient(g: [f32], u: [f32], mut out: [f32]) -> bool {
     if g.len() != 576u64 || u.len() != 8u64 || out.len() != 4608u64 { return false }
