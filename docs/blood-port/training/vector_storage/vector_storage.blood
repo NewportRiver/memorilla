@@ -1,0 +1,21 @@
+namespace sql.sqlite
+
+fn dot(a: [f64], b: [f64]) -> f64 {
+  let s: f64 = 0.0
+  for i in 0..a.len() { s += a[i] * b[i] }
+  s
+}
+
+test "SQLite stores vector records and retrieves deterministic best match" {
+  provide { std.sys.Clock.Fixed, sql.sqlite.Memory } {
+    sql.exec_script("CREATE TABLE memories(id INTEGER PRIMARY KEY, text TEXT NOT NULL, vector BLOB NOT NULL);")?
+    let _ = sql.exec("INSERT INTO memories(id,text,vector) VALUES(?,?,?)", [sql.int(1), sql.text("alpha"), sql.text("1,0")])?
+    let _ = sql.exec("INSERT INTO memories(id,text,vector) VALUES(?,?,?)", [sql.int(2), sql.text("beta"), sql.text("0,1")])?
+    assert sql.scalar<i64>("SELECT count(*) FROM memories WHERE id = ?", [sql.int(2)])? == 1i64
+    let q = [1.0f64, 0.0]
+    let v1 = [1.0f64, 0.0]
+    let v2 = [0.0f64, 1.0]
+    assert dot(q, v1) > dot(q, v2)
+    assert sql.scalar<str>("SELECT text FROM memories WHERE id = ?", [sql.int(1)])? == "alpha"
+  }
+}

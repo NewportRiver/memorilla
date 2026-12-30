@@ -24,6 +24,7 @@
     "mathematical_vectors_softmax": {"status": "passed", "executed": 3, "failed": 0},
     "ranking_gradients_finite_difference": {"status": "passed", "executed": 3, "failed": 0},
     "sqlite_transactions": {"status": "passed", "official_regression": "passed", "standalone_training": "passed", "executed": 1},
+    "vector_storage_retrieval": {"status": "partial", "text_payload": "passed", "binary_blob_payload": "timeout"},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",
