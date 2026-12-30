@@ -1,0 +1,25 @@
+namespace json_training
+
+test "JSON object decode and lookup" {
+  let raw: [u8] = std.bytes.of_str("{\"id\":7,\"text\":\"hello\",\"ok\":true}")
+  let value = std.json.decode_value_bytes(raw, 16)?
+  let text = value.get("text")?
+  match text {
+    .Str { value } => assert value == "hello",
+    _ => assert false,
+  }
+  let id = value.get("id")?
+  match id {
+    .Number { value } => assert value.text == "7",
+    _ => assert false,
+  }
+}
+
+test "JSON emit and parse" {
+  let out = std.bytes.Bytes.new()
+  std.json.push_str(mut out, "café")
+  let encoded = out.to_str()?
+  assert encoded == "\"café\""
+  let parsed = std.json.decode_value_bytes(std.bytes.of_str(encoded), 16)?
+  match parsed { .Str { value } => assert value == "café", _ => assert false }
+}
