@@ -1,0 +1,36 @@
+
+Elf file type is DYN (Shared object file)
+Entry point 0x4710
+There are 12 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset   VirtAddr           PhysAddr           FileSiz  MemSiz   Flg Align
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0002a0 0x0002a0 R   0x8
+  INTERP         0x0002e0 0x00000000000002e0 0x00000000000002e0 0x000015 0x000015 R   0x1
+      [Requesting program interpreter: /system/bin/linker64]
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x000710 0x000710 R   0x4000
+  LOAD           0x000710 0x0000000000004710 0x0000000000004710 0x0002b0 0x0002b0 R E 0x4000
+  LOAD           0x0009c0 0x00000000000089c0 0x00000000000089c0 0x0001c0 0x000640 RW  0x4000
+  LOAD           0x000b80 0x000000000000cb80 0x000000000000cb80 0x000018 0x000020 RW  0x4000
+  TLS            0x0009c0 0x00000000000089c0 0x00000000000089c0 0x000000 0x000004 R   0x40
+  DYNAMIC        0x0009c0 0x00000000000089c0 0x00000000000089c0 0x000160 0x000160 RW  0x8
+  GNU_RELRO      0x0009c0 0x00000000000089c0 0x00000000000089c0 0x0001c0 0x000640 R   0x1
+  GNU_EH_FRAME   0x0005e0 0x00000000000005e0 0x00000000000005e0 0x000044 0x000044 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x0
+  NOTE           0x0002f8 0x00000000000002f8 0x00000000000002f8 0x000098 0x000098 R   0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .interp 
+   02     .interp .note.android.ident .dynsym .gnu.version .gnu.version_r .gnu.hash .dynstr .rela.dyn .relr.dyn .rela.plt .rodata .eh_frame_hdr .eh_frame 
+   03     .text .plt 
+   04     .tdata .dynamic .got .got.plt .relro_padding 
+   05     .data .bss 
+   06     .tbss 
+   07     .dynamic 
+   08     .tdata .dynamic .got .got.plt .relro_padding 
+   09     .eh_frame_hdr 
+   10     
+   11     .note.android.ident 
+   None   .comment .symtab .shstrtab .strtab 

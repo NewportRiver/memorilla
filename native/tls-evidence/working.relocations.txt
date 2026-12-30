@@ -1,0 +1,19 @@
+
+Relocation section '.rela.dyn' at offset 0x520 contains 0 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+
+Relocation section '.relr.dyn' at offset 0x520 contains 4 entries:
+Index: Entry            Address           Symbolic Address
+0000:  0000000000008b20 0000000000008b20  _DYNAMIC + 0x160
+0001:  0000000000000007 0000000000008b28  _DYNAMIC + 0x168
+                        0000000000008b30  _DYNAMIC + 0x170
+0002:  000000000000cb88 000000000000cb88  fini_array_with_sentinels + 0x8
+
+Relocation section '.rela.plt' at offset 0x538 contains 6 entries:
+    Offset             Info             Type               Symbol's Value  Symbol's Name + Addend
+0000000000008b50  0000000100000402 R_AARCH64_JUMP_SLOT    0000000000000000 __libc_init@LIBC + 0
+0000000000008b58  0000000200000402 R_AARCH64_JUMP_SLOT    0000000000000000 __cxa_atexit@LIBC + 0
+0000000000008b60  0000000300000402 R_AARCH64_JUMP_SLOT    0000000000000000 __register_atfork@LIBC + 0
+0000000000008b68  0000000400000402 R_AARCH64_JUMP_SLOT    0000000000000000 pthread_create@LIBC + 0
+0000000000008b70  0000000500000402 R_AARCH64_JUMP_SLOT    0000000000000000 pthread_join@LIBC + 0
+0000000000008b78  0000000600000402 R_AARCH64_JUMP_SLOT    0000000000000000 printf@LIBC + 0

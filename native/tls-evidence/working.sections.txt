@@ -1,0 +1,37 @@
+There are 28 section headers, starting at offset 0x1310:
+
+Section Headers:
+  [Nr] Name              Type            Address          Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            0000000000000000 000000 000000 00      0   0  0
+  [ 1] .interp           PROGBITS        00000000000002e0 0002e0 000015 00   A  0   0  1
+  [ 2] .note.android.ident NOTE          00000000000002f8 0002f8 000098 00   A  0   0  4
+  [ 3] .dynsym           DYNSYM          0000000000000390 000390 0000a8 18   A  7   1  8
+  [ 4] .gnu.version      VERSYM          0000000000000438 000438 00000e 02   A  3   0  2
+  [ 5] .gnu.version_r    VERNEED         0000000000000448 000448 000020 00   A  7   1  4
+  [ 6] .gnu.hash         GNU_HASH        0000000000000468 000468 00001c 00   A  3   0  8
+  [ 7] .dynstr           STRTAB          0000000000000484 000484 000097 00   A  0   0  1
+  [ 8] .rela.dyn         RELA            0000000000000520 000520 000000 18   A  0   0  8
+  [ 9] .relr.dyn         ANDROID_RELR    0000000000000520 000520 000018 08   A  0   0  8
+  [10] .rela.plt         RELA            0000000000000538 000538 000090 18  AI  3  20  8
+  [11] .rodata           PROGBITS        00000000000005c8 0005c8 000015 01 AMS  0   0  1
+  [12] .eh_frame_hdr     PROGBITS        00000000000005e0 0005e0 000044 00   A  0   0  4
+  [13] .eh_frame         PROGBITS        0000000000000628 000628 0000e8 00   A  0   0  8
+  [14] .text             PROGBITS        0000000000004710 000710 000228 00  AX  0   0  4
+  [15] .plt              PROGBITS        0000000000004940 000940 000080 00 AXy  0   0 16
+  [16] .tdata            PROGBITS        00000000000089c0 0009c0 000000 00 WAT  0   0 64
+  [17] .tbss             NOBITS          00000000000089c0 0009c0 000004 00 WAT  0   0  4
+  [18] .dynamic          DYNAMIC         00000000000089c0 0009c0 000160 10  WA  7   0  8
+  [19] .got              PROGBITS        0000000000008b20 000b20 000018 00  WA  0   0  8
+  [20] .got.plt          PROGBITS        0000000000008b38 000b38 000048 00  WA  0   0  8
+  [21] .relro_padding    NOBITS          0000000000008b80 000b80 000480 00  WA  0   0  1
+  [22] .data             PROGBITS        000000000000cb80 000b80 000018 00  WA  0   0  8
+  [23] .bss              NOBITS          000000000000cb98 000b98 000008 00  WA  0   0  8
+  [24] .comment          PROGBITS        0000000000000000 000b98 0000e1 01  MS  0   0  1
+  [25] .symtab           SYMTAB          0000000000000000 000c80 0003f0 18     27  33  8
+  [26] .shstrtab         STRTAB          0000000000000000 001070 0000fd 00      0   0  1
+  [27] .strtab           STRTAB          0000000000000000 00116d 0001a1 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  R (retain), y (purecode), p (processor specific)
