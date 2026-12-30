@@ -1,0 +1,6 @@
+Package {
+  name: "blood_ffi"
+  src: "."
+  entry: "ffi_training.main"
+  ffi: Ffi {}
+}

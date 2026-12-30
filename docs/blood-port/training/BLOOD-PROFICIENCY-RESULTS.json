@@ -20,6 +20,7 @@
     "filesystem_binary_serialization": {"status": "passed", "executed": 2, "failed": 0},
     "json_processing": {"status": "passed", "executed": 2, "failed": 0},
     "structured_concurrency": {"status": "passed", "executed": 1, "failed": 0},
+    "ffi_native_linking": {"status": "passed", "output": "Blood FFI native write", "runtime": "Debian/proot"},
     "arithmetic": "pending",
     "control_flow": "pending",
     "collections": "pending",

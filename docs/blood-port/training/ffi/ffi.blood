@@ -1,0 +1,8 @@
+namespace ffi_training
+
+pub fn main() -> u8 needs { std.os.Libc } fails { std.os.Errno } {
+  let out = std.bytes.Bytes.new()
+  out.push_str("Blood FFI native write\n")
+  std.os.write_raw_all(1, out)?
+  0
+}
