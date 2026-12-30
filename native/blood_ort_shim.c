@@ -1,0 +1,21 @@
+#include "blood_ort_shim.h"
+#include <onnxruntime_c_api.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+struct blood_ort_session { const OrtApi *api; OrtEnv *env; OrtSessionOptions *opts; OrtSession *session; OrtMemoryInfo *memory; };
+static void msg(char *dst, uint64_t n, const char *s) { if (!dst || !n) return; snprintf(dst, (size_t)n, "%s", s ? s : "unknown ONNX error"); }
+static int fail(const OrtApi *a, OrtStatus *s, char *e, uint64_t n) { msg(e,n,a->GetErrorMessage(s)); a->ReleaseStatus(s); return 0; }
+blood_ort_session *blood_ort_open(const char *path, int32_t threads, char *error, uint64_t error_len) {
+  if (!path || threads < 1 || threads > 2) { msg(error,error_len,"invalid path or thread count"); return NULL; }
+  const OrtApi *a=OrtGetApiBase()->GetApi(ORT_API_VERSION); blood_ort_session *x=(blood_ort_session*)calloc(1,sizeof(*x)); if(!x){msg(error,error_len,"allocation failed");return NULL;} x->api=a; OrtStatus *s=a->CreateEnv(ORT_LOGGING_LEVEL_WARNING,"blood-ort",&x->env); if(s&&!fail(a,s,error,error_len))goto bad;
+  s=a->CreateSessionOptions(&x->opts); if(s&&!fail(a,s,error,error_len))goto bad; s=a->SetIntraOpNumThreads(x->opts,threads); if(s&&!fail(a,s,error,error_len))goto bad; s=a->SetInterOpNumThreads(x->opts,1); if(s&&!fail(a,s,error,error_len))goto bad; s=a->SetSessionGraphOptimizationLevel(x->opts,ORT_ENABLE_ALL); if(s&&!fail(a,s,error,error_len))goto bad; s=a->CreateSession(x->env,path,x->opts,&x->session); if(s&&!fail(a,s,error,error_len))goto bad; s=a->CreateCpuMemoryInfo(OrtArenaAllocator,OrtMemTypeDefault,&x->memory); if(s&&!fail(a,s,error,error_len))goto bad; return x;
+bad: blood_ort_close(x); return NULL;
+}
+int32_t blood_ort_run(blood_ort_session *x,const int64_t *ids,const int64_t *mask,const int64_t *types,int64_t batch,int64_t seq,float *output,uint64_t output_len,int64_t *ob,int64_t *os,int64_t *oh,char *error,uint64_t error_len) {
+  if(!x||!ids||!mask||!types||!output||batch<1||seq<1||!ob||!os||!oh){msg(error,error_len,"invalid inference arguments");return 0;} const OrtApi*a=x->api; int64_t shape[2]={batch,seq}; OrtValue *v[3]={0}; OrtStatus*s=NULL;
+  s=a->CreateTensorWithDataAsOrtValue(x->memory,(void*)ids,(size_t)(batch*seq*sizeof(int64_t)),shape,2,ONNX_TENSOR_ELEMENT_DATA_TYPE_INT64,&v[0]); if(s)return fail(a,s,error,error_len); s=a->CreateTensorWithDataAsOrtValue(x->memory,(void*)mask,(size_t)(batch*seq*sizeof(int64_t)),shape,2,ONNX_TENSOR_ELEMENT_DATA_TYPE_INT64,&v[1]); if(s){a->ReleaseValue(v[0]);return fail(a,s,error,error_len);} s=a->CreateTensorWithDataAsOrtValue(x->memory,(void*)types,(size_t)(batch*seq*sizeof(int64_t)),shape,2,ONNX_TENSOR_ELEMENT_DATA_TYPE_INT64,&v[2]); if(s){a->ReleaseValue(v[0]);a->ReleaseValue(v[1]);return fail(a,s,error,error_len);}
+  const char*names[3]={"input_ids","attention_mask","token_type_ids"}; const char*outname="last_hidden_state"; OrtValue*out=NULL; s=a->Run(x->session,NULL,names,(const OrtValue*const*)v,3,&outname,1,&out); for(int i=0;i<3;i++)a->ReleaseValue(v[i]); if(s)return fail(a,s,error,error_len);
+  OrtTensorTypeAndShapeInfo*info=NULL; size_t nd=0; int64_t dims[3]={0}; s=a->GetTensorTypeAndShape(out,&info); if(!s)s=a->GetDimensionsCount(info,&nd); if(!s&&nd!=3){a->ReleaseTensorTypeAndShapeInfo(info);a->ReleaseValue(out);msg(error,error_len,"expected rank-3 output");return 0;} if(!s)s=a->GetDimensions(info,dims,3); if(s){a->ReleaseTensorTypeAndShapeInfo(info);a->ReleaseValue(out);return fail(a,s,error,error_len);} uint64_t need=(uint64_t)(dims[0]*dims[1]*dims[2])*sizeof(float); if(need>output_len){a->ReleaseTensorTypeAndShapeInfo(info);a->ReleaseValue(out);msg(error,error_len,"output buffer too small");return 0;} float*data=NULL; s=a->GetTensorMutableData(out,(void**)&data); if(s){a->ReleaseTensorTypeAndShapeInfo(info);a->ReleaseValue(out);return fail(a,s,error,error_len);} memcpy(output,data,(size_t)need); *ob=dims[0];*os=dims[1];*oh=dims[2]; a->ReleaseTensorTypeAndShapeInfo(info);a->ReleaseValue(out);return 1;
+}
+void blood_ort_close(blood_ort_session*x){if(!x)return;const OrtApi*a=x->api;if(x->memory)a->ReleaseMemoryInfo(x->memory);if(x->session)a->ReleaseSession(x->session);if(x->opts)a->ReleaseSessionOptions(x->opts);if(x->env)a->ReleaseEnv(x->env);free(x);}
