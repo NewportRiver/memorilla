@@ -1,0 +1,24 @@
+@export("project")
+pub fn project(q: [f32], x: [f32], mut u: [f32]) -> bool {
+    if q.len() != 3072u64 || x.len() != 384u64 || u.len() != 8u64 { return false }
+    for j in 0u64..8u64 {
+        let sum = 0.0f32
+        for i in 0u64..384u64 { sum += q[i * 8u64 + j] * x[i] }
+        if !sum.is_finite() { return false }
+        u[j] = sum
+    }
+    true
+}
+
+@export("residual_gradient")
+pub fn residual_gradient(g: [f32], u: [f32], mut out: [f32]) -> bool {
+    if g.len() != 576u64 || u.len() != 8u64 || out.len() != 4608u64 { return false }
+    for i in 0u64..576u64 {
+        for j in 0u64..8u64 {
+            let value = g[i] * u[j]
+            if !value.is_finite() { return false }
+            out[i * 8u64 + j] = value
+        }
+    }
+    true
+}

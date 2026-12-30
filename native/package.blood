@@ -1,0 +1,4 @@
+Package {
+    name: "latent"
+    ffi: Ffi { symbols: ["project", "residual_gradient"] }
+}
