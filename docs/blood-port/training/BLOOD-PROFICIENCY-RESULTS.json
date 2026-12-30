@@ -1,0 +1,28 @@
+{
+  "status": "in_progress",
+  "compiler": {
+    "version": "0.0.26",
+    "commit": "be87d287",
+    "store_vintage": "33f2e756",
+    "direct_bionic": "blocked",
+    "debian_proot": "passed"
+  },
+  "exercises": {
+    "hello_world": {"status": "passed", "output": "Hello, Blood!"},
+    "arithmetic": "pending",
+    "control_flow": "pending",
+    "collections": "pending",
+    "structs_enums": "pending",
+    "generics": "pending",
+    "ownership_borrowing": "pending",
+    "errors": "pending",
+    "file_io": "pending",
+    "binary_serialization": "pending",
+    "json": "pending",
+    "vector_retrieval_exam": "pending"
+  },
+  "qualification": {
+    "tls_alignment": {"status": "blocked", "observed_alignment": 16, "required_alignment": 64},
+    "linker": {"status": "passed_in_proot", "fix": "BLOOD_CC wrapper with --target=aarch64-linux-gnu --sysroot=/"}
+  }
+}
